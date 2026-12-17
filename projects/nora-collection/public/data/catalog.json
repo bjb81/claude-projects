@@ -115,9 +115,12 @@
    "price": "18.00",
    "tags": [
     "easter",
+    "floral",
+    "flower",
     "garden",
     "minis",
     "nature",
+    "pansy",
     "spring",
     "summer"
    ],
@@ -133,12 +136,26 @@
    "url": "https://norafleming.com/products/porch-pal",
    "price": "18.00",
    "tags": [
+    "animal",
+    "baby shower",
     "beach",
+    "bill",
+    "bird",
+    "bonnet",
+    "concrete",
+    "duck",
+    "ducks",
     "easter",
     "everyday",
+    "feather",
+    "feathers",
     "garden",
+    "geese",
+    "goose",
     "minis",
+    "mother goose",
     "nature",
+    "quack",
     "spring",
     "summer"
    ],
@@ -154,7 +171,10 @@
    "url": "https://norafleming.com/products/cheery-cherries",
    "price": "18.00",
    "tags": [
+    "cherries",
+    "cherry",
     "food",
+    "fruit",
     "garden",
     "spring",
     "summer"
@@ -172,6 +192,11 @@
    "price": "18.00",
    "tags": [
     "4th of july",
+    "america",
+    "american",
+    "balloon",
+    "hot",
+    "hot air balloon",
     "minis",
     "patriotic",
     "summer"
@@ -188,9 +213,18 @@
    "url": "https://norafleming.com/products/creative-quill",
    "price": "22.00",
    "tags": [
+    "bird",
+    "caa",
+    "chicago arts academy",
+    "creative",
     "fall",
+    "feather",
+    "feathers",
+    "feathers for the future",
+    "flock",
     "garden",
     "nature",
+    "quill",
     "spring",
     "summer",
     "winter"
@@ -207,11 +241,16 @@
    "url": "https://norafleming.com/products/kickin-it",
    "price": "18.00",
    "tags": [
+    "ball",
     "kids",
     "minis",
+    "soccer",
+    "soccer ball",
+    "sport",
     "sports",
     "spring",
-    "summer"
+    "summer",
+    "summertime"
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
@@ -225,13 +264,18 @@
    "url": "https://norafleming.com/products/slice-of-forever",
    "price": "18.00",
    "tags": [
+    "cake",
     "celebration",
     "fall",
+    "floral",
     "love",
     "minis",
+    "showers",
     "spring",
     "summer",
     "valentines day",
+    "wedding",
+    "wedding shower",
     "winter"
    ],
    "firstSeen": "2026-12-17",
@@ -246,13 +290,21 @@
    "url": "https://norafleming.com/products/tote-ally-cute",
    "price": "18.00",
    "tags": [
+    "back to brick",
+    "bag",
     "beach",
+    "book",
     "everyday",
+    "floral",
+    "flower",
     "garden",
+    "glasses",
     "minis",
     "nature",
+    "picnic",
     "spring",
-    "summer"
+    "summer",
+    "tote"
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
@@ -266,8 +318,12 @@
    "url": "https://norafleming.com/products/fancy-feathers",
    "price": "18.00",
    "tags": [
+    "animal",
+    "feather",
+    "feathers",
     "minis",
     "nature",
+    "peacock",
     "spring"
    ],
    "firstSeen": "2026-12-17",
@@ -283,10 +339,13 @@
    "price": "18.00",
    "tags": [
     "christmas",
+    "jolly",
     "kids",
     "minis",
     "seasonal",
-    "winter"
+    "vintage",
+    "winter",
+    "winter wonderland"
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
@@ -305,9 +364,11 @@
     "everyday",
     "fall",
     "minis",
+    "mug",
     "spring",
     "summer",
     "tailgate",
+    "travel",
     "winter"
    ],
    "firstSeen": "2026-12-17",
@@ -322,10 +383,13 @@
    "url": "https://norafleming.com/products/cutie-pie",
    "price": "18.00",
    "tags": [
+    "clementine",
     "food",
     "garden",
     "minis",
     "nature",
+    "orange",
+    "slice",
     "sports",
     "spring",
     "summer"
@@ -342,6 +406,9 @@
    "url": "https://norafleming.com/products/wakey-wakey",
    "price": "18.00",
    "tags": [
+    "bacon",
+    "breakfast",
+    "eggs",
     "everyday",
     "fall",
     "food",
@@ -366,6 +433,7 @@
     "kids",
     "minis",
     "seasonal",
+    "vintage",
     "winter"
    ],
    "firstSeen": "2026-12-17",
@@ -382,9 +450,13 @@
    "tags": [
     "fall",
     "halloween",
+    "holder",
+    "jack o lantern",
     "kids",
     "minis",
-    "seasonal"
+    "pumpkin",
+    "seasonal",
+    "toothpicks"
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
@@ -398,15 +470,25 @@
    "url": "https://norafleming.com/products/shuck-yeah",
    "price": "18.00",
    "tags": [
+    "animal",
+    "appetizer",
     "beach",
+    "celebration",
+    "champagne",
     "cookout",
     "fall",
     "food",
     "minis",
     "nature",
+    "nautical",
+    "oyster",
+    "party",
+    "sea",
     "seasonal",
     "spring",
-    "summer"
+    "summer",
+    "surf",
+    "swim"
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
@@ -426,9 +508,13 @@
     "cookout",
     "drinks",
     "food",
+    "grillout",
     "minis",
+    "party",
+    "picnic",
     "sports",
     "summer",
+    "summertime",
     "tailgate"
    ],
    "firstSeen": "2026-12-17",
@@ -452,6 +538,7 @@
     "minis",
     "spring",
     "summer",
+    "summertime",
     "tailgate",
     "winter"
    ],
@@ -468,6 +555,8 @@
    "price": "19.00",
    "tags": [
     "celebration",
+    "coca cola",
+    "coke",
     "cookout",
     "drinks",
     "everyday",
@@ -492,7 +581,10 @@
    "price": "18.00",
    "tags": [
     "cookout",
+    "grillout",
     "minis",
+    "picnic",
+    "sport",
     "sports",
     "summer",
     "tailgate"
@@ -514,7 +606,8 @@
     "food",
     "minis",
     "spring",
-    "summer"
+    "summer",
+    "veggie"
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
@@ -528,9 +621,17 @@
    "url": "https://norafleming.com/products/for-the-bun-of-it",
    "price": "18.00",
    "tags": [
+    "4th of july",
+    "cheese",
+    "condiments",
     "cookout",
     "food",
+    "grill",
+    "grillout",
+    "ketchup",
     "minis",
+    "mustard",
+    "picnic",
     "summer",
     "tailgate"
    ],
@@ -546,10 +647,12 @@
    "url": "https://norafleming.com/products/foxy-lady",
    "price": "18.00",
    "tags": [
+    "animal",
     "fall",
     "kids",
     "minis",
     "nature",
+    "paw",
     "summer"
    ],
    "firstSeen": "2026-12-17",
@@ -564,10 +667,12 @@
    "url": "https://norafleming.com/products/totally-rad",
    "price": "18.00",
    "tags": [
+    "appetizer",
     "cookout",
     "fall",
     "food",
     "garden",
+    "grillout",
     "minis",
     "nature",
     "spring",
@@ -587,8 +692,11 @@
    "price": "18.00",
    "tags": [
     "easter",
+    "eggs",
+    "holiday",
     "minis",
     "nature",
+    "nest",
     "seasonal",
     "spring"
    ],
@@ -608,6 +716,7 @@
     "love",
     "minis",
     "spring",
+    "strawberry",
     "valentines day",
     "winter"
    ],
@@ -624,9 +733,11 @@
    "price": "18.00",
    "tags": [
     "christmas",
+    "christmas tree",
     "minis",
     "seasonal",
-    "winter"
+    "winter",
+    "winter wonderland"
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
@@ -640,11 +751,15 @@
    "url": "https://norafleming.com/products/can-you-dig-it",
    "price": "18.00",
    "tags": [
+    "flower",
+    "flower pot",
     "garden",
+    "holder",
     "minis",
     "nature",
     "spring",
-    "summer"
+    "summer",
+    "toothpicks"
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
@@ -676,9 +791,11 @@
    "url": "https://norafleming.com/products/get-lucky",
    "price": "18.00",
    "tags": [
+    "irish",
     "kids",
     "minis",
     "seasonal",
+    "shamrock",
     "spring",
     "st patricks day"
    ],
@@ -694,12 +811,14 @@
    "url": "https://norafleming.com/products/light-the-way",
    "price": "18.00",
    "tags": [
+    "candle holder",
     "christmas",
     "fall",
     "halloween",
     "minis",
     "seasonal",
     "thanksgiving",
+    "vintage",
     "winter"
    ],
    "firstSeen": "2026-12-17",
@@ -714,10 +833,13 @@
    "url": "https://norafleming.com/products/scaredy-cat",
    "price": "18.00",
    "tags": [
+    "cat",
     "fall",
     "halloween",
+    "holiday",
     "kids",
     "minis",
+    "paw",
     "seasonal"
    ],
    "firstSeen": "2026-12-17",
@@ -754,6 +876,7 @@
    "price": "18.00",
    "tags": [
     "birthday",
+    "candy",
     "fall",
     "food",
     "kids",
@@ -773,6 +896,7 @@
    "url": "https://norafleming.com/products/you-knead-this",
    "price": "18.00",
    "tags": [
+    "bread",
     "everyday",
     "fall",
     "food",
@@ -815,6 +939,8 @@
    "url": "https://norafleming.com/products/slice-slice-baby",
    "price": "18.00",
    "tags": [
+    "accessory",
+    "appetizer",
     "birthday",
     "celebration",
     "everyday",
@@ -862,6 +988,7 @@
     "birthday",
     "celebration",
     "fall",
+    "hat",
     "hats",
     "kids",
     "minis",
@@ -881,7 +1008,10 @@
    "url": "https://norafleming.com/products/one-cool-chick",
    "price": "18.00",
    "tags": [
+    "bird",
     "easter",
+    "easter basket",
+    "holiday",
     "kids",
     "minis",
     "nature",
@@ -900,6 +1030,11 @@
    "url": "https://norafleming.com/products/love-blooms-here",
    "price": "18.00",
    "tags": [
+    "daisy",
+    "floral",
+    "flower",
+    "flower pot",
+    "flower vase",
     "garden",
     "love",
     "minis",
@@ -960,10 +1095,14 @@
    "url": "https://norafleming.com/products/olive-you-so-much",
    "price": "18.00",
    "tags": [
+    "appetizer",
+    "cheese board",
     "cookout",
     "fall",
     "food",
+    "happy hour",
     "love",
+    "new years eve",
     "spring",
     "summer",
     "winter"
@@ -997,9 +1136,12 @@
    "url": "https://norafleming.com/products/its-paw-ty-time",
    "price": "18.00",
    "tags": [
+    "dog",
     "fall",
     "kids",
     "love",
+    "party",
+    "paw",
     "spring",
     "summer",
     "winter"
@@ -1098,6 +1240,14 @@
    "url": "https://norafleming.com/products/indiana-university-helmet",
    "price": "19.00",
    "tags": [
+    "college",
+    "collegiate",
+    "football",
+    "football college helmet",
+    "football helmet",
+    "ncaa",
+    "on campus",
+    "sport",
     "sports"
    ],
    "firstSeen": "2026-12-17",
@@ -1112,8 +1262,17 @@
    "url": "https://norafleming.com/products/texas-tech-university-helmet",
    "price": "19.00",
    "tags": [
+    "college",
+    "collegiate",
+    "football",
+    "football college helmet",
+    "football helmet",
+    "ncaa",
+    "on campus",
+    "sport",
     "sports",
-    "tailgate"
+    "tailgate",
+    "team"
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
@@ -1127,8 +1286,18 @@
    "url": "https://norafleming.com/products/university-of-louisville-helmet",
    "price": "19.00",
    "tags": [
+    "cardinal",
+    "college",
+    "collegiate",
+    "football",
+    "football college helmet",
+    "football helmet",
+    "ncaa",
+    "on campus",
+    "sport",
     "sports",
-    "tailgate"
+    "tailgate",
+    "team"
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
@@ -1142,7 +1311,15 @@
    "url": "https://norafleming.com/products/university-of-tennessee",
    "price": "19.00",
    "tags": [
+    "college",
+    "collegiate",
+    "football",
+    "football college helmet",
+    "football helmet",
+    "helmet",
     "minis",
+    "ncaa",
+    "on campus",
     "sports",
     "tailgate"
    ],
@@ -1158,7 +1335,15 @@
    "url": "https://norafleming.com/products/kansas-state-university",
    "price": "19.00",
    "tags": [
+    "college",
+    "collegiate",
+    "football",
+    "football college helmet",
+    "football helmet",
+    "helmet",
     "minis",
+    "ncaa",
+    "on campus",
     "sports",
     "tailgate"
    ],
@@ -1174,7 +1359,15 @@
    "url": "https://norafleming.com/products/university-of-kansas",
    "price": "19.00",
    "tags": [
+    "college",
+    "collegiate",
+    "football",
+    "football college helmet",
+    "football helmet",
+    "helmet",
     "minis",
+    "ncaa",
+    "on campus",
     "sports",
     "tailgate"
    ],
@@ -1190,7 +1383,15 @@
    "url": "https://norafleming.com/products/oklahoma-state-university",
    "price": "19.00",
    "tags": [
+    "college",
+    "collegiate",
+    "football",
+    "football college helmet",
+    "football helmet",
+    "helmet",
     "minis",
+    "ncaa",
+    "on campus",
     "sports",
     "tailgate"
    ],
@@ -1206,7 +1407,15 @@
    "url": "https://norafleming.com/products/university-of-missouri",
    "price": "19.00",
    "tags": [
+    "college",
+    "collegiate",
+    "football",
+    "football college helmet",
+    "football helmet",
+    "helmet",
     "minis",
+    "ncaa",
+    "on campus",
     "sports",
     "tailgate"
    ],
@@ -1222,7 +1431,15 @@
    "url": "https://norafleming.com/products/university-of-kentucky-helmet",
    "price": "19.00",
    "tags": [
+    "college",
+    "collegiate",
+    "football",
+    "football college helmet",
+    "football helmet",
+    "helmet",
     "minis",
+    "ncaa",
+    "on campus",
     "sports",
     "tailgate"
    ],
@@ -1238,7 +1455,15 @@
    "url": "https://norafleming.com/products/north-carolina-state-helmet",
    "price": "19.00",
    "tags": [
+    "college",
+    "collegiate",
+    "football",
+    "football college helmet",
+    "football helmet",
+    "helmet",
+    "ncaa",
     "sports",
+    "state college",
     "tailgate"
    ],
    "firstSeen": "2026-12-17",
@@ -1253,8 +1478,17 @@
    "url": "https://norafleming.com/products/university-of-cincinnati-helmet",
    "price": "19.00",
    "tags": [
+    "college",
+    "collegiate",
+    "football",
+    "football college helmet",
+    "football helmet",
+    "helmet",
     "minis",
+    "ncaa",
+    "on campus",
     "sports",
+    "state college",
     "tailgate"
    ],
    "firstSeen": "2026-12-17",
@@ -1269,6 +1503,11 @@
    "url": "https://norafleming.com/products/university-of-illinois-helmet",
    "price": "19.00",
    "tags": [
+    "college",
+    "collegiate",
+    "football",
+    "football college helmet",
+    "football helmet",
     "sports",
     "tailgate"
    ],
@@ -1284,6 +1523,12 @@
    "url": "https://norafleming.com/products/ole-miss-helmet",
    "price": "19.00",
    "tags": [
+    "college",
+    "football",
+    "football college helmet",
+    "helmet",
+    "ncaa",
+    "on campus",
     "sports",
     "tailgate"
    ],
@@ -1299,6 +1544,13 @@
    "url": "https://norafleming.com/products/north-carolina-helmet",
    "price": "19.00",
    "tags": [
+    "college",
+    "football",
+    "football college helmet",
+    "football helmet",
+    "helmet",
+    "ncaa",
+    "on campus",
     "sports",
     "tailgate"
    ],
@@ -1314,7 +1566,15 @@
    "url": "https://norafleming.com/products/west-virginia",
    "price": "19.00",
    "tags": [
+    "college",
+    "collegiate",
+    "football",
+    "football college helmet",
+    "football helmet",
+    "helmet",
     "minis",
+    "ncaa",
+    "on campus",
     "sports",
     "tailgate"
    ],
@@ -1330,7 +1590,12 @@
    "url": "https://norafleming.com/products/virginia-tech",
    "price": "19.00",
    "tags": [
+    "collegiate",
+    "football",
+    "football college helmet",
+    "helmet",
     "minis",
+    "on campus",
     "sports",
     "tailgate"
    ],
@@ -1346,6 +1611,7 @@
    "url": "https://norafleming.com/products/mississippi-state",
    "price": "19.00",
    "tags": [
+    "collegiate",
     "minis",
     "sports",
     "tailgate"
@@ -1362,7 +1628,12 @@
    "url": "https://norafleming.com/products/university-of-colorado",
    "price": "19.00",
    "tags": [
+    "collegiate",
+    "football",
+    "football college helmet",
+    "helmet",
     "minis",
+    "on campus",
     "sports",
     "tailgate"
    ],
@@ -1378,7 +1649,11 @@
    "url": "https://norafleming.com/products/university-of-iowa",
    "price": "19.00",
    "tags": [
+    "collegiate",
+    "football",
+    "football college helmet",
     "minis",
+    "ncaa",
     "sports",
     "tailgate"
    ],
@@ -1394,8 +1669,15 @@
    "url": "https://norafleming.com/products/university-of-south-carolina",
    "price": "19.00",
    "tags": [
+    "collegiate",
     "fall",
+    "football",
+    "football college helmet",
+    "hcaa",
+    "helmet",
     "minis",
+    "on campus",
+    "south carolina",
     "sports",
     "tailgate"
    ],
@@ -1411,10 +1693,19 @@
    "url": "https://norafleming.com/products/lsu",
    "price": "19.00",
    "tags": [
+    "collegiate",
     "fall",
+    "football",
+    "football college helmet",
+    "geaux tigers",
+    "helmet",
+    "lsu",
     "minis",
+    "ncaa",
+    "on campus",
     "sports",
-    "tailgate"
+    "tailgate",
+    "tigers"
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
@@ -1428,10 +1719,19 @@
    "url": "https://norafleming.com/products/auburn-university",
    "price": "19.00",
    "tags": [
+    "auburn",
+    "collegiate",
     "fall",
+    "football",
+    "football college helmet",
+    "helmet",
     "minis",
+    "ncaa",
+    "on campus",
     "sports",
-    "tailgate"
+    "tailgate",
+    "tiger",
+    "war eagle"
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
@@ -1445,9 +1745,22 @@
    "url": "https://norafleming.com/products/penn-state",
    "price": "19.00",
    "tags": [
+    "big 10",
+    "collegiate",
     "fall",
+    "football",
+    "football college helmet",
+    "helmet",
+    "lions",
     "minis",
+    "ncaa",
+    "nittany",
+    "nittany lions",
+    "on campus",
+    "penn",
+    "pennsylvania",
     "sports",
+    "state college",
     "tailgate"
    ],
    "firstSeen": "2026-12-17",
@@ -1462,10 +1775,21 @@
    "url": "https://norafleming.com/products/alabama",
    "price": "19.00",
    "tags": [
+    "bama",
+    "collegiate",
+    "crimson tide",
     "fall",
+    "football",
+    "football college helmet",
+    "helmet",
     "minis",
+    "ncaa",
+    "on campus",
+    "roll tide",
+    "sec",
     "sports",
-    "tailgate"
+    "tailgate",
+    "university of alabama"
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
@@ -1479,10 +1803,16 @@
    "url": "https://norafleming.com/products/texas-am-helmet",
    "price": "19.00",
    "tags": [
+    "collegiate",
     "fall",
+    "football",
+    "football college helmet",
+    "helmet",
     "minis",
+    "on campus",
     "sports",
-    "tailgate"
+    "tailgate",
+    "texas"
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
@@ -1496,10 +1826,19 @@
    "url": "https://norafleming.com/products/oklahoma-u-helmet",
    "price": "19.00",
    "tags": [
+    "collegiate",
     "fall",
+    "football",
+    "football college helmet",
+    "helmet",
     "minis",
+    "ncaa",
+    "oklahoma",
+    "on campus",
+    "sooners",
     "sports",
-    "tailgate"
+    "tailgate",
+    "university of oklahoma"
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
@@ -1513,10 +1852,22 @@
    "url": "https://norafleming.com/products/u-wisconsin-helmet",
    "price": "19.00",
    "tags": [
+    "badgers",
+    "big 10",
+    "bucky",
+    "collegiate",
     "fall",
+    "football",
+    "football college helmet",
+    "helmet",
     "minis",
+    "on campus",
+    "on wisconsin",
     "sports",
-    "tailgate"
+    "tailgate",
+    "university of wisconsin",
+    "uw",
+    "uw madison"
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
@@ -1530,10 +1881,19 @@
    "url": "https://norafleming.com/products/clemson-helmet",
    "price": "19.00",
    "tags": [
+    "collegiate",
     "fall",
+    "fighting tigers",
+    "football",
+    "football college helmet",
+    "helmet",
     "minis",
+    "ncaa",
+    "on campus",
+    "south carolina",
     "sports",
-    "tailgate"
+    "tailgate",
+    "tigers"
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
@@ -1547,8 +1907,15 @@
    "url": "https://norafleming.com/products/florida-state-helmet",
    "price": "19.00",
    "tags": [
+    "collegiate",
     "fall",
+    "football",
+    "football college helmet",
+    "helmet",
     "minis",
+    "ncaa",
+    "on campus",
+    "seminoles",
     "sports",
     "tailgate"
    ],
@@ -1564,8 +1931,15 @@
    "url": "https://norafleming.com/products/michigan-state-helmet",
    "price": "19.00",
    "tags": [
+    "big 10",
+    "collegiate",
     "fall",
+    "football",
+    "football college helmet",
+    "football helmet",
     "minis",
+    "ncaa",
+    "spartans",
     "sports",
     "tailgate"
    ],
@@ -1581,10 +1955,16 @@
    "url": "https://norafleming.com/products/u-oregon-helmet",
    "price": "19.00",
    "tags": [
+    "collegiate",
+    "ducks",
     "fall",
+    "football",
+    "helmet",
     "minis",
+    "on campus",
     "sports",
-    "tailgate"
+    "tailgate",
+    "university of oregon"
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
@@ -1598,10 +1978,17 @@
    "url": "https://norafleming.com/products/u-miami-helmet",
    "price": "19.00",
    "tags": [
+    "canes",
+    "collegiate",
     "fall",
+    "football",
+    "helmet",
+    "hurricanes",
     "minis",
+    "on campus",
     "sports",
-    "tailgate"
+    "tailgate",
+    "university of miami"
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
@@ -1615,8 +2002,16 @@
    "url": "https://norafleming.com/products/ohio-state-helmet",
    "price": "19.00",
    "tags": [
+    "big 10",
+    "buckeyes",
+    "bucky",
+    "collegiate",
     "fall",
+    "football",
+    "helmet",
     "minis",
+    "ohio state university",
+    "on campus",
     "sports",
     "tailgate"
    ],
@@ -1632,10 +2027,18 @@
    "url": "https://norafleming.com/products/northwestern-helmet",
    "price": "19.00",
    "tags": [
+    "big 10",
+    "college",
+    "collegiate",
     "fall",
+    "football",
+    "helmet",
     "minis",
+    "northwestern",
+    "on campus",
     "sports",
-    "tailgate"
+    "tailgate",
+    "wildcats"
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
@@ -1649,8 +2052,15 @@
    "url": "https://norafleming.com/products/georgia-helmet",
    "price": "19.00",
    "tags": [
+    "bulldogs",
+    "college",
+    "collegiate",
     "fall",
+    "football",
+    "helmet",
     "minis",
+    "on campus",
+    "sec",
     "sports",
     "tailgate"
    ],
@@ -1666,10 +2076,16 @@
    "url": "https://norafleming.com/products/u-florida-helmet",
    "price": "19.00",
    "tags": [
+    "collegiate",
     "fall",
+    "football",
+    "gators",
+    "helmet",
     "minis",
+    "on campus",
     "sports",
-    "tailgate"
+    "tailgate",
+    "university of florida"
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
@@ -1795,10 +2211,34 @@
    "url": "https://norafleming.com/products/simple-scallop",
    "price": "18.00",
    "tags": [
+    "4th of july",
+    "beach",
+    "birthday",
+    "celebration",
+    "christmas",
+    "cinco de mayo",
+    "cookout",
+    "drinks",
+    "easter",
     "everyday",
     "fall",
+    "food",
+    "garden",
+    "graduation",
+    "halloween",
+    "hanukkah",
+    "kids",
+    "love",
+    "nature",
+    "patriotic",
+    "seasonal",
+    "sports",
     "spring",
+    "st patricks day",
     "summer",
+    "tailgate",
+    "thanksgiving",
+    "valentines day",
     "winter"
    ],
    "firstSeen": "2026-12-17",
@@ -2012,7 +2452,8 @@
     "kids",
     "patriotic",
     "seasonal",
-    "summer"
+    "summer",
+    "summertime"
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
@@ -2047,6 +2488,7 @@
    "url": "https://norafleming.com/products/up-up-and-away",
    "price": "18.00",
    "tags": [
+    "accessory",
     "birthday",
     "celebration",
     "fall",
@@ -2069,6 +2511,7 @@
    "price": "18.00",
    "tags": [
     "fall",
+    "flower",
     "garden",
     "love",
     "nature",
@@ -2111,6 +2554,8 @@
    "url": "https://norafleming.com/products/humm-dinger",
    "price": "18.00",
    "tags": [
+    "animal",
+    "bird",
     "garden",
     "nature",
     "spring",
@@ -2395,6 +2840,7 @@
    "url": "https://norafleming.com/products/polar-brrr",
    "price": "18.00",
    "tags": [
+    "animal",
     "christmas",
     "kids",
     "minis",
@@ -2675,9 +3121,13 @@
    "url": "https://norafleming.com/products/hoop-there-it-is",
    "price": "18.00",
    "tags": [
+    "ball",
+    "basketball",
     "kids",
     "minis",
+    "sport",
     "sports",
+    "team",
     "winter"
    ],
    "firstSeen": "2026-12-17",
@@ -2719,9 +3169,12 @@
    "price": "18.00",
    "tags": [
     "4th of july",
+    "condiments",
     "cookout",
     "food",
+    "ketchup",
     "minis",
+    "mustard",
     "spring",
     "summer",
     "tailgate"
@@ -2777,11 +3230,15 @@
    "url": "https://norafleming.com/products/funny-bunny",
    "price": "18.00",
    "tags": [
+    "animal",
+    "bunny",
     "easter",
     "garden",
+    "hoppy",
     "kids",
     "minis",
     "nature",
+    "rabbit",
     "seasonal",
     "spring"
    ],
@@ -2823,9 +3280,13 @@
    "url": "https://norafleming.com/products/cheese-please",
    "price": "18.00",
    "tags": [
+    "animal",
+    "cheese",
+    "cheese board",
     "fall",
     "food",
     "minis",
+    "mouse",
     "spring",
     "summer",
     "winter"
@@ -2865,9 +3326,15 @@
    "price": "18.00",
    "tags": [
     "christmas",
+    "jolly",
     "kids",
     "minis",
+    "mr claus",
+    "saint nick",
+    "santa",
+    "santa claus",
     "seasonal",
+    "st nick",
     "winter"
    ],
    "firstSeen": "2026-12-17",
@@ -2914,8 +3381,13 @@
    "url": "https://norafleming.com/products/candyland-lane",
    "price": "18.00",
    "tags": [
+    "candy",
     "christmas",
     "food",
+    "gingerbread",
+    "gingerbread house",
+    "holiday",
+    "house",
     "kids",
     "minis",
     "seasonal",
@@ -2933,8 +3405,12 @@
    "url": "https://norafleming.com/products/catch-some-fun",
    "price": "18.00",
    "tags": [
+    "baseball",
+    "baseball mitt",
+    "glove",
     "kids",
     "minis",
+    "mitt",
     "sports",
     "spring",
     "summer"
@@ -2977,8 +3453,12 @@
    "url": "https://norafleming.com/products/a-tisket-a-tasket",
    "price": "18.00",
    "tags": [
+    "basket with eggs",
     "easter",
+    "easter basket",
+    "eggs",
     "garden",
+    "holiday",
     "kids",
     "minis",
     "seasonal",
@@ -3058,11 +3538,14 @@
    "url": "https://norafleming.com/products/tickled-pink",
    "price": "18.00",
    "tags": [
+    "animal",
     "beach",
+    "flamingo",
     "minis",
     "nature",
     "seasonal",
-    "summer"
+    "summer",
+    "summertime"
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
@@ -3076,9 +3559,13 @@
    "url": "https://norafleming.com/products/winter-songbird",
    "price": "18.00",
    "tags": [
+    "animal",
+    "bird",
+    "cardinal",
     "christmas",
     "minis",
     "nature",
+    "red cardinal",
     "seasonal",
     "winter"
    ],
@@ -3096,9 +3583,12 @@
    "tags": [
     "drinks",
     "food",
+    "fruit",
     "garden",
+    "happy hour",
     "minis",
     "nature",
+    "picnic",
     "spring",
     "summer"
    ],
@@ -3446,9 +3936,12 @@
    "price": "18.00",
    "tags": [
     "christmas",
+    "christmas tree",
     "minis",
     "nature",
     "seasonal",
+    "tree",
+    "vintage",
     "winter"
    ],
    "firstSeen": "2026-12-17",
@@ -3467,6 +3960,7 @@
     "kids",
     "minis",
     "seasonal",
+    "snowman",
     "winter"
    ],
    "firstSeen": "2026-12-17",
@@ -3506,12 +4000,13 @@
   {
    "id": "A162",
    "sku": "A162",
-   "name": "autumn's bounty",
+   "name": "autumn’s bounty",
    "category": "mini",
    "image": "https://cdn.shopify.com/s/files/1/0605/5224/9533/files/harvest1_4a605d6f-80e4-405d-ba45-ed1864578715.jpg?v=1775160246",
    "url": "https://norafleming.com/products/autumns-bounty",
    "price": "18.00",
    "tags": [
+    "cornucopia",
     "fall",
     "food",
     "garden",
@@ -3581,10 +4076,15 @@
    "price": "18.00",
    "tags": [
     "beach",
+    "flip flops",
     "kids",
+    "lake house",
     "minis",
+    "party",
+    "pool",
     "seasonal",
-    "summer"
+    "summer",
+    "swim"
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
@@ -3662,7 +4162,8 @@
     "minis",
     "nature",
     "seasonal",
-    "winter"
+    "winter",
+    "woody"
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
@@ -3699,8 +4200,10 @@
    "price": "18.00",
    "tags": [
     "christmas",
+    "elf",
     "kids",
     "minis",
+    "santa",
     "seasonal",
     "winter"
    ],
@@ -3716,11 +4219,15 @@
    "url": "https://norafleming.com/products/juicy-fruit",
    "price": "18.00",
    "tags": [
+    "4th of july",
     "food",
     "garden",
     "minis",
     "nature",
+    "party",
+    "picnic",
     "spring",
+    "strawberry",
     "summer"
    ],
    "firstSeen": "2026-12-17",
@@ -3790,10 +4297,14 @@
    "url": "https://norafleming.com/products/lime-salt-please",
    "price": "18.00",
    "tags": [
+    "cheers",
     "cinco de mayo",
     "drinks",
+    "fiesta",
     "food",
+    "happy hour",
     "minis",
+    "party",
     "summer"
    ],
    "firstSeen": "2026-12-17",
@@ -3858,8 +4369,10 @@
    "price": "18.00",
    "tags": [
     "hanukkah",
+    "jewish holiday",
     "minis",
     "seasonal",
+    "star of david",
     "winter"
    ],
    "firstSeen": "2026-12-17",
@@ -4033,7 +4546,10 @@
     "minis",
     "nature",
     "seasonal",
-    "winter"
+    "snow",
+    "snowflake",
+    "winter",
+    "winter wonderland"
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
@@ -4149,11 +4665,17 @@
    "tags": [
     "birthday",
     "celebration",
+    "champagne",
+    "cheers",
+    "congratulations",
     "drinks",
     "fall",
     "graduation",
+    "happy hour",
     "love",
     "minis",
+    "new years eve",
+    "party",
     "spring",
     "st patricks day",
     "summer",
@@ -4172,12 +4694,16 @@
    "url": "https://norafleming.com/products/24-carrots",
    "price": "18.00",
    "tags": [
+    "bunny",
     "easter",
     "food",
     "garden",
     "minis",
+    "party",
+    "picnic",
     "seasonal",
-    "spring"
+    "spring",
+    "veggie"
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
@@ -4220,13 +4746,14 @@
   {
    "id": "A87",
    "sku": "A87",
-   "name": "spot o’ irish",
+   "name": "spot o' irish",
    "category": "mini",
    "image": "https://cdn.shopify.com/s/files/1/0605/5224/9533/files/leprechaun1_3df6fbf9-8c2a-4e0d-9547-88a28fbce005.jpg?v=1775162542",
    "url": "https://norafleming.com/products/spot-o-irish",
    "price": "18.00",
    "tags": [
     "hats",
+    "irish",
     "minis",
     "seasonal",
     "spring",
@@ -4345,7 +4872,8 @@
     "hats",
     "kids",
     "minis",
-    "seasonal"
+    "seasonal",
+    "witch"
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
@@ -4359,10 +4887,15 @@
    "url": "https://norafleming.com/products/chillin-chair",
    "price": "18.00",
    "tags": [
+    "4th of july",
     "beach",
+    "beach chair",
     "cookout",
     "fall",
+    "lake house",
     "minis",
+    "party",
+    "picnic",
     "summer"
    ],
    "firstSeen": "2026-12-17",
@@ -4408,10 +4941,14 @@
    "price": "18.00",
    "tags": [
     "celebration",
+    "college",
     "graduation",
     "hats",
+    "high school",
     "kids",
     "minis",
+    "party",
+    "school",
     "spring",
     "summer"
    ],
@@ -4430,7 +4967,11 @@
     "4th of july",
     "cookout",
     "food",
+    "grill",
+    "lake house",
     "minis",
+    "party",
+    "picnic",
     "summer",
     "tailgate"
    ],
@@ -4509,6 +5050,7 @@
    "url": "https://norafleming.com/products/19th-hole",
    "price": "18.00",
    "tags": [
+    "golf",
     "kids",
     "minis",
     "sports",
@@ -4571,11 +5113,15 @@
    "price": "18.00",
    "tags": [
     "4th of july",
+    "america",
     "hats",
     "minis",
     "patriotic",
     "seasonal",
-    "summer"
+    "stars and stripes",
+    "summer",
+    "uncle sam",
+    "uncle sam hat"
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
@@ -4653,12 +5199,14 @@
    "url": "https://norafleming.com/products/gobble-gobble",
    "price": "18.00",
    "tags": [
+    "animal",
     "fall",
     "food",
     "minis",
     "nature",
     "seasonal",
-    "thanksgiving"
+    "thanksgiving",
+    "turkey"
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
@@ -4673,8 +5221,10 @@
    "price": "18.00",
    "tags": [
     "fall",
+    "football",
     "kids",
     "minis",
+    "party",
     "sports",
     "tailgate",
     "thanksgiving",
@@ -4717,8 +5267,12 @@
     "cookout",
     "food",
     "garden",
+    "melon",
     "minis",
-    "summer"
+    "party",
+    "picnic",
+    "summer",
+    "watermelon"
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
@@ -4733,9 +5287,12 @@
    "price": "18.00",
    "tags": [
     "christmas",
+    "hat",
     "hats",
+    "holiday",
     "kids",
     "minis",
+    "santa hat",
     "seasonal",
     "winter"
    ],
@@ -4772,8 +5329,12 @@
    "url": "https://norafleming.com/products/flower-power",
    "price": "18.00",
    "tags": [
+    "baby",
+    "daisy",
     "easter",
+    "floral",
     "garden",
+    "gerber daisy",
     "kids",
     "minis",
     "nature",
@@ -4813,10 +5374,13 @@
    "url": "https://norafleming.com/products/robins-egg-blue",
    "price": "18.00",
    "tags": [
+    "baby",
+    "bird",
     "easter",
     "garden",
     "minis",
     "nature",
+    "nest",
     "spring"
    ],
    "firstSeen": "2026-12-17",
@@ -4920,6 +5484,7 @@
     "beach",
     "minis",
     "nature",
+    "palm tree",
     "summer"
    ],
    "firstSeen": "2026-12-17",
@@ -4934,8 +5499,10 @@
    "url": "https://norafleming.com/products/irish-at-heart",
    "price": "18.00",
    "tags": [
+    "irish",
     "minis",
     "seasonal",
+    "shamrock",
     "spring",
     "st patricks day"
    ],
@@ -4972,9 +5539,12 @@
    "url": "https://norafleming.com/products/be-mine",
    "price": "18.00",
    "tags": [
+    "candy heart",
     "everyday",
+    "heart",
     "love",
     "minis",
+    "red heart",
     "spring",
     "valentines day",
     "winter"
@@ -4993,10 +5563,15 @@
    "tags": [
     "birthday",
     "celebration",
+    "gift",
     "kids",
     "minis",
+    "party",
+    "present stack",
+    "presents",
     "spring",
-    "summer"
+    "summer",
+    "surprise"
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
@@ -5052,11 +5627,13 @@
    "price": "18.00",
    "tags": [
     "4th of july",
+    "american",
     "hats",
     "minis",
     "patriotic",
     "seasonal",
     "spring",
+    "stars and stripes",
     "summer"
    ],
    "firstSeen": "2026-12-17",
@@ -5194,13 +5771,16 @@
    "url": "https://norafleming.com/products/mini-bluebird-of-happiness",
    "price": "18.00",
    "tags": [
+    "animal",
+    "bird",
     "easter",
     "everyday",
     "garden",
     "minis",
     "nature",
     "spring",
-    "summer"
+    "summer",
+    "wedding"
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
@@ -5304,8 +5884,10 @@
     "garden",
     "halloween",
     "minis",
+    "pumpkin",
     "seasonal",
-    "thanksgiving"
+    "thanksgiving",
+    "two pumpkins"
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
@@ -6741,7 +7323,9 @@
    "url": "https://norafleming.com/products/square-melamine-tray",
    "price": "61.00",
    "tags": [
-    "melamine"
+    "melamine",
+    "square",
+    "tray"
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
@@ -6755,6 +7339,8 @@
    "url": "https://norafleming.com/products/melamine-shallow-bowl",
    "price": "57.00",
    "tags": [
+    "appetizer",
+    "bowl",
     "melamine"
    ],
    "firstSeen": "2026-12-17",
@@ -6770,7 +7356,12 @@
    "price": "31.00",
    "tags": [
     "melamine",
-    "summer"
+    "related pinstripes melamine high riser",
+    "related pinstripes melamine low risers",
+    "related pinstripes melamine round platter",
+    "riser",
+    "summer",
+    "summertime"
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
@@ -6784,7 +7375,11 @@
    "url": "https://norafleming.com/products/pinstripes-melamine-low-risers",
    "price": "31.00",
    "tags": [
-    "melamine"
+    "melamine",
+    "related pinstripes melamine high riser",
+    "related pinstripes melamine low risers",
+    "related pinstripes melamine round platter",
+    "riser"
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
@@ -6798,7 +7393,10 @@
    "url": "https://norafleming.com/products/pinstripes-melamine-round-platter",
    "price": "57.00",
    "tags": [
-    "melamine"
+    "melamine",
+    "related pinstripes melamine high riser",
+    "related pinstripes melamine low risers",
+    "related pinstripes melamine round platter"
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
@@ -6812,7 +7410,9 @@
    "url": "https://norafleming.com/products/pinstripes-melamine-divided-dish",
    "price": "61.00",
    "tags": [
-    "melamine"
+    "melamine",
+    "related pinstripes melamine high riser",
+    "related pinstripes melamine low risers"
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
@@ -6874,8 +7474,17 @@
    "url": "https://norafleming.com/products/pinstripe-melamine-paper-towel-holder",
    "price": "44.00",
    "tags": [
+    "4th of july",
+    "accessory",
+    "appetizer",
+    "happy hour",
+    "home decor",
+    "home dã©cor",
+    "lake house",
     "melamine",
     "nature",
+    "party",
+    "serving piece",
     "summer"
    ],
    "firstSeen": "2026-12-17",
@@ -6920,6 +7529,11 @@
    "url": "https://norafleming.com/products/celebration-circle",
    "price": "37.00",
    "tags": [
+    "celebration",
+    "circle",
+    "personal",
+    "plate",
+    "platter",
     "stoneware"
    ],
    "firstSeen": "2026-12-17",
@@ -7094,8 +7708,10 @@
    "url": "https://norafleming.com/products/pinstripe-utensil-crock",
    "price": "44.00",
    "tags": [
+    "flower vase",
     "melamine",
-    "stoneware"
+    "stoneware",
+    "utensil holder"
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
@@ -7136,6 +7752,7 @@
    "url": "https://norafleming.com/products/super-canister",
    "price": "47.00",
    "tags": [
+    "canister",
     "extra",
     "melamine"
    ],
@@ -7151,6 +7768,7 @@
    "url": "https://norafleming.com/products/super-duper-canister",
    "price": "51.00",
    "tags": [
+    "canister",
     "extra",
     "melamine"
    ],
@@ -7801,7 +8419,18 @@
    "url": "https://norafleming.com/products/plato-ovalado-gift-set",
    "price": "175.00",
    "tags": [
-    "stoneware"
+    "anfora",
+    "gift",
+    "heart",
+    "horse",
+    "horseshoe",
+    "mexico",
+    "oval",
+    "pineapple",
+    "puffy heart",
+    "set",
+    "stoneware",
+    "trio"
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
@@ -8475,7 +9104,10 @@
    "url": "https://norafleming.com/products/keepsake-box",
    "price": "37.00",
    "tags": [
-    "extra"
+    "extra",
+    "gift box",
+    "keepsake",
+    "storage"
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
@@ -8544,7 +9176,14 @@
    "image": "https://cdn.shopify.com/s/files/1/0605/5224/9533/files/frame1.jpg?v=1777407860",
    "url": "https://norafleming.com/products/clearly-a-nora-ble-scalloped-acrylic-frame",
    "price": "51.00",
-   "tags": [],
+   "tags": [
+    "accessory",
+    "acrylic",
+    "frame",
+    "picture",
+    "picture frame",
+    "scalloped"
+   ],
    "firstSeen": "2026-12-17",
    "onSite": true
   },
