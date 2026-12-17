@@ -12,6 +12,8 @@ function friendly(message = '') {
   if (/email not confirmed/i.test(message)) return 'Confirm your email first. Check your inbox for the link.';
   if (/already registered/i.test(message)) return 'That email already has an account. Sign in instead.';
   if (/password should be/i.test(message)) return 'Use a password of at least 6 characters.';
+  if (/rate limit/i.test(message)) return 'Too many emails went out this hour. Try again in an hour.';
+  if (/not authorized/i.test(message)) return 'The app cannot send email to this address yet. Ask Brad to reset it.';
   if (/failed to fetch|network/i.test(message)) return 'No connection. Check your internet and try again.';
   return message || 'Something went wrong. Try again.';
 }

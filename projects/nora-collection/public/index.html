@@ -26,6 +26,7 @@
 
   <main id="main">
     <p id="loading" class="note">Loading…</p>
+    <script>setTimeout(() => { const l = document.getElementById('loading'); if (l && !l.hidden) l.textContent = 'Still loading. Check your connection, then close and reopen the app.'; }, 10000);</script>
 
     <section id="screen-setup" class="panel" hidden>
       <h2>Almost ready</h2>

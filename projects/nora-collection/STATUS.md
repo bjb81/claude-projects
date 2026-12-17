@@ -2,35 +2,38 @@
 
 Live at https://bjb81.github.io/claude-projects/nora-collection/ from `main`. The Supabase URL and publishable key are in `public/config.js` (public by design), so GitHub repository variables are optional. Supabase Auth URL configuration is set: Site URL and Redirect URL are the live link. Brad created his account (bjb81.bradbell@gmail.com) on 2026-12-17.
 
-Live test in Brad's Chrome, signed in as Brad, 2026-12-17: catalog shows 491 of 491; search ("flower power") works; Details opens on a retired piece; Have and Want marks save to the database and survive a reload; My lists shows the counts; status filters and the empty message work; Friends lookup shows a "no account" message for an unknown email and shows the Wants and Has lists for a real one; Account shows the signed in email and catalog date; no console errors. Test marks were removed afterwards (0 marks left). Not tested live: Sign out, Forgot password email, Save friend, phone layout (phone layout is covered by the GitHub browser tests).
+Live test in Brad's Chrome, signed in as Brad, 2026-12-17: catalog shows 491 of 491; search ("flower power") works; Details opens on a retired piece; Have and Want marks save to the database and survive a reload; My lists shows the counts; status filters and the empty message work; Friends lookup shows a "no account" message for an unknown email and shows the Wants and Has lists for a real one; Account shows the signed in email and catalog date; no console errors. Test marks were removed afterwards (0 marks left). Not tested live: Sign out, phone layout (phone layout is covered by the GitHub browser tests).
+
+Live test 2026-12-17 afternoon, signed in as Brad: Friends tab shows Add friend; adding Suzy's email saves her at once (removed and added again to check), typing a friend already saved says so and opens their lists; search ("st. jude" gives 4 of 70 Wants) and the Minis, Bases and More filters work on her lists; the no match message shows. Account page shows the Password panel. "Email me a reset link" came back with Supabase's email rate limit (see Needs Brad), so the email itself was not checked; Site URL and Redirect URL are both the app link, so reset links return to the app.
 
 ## Done
 
 | Area | What | Where |
 |---|---|---|
-| Design | 16 acceptance criteria | `DESIGN.md` |
+| Design | 18 acceptance criteria | `DESIGN.md` |
 | App | Catalog, Have and Want, My lists, Friends by email, account, Home Screen icon. Retired pieces have a closed Details section (theme, season, original price, resale value, variants, notes, source, and a link to a page for the piece). Pieces with no picture show a letter placeholder. | `public/` |
 | Database | Supabase project `my-minis` (free plan, ref sjmzulwfgmwcioekhikq, us-east-2). Migrations `my_minis_setup` and `advisor_fixes` applied. Live test 13 of 13 passed; test accounts deleted afterwards. Only advisor note left: `lists_for_email` can be called by signed in users, which is on purpose (friend lookup). Database password is only in Supabase. | `supabase/setup.sql` |
-| Catalog | 491 pieces: 187 on norafleming.com (read 2026-12-17; gift cards and free store paperwork left out) and 304 retired. | `public/data/catalog.json` |
+| Catalog | 511 pieces (was 491; 20 more came from Suzy's want list). Original 491: 187 on norafleming.com (read 2026-12-17; gift cards and free store paperwork left out) and 304 retired. | `public/data/catalog.json` |
 | Retired pieces and sources | Brad's tracker (93 rows), official Nora Fleming archive at archive.norafleming.com (76 pieces with item number, picture and page), Turnmeyer's complete retired mini checklist (123 pieces added that no other source had), pieces only on Suzy's list (41). 132 retired pieces have an item number, 142 have a description. Every row's `source` column says where its facts and picture came from. | `data/extra-items.csv` |
-| Pictures | 288 of 491 pieces have one: all 187 store pieces, plus 101 retired (76 official archive, 25 retailer listings: Findlay Rowe Designs, Juli's Wearable Art, Coast 2 Coast Collection, Kitchen Kapers, My Secret Garden, Post86 Fiesta reference guide). 203 retired pieces still have none; their notes say "Picture not found yet" (or "Item number and picture not found yet"). eBay and Poshmark seller photos were not used. | `data/extra-items.csv` |
-| Suzy's Have list | 258 of 258 rows point to a catalog piece: 75 by item number, 122 by name, 61 checked by hand. Import SQL regenerated with all 258. Not run: Suzy needs an account first. | `data/suzy-have.json`, `supabase/import-suzy-have.sql` |
+| Pictures | 430 of 511 have one (Dec 17 afternoon: 47 from Suzy's own photos in `public/img/pieces/`, 76 from eBay listing photos, hotlinked). The picture search moved to its own task; handoff in the project files at `nora/pictures-handoff.md`. Earlier: 288 of 491 had one: all 187 store pieces, plus 101 retired (76 official archive, 25 retailer listings: Findlay Rowe Designs, Juli's Wearable Art, Coast 2 Coast Collection, Kitchen Kapers, My Secret Garden, Post86 Fiesta reference guide). 203 retired pieces still have none; their notes say "Picture not found yet" (or "Item number and picture not found yet"). eBay and Poshmark seller photos were not used. | `data/extra-items.csv` |
+| Suzy's Have and Want lists | Have: 258 of 258 matched. Want: 70 of 70 matched (19 pieces added that were only on her want list). Both loaded into her account (suzy.brad.bell@gmail.com) on 2026-12-17. Her account now shows 257 Haves: A466 was unmarked from her account after the load, left as is. | `data/suzy-have.json`, `data/suzy-want.json`, `supabase/import-suzy-*.sql` |
+| Friends | Add friend looks up the email and saves the friend in one step; a friend's Wants and Has lists have the catalog's search and Minis, Bases, More filters | `public/friends.js` |
+| Password | Forgot password? on the sign in screen; Account page can change the password or email a reset link; a reset link opens Set a new password, then the app | `public/app.js` |
 | Guide | README now has the Supabase details and Brad's remaining steps | `README.md` |
 
 ## Tests and how they were run (2026-12-18)
 
 | Check | Result | How |
 |---|---|---|
-| Unit tests (23) | All pass | `node --test "tests/unit/*.test.js"`. New: gift cards are left out; extra items keep only https page links and their source. |
+| Unit tests (25) | All pass | `node --test "tests/unit/*.test.js"`. New: gift cards are left out; extra items keep only https page links and their source. |
 | Database (local) | 8 of 8 pass | `bash tests/db/check-db.sh` (local Postgres with a stand-in for Supabase auth) |
 | Database (live Supabase) | 13 of 13 passed 2026-12-17 | Signed up two test accounts through Supabase auth, checked marks, row level security, friend lookup and the Suzy import, then deleted the test accounts. |
 | Browser tests | Run on GitHub for each push | `python3 scripts/ci_status.py`. Not run in the cloud session: installing Playwright needs Brad's OK. |
 
 ## Needs Brad
 
-1. Nothing blocks the app.
-2. After Suzy makes her account: run `supabase/import-suzy-have.sql` with her email (Claude can run it through Supabase).
-3. Look over the name matches in `data/suzy-have.json` (match "name") and the questions below.
+1. Password reset emails: Supabase's built in email only sends to members of Brad's Supabase team and only a few an hour, so Suzy and other friends cannot get a reset email until a custom email sender (SMTP) is set up in Supabase, Authentication, Emails, SMTP Settings (free options: Resend, or Gmail with an app password). Changing the password from the Account page works without email.
+2. Look over the name matches in `data/suzy-have.json` (match "name") and the questions below.
 
 ## Not done yet
 
