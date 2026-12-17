@@ -1,6 +1,6 @@
-# Status: paused 2026-12-18 (overnight work)
+# Status: live, waiting on Brad's two settings (2026-12-17)
 
-Next session: pull the branch first (`git pull origin claude/nora-collection`). All work is on branch `claude/nora-collection`; nothing is merged to `main`, so nothing is published yet.
+Merged to `main` on 2026-12-17 with Brad's yes, and published to https://bjb81.github.io/claude-projects/nora-collection/ (Test and publish run passed). Checked in Brad's Chrome: the live page shows "Almost ready" because the two GitHub repository variables are still empty (published `config.js` has blank `supabaseUrl` and `supabaseKey`). Once Brad sets them, rerun "Test and publish" (or push any change to `main`) and the app opens. Then test the UI end to end in Chrome.
 
 ## Done
 
