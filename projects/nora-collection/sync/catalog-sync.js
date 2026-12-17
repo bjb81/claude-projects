@@ -123,9 +123,24 @@ export function mergeCatalog(existingItems, freshProducts, extraItems, today) {
   for (const extra of extraItems || []) {
     const cur = byId.get(extra.id);
     if (!cur) byId.set(extra.id, { ...extra, firstSeen: null, onSite: false });
+    else if (!cur.onSite) byId.set(extra.id, refreshRetired(cur, extra));
     else if (!cur.image && extra.image) cur.image = extra.image;
   }
   return sortItems([...byId.values()]);
+}
+
+/**
+ * A retired item that is also in the extra items CSV takes the CSV's filled in
+ * values, so edits to the CSV reach the catalog. Store fields the CSV leaves
+ * empty (url, price, image) are kept, and search tags from both are kept.
+ */
+function refreshRetired(cur, extra) {
+  const out = { ...cur };
+  for (const [key, value] of Object.entries(extra)) {
+    if (key === 'tags') out.tags = [...new Set([...(cur.tags || []), ...value])].sort();
+    else if (key !== 'id' && value !== null && value !== '') out[key] = value;
+  }
+  return out;
 }
 
 const ORDER = { mini: 0, base: 1, other: 2 };

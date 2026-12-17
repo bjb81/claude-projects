@@ -76,3 +76,21 @@ test('AC12 extra items take an id when there is no item number, and keep detail 
 test('AC12 merge refuses to run when the store returns nothing', () => {
   assert.throws(() => mergeCatalog([{ id: 'A1' }], [], [], '2026-12-01'), /no products/);
 });
+
+test('AC12 edits to a retired item in the extra items CSV reach the catalog', () => {
+  const old = [
+    { id: 'x:ole', sku: null, name: 'Ole', category: 'mini', image: null, url: null, price: null, tags: ['everyday'], firstSeen: null, onSite: false },
+    { id: 'A5', sku: 'A5', name: 'store name', category: 'mini', image: 'https://x/a5.jpg', url: 'https://norafleming.com/products/a5', price: '17.00', tags: ['spring'], firstSeen: '2026-11-01', onSite: false }
+  ];
+  const extras = parseExtraCsv('sku,id,name,category,image,season,variants\n,x:ole,Ole!,mini,,Cinco de Mayo,Retired\nA5,,Shower Me,mini,,,A5a Smooth\n');
+  const merged = mergeCatalog(old, [product('A9', 'nine')], extras, '2026-12-17');
+  const byId = Object.fromEntries(merged.map(i => [i.id, i]));
+  assert.equal(byId['x:ole'].name, 'Ole!');
+  assert.deepEqual(byId['x:ole'].tags, ['cinco de mayo', 'everyday']);
+  assert.equal(byId.A5.name, 'Shower Me');
+  assert.equal(byId.A5.variants, 'A5a Smooth');
+  assert.equal(byId.A5.url, 'https://norafleming.com/products/a5');
+  assert.equal(byId.A5.image, 'https://x/a5.jpg');
+  assert.equal(byId.A5.firstSeen, '2026-11-01');
+  assert.equal(byId.A9.onSite, true);
+});

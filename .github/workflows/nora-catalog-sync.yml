@@ -1,0 +1,48 @@
+name: Nora catalog sync
+
+# Weekly, and on demand from the Actions tab: read norafleming.com/products.json,
+# update projects/nora-collection/public/data/catalog.json, and republish the site
+# when the catalog changed. Runs from main only, because the site publishes from main.
+
+on:
+  schedule:
+    - cron: "0 11 * * 1" # Mondays 11:00 UTC (5 or 6 AM in Chicago)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: nora-catalog-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Update the catalog from norafleming.com
+        working-directory: projects/nora-collection
+        run: npm run sync
+      - name: Commit the catalog and republish if it changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          file=projects/nora-collection/public/data/catalog.json
+          if git diff --quiet -- "$file"; then
+            echo "Catalog unchanged. Nothing to publish."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898599+github-actions[bot]@users.noreply.github.com"
+          git add "$file"
+          git commit -m "nora-collection: weekly catalog sync"
+          git push
+          # A push made with the workflow token does not start other workflows,
+          # so start the publish workflow directly.
+          gh workflow run pages.yml --ref main

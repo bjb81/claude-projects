@@ -1,14 +1,15 @@
 // Fetch the Nora Fleming store feed and update public/data/catalog.json.
 // Run: node sync/run-sync.js   (GitHub Actions runs it weekly)
+// NF_FEED_URL, NF_CATALOG_FILE and NF_EXTRA_FILE override the defaults; tests use them.
 import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { mergeCatalog, parseExtraCsv } from './catalog-sync.js';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-const catalogFile = join(root, 'public/data/catalog.json');
-const extraFile = join(root, 'data/extra-items.csv');
-const FEED = 'https://norafleming.com/products.json';
+const catalogFile = process.env.NF_CATALOG_FILE || join(root, 'public/data/catalog.json');
+const extraFile = process.env.NF_EXTRA_FILE || join(root, 'data/extra-items.csv');
+const FEED = process.env.NF_FEED_URL || 'https://norafleming.com/products.json';
 
 async function fetchAll() {
   const all = [];

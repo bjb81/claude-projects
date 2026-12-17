@@ -29,6 +29,11 @@ jobs:
       - name: Run all tests (publishing stops if any fail)
         run: bash scripts/test.sh
       - name: Build site
+        env:
+          # Nora collection app database settings (GitHub repository variables, not secrets:
+          # the Supabase publishable key is meant to be public and row level security guards the data).
+          NF_SUPABASE_URL: ${{ vars.NF_SUPABASE_URL }}
+          NF_SUPABASE_KEY: ${{ vars.NF_SUPABASE_KEY }}
         run: python scripts/build_site.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
