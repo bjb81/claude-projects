@@ -61,7 +61,7 @@ button { font: inherit; cursor: pointer; min-height: 44px; border-radius: 12px; 
 #auth-form .link { display: block; margin: 10px auto 0; }
 .message { min-height: 1.4em; margin: 10px 0 0; color: var(--berry); font-weight: 500; }
 
-#search { margin-bottom: 10px; }
+#search, #friend-search { margin-bottom: 10px; }
 .chips, .segmented { display: flex; gap: 8px; overflow-x: auto; padding: 2px 0 8px; scrollbar-width: none; }
 .chip {
   flex: none; padding: 0 16px; border: 1px solid var(--line); background: var(--platter);

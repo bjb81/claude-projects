@@ -5,13 +5,17 @@ async function openFriends(page) {
   await page.getByRole('link', { name: 'Friends' }).click();
 }
 
+async function addFriend(page, email) {
+  await page.getByLabel("Friend's email").fill(email);
+  await page.getByRole('button', { name: 'Add friend' }).click();
+}
+
 test('AC8 a friend\'s lists show read only', async ({ page }) => {
   await setup(page);
   await openFriends(page);
-  await page.getByLabel("Friend's email").fill('AMY@example.com');
-  await page.getByRole('button', { name: 'View lists' }).click();
+  await addFriend(page, 'AMY@example.com');
   await expect(page.locator('#friend-title')).toHaveText('amy@example.com');
-  const sw = page.getByRole('group', { name: "Friend's list" });
+  const sw = page.getByRole('group', { name: "Friend's list", exact: true });
   await expect(sw.getByRole('button', { name: 'Wants (2)' })).toHaveAttribute('aria-pressed', 'true');
   await expect(page.locator('#friend-grid .card')).toHaveCount(2);
   await expect(page.locator('#friend-grid .mark')).toHaveCount(0);
@@ -20,31 +24,46 @@ test('AC8 a friend\'s lists show read only', async ({ page }) => {
   await expect(page.locator('#friend-grid .card[data-id="A311"] .status')).toHaveText('Has it');
 });
 
-test('AC9 unknown and badly formed emails show clear messages', async ({ page }) => {
+test('AC9 unknown and badly formed emails show clear messages and save nothing', async ({ page }) => {
   await setup(page);
   await openFriends(page);
-  const box = page.getByLabel("Friend's email");
-  await box.fill('nobody@example.com');
-  await page.getByRole('button', { name: 'View lists' }).click();
+  await addFriend(page, 'nobody@example.com');
   await expect(page.locator('#friend-message')).toContainText('No account uses nobody@example.com');
-  await box.fill('amy');
-  await page.getByRole('button', { name: 'View lists' }).click();
+  await addFriend(page, 'amy');
   await expect(page.locator('#friend-message')).toContainText('name@example.com');
   await expect(page.locator('#friend-result')).toBeHidden();
+  await expect(page.locator('.friend-list')).toHaveCount(0);
 });
 
-test('AC10 save a friend, reopen with one tap, and remove', async ({ page }) => {
+test('AC10 Add friend saves at once, reopens with one tap, and removes', async ({ page }) => {
   await setup(page);
   await openFriends(page);
-  await page.getByLabel("Friend's email").fill('amy@example.com');
-  await page.getByRole('button', { name: 'View lists' }).click();
-  await page.getByRole('button', { name: 'Save friend' }).click();
-  await expect(page.getByRole('button', { name: 'Save friend' })).toBeHidden();
+  await addFriend(page, 'amy@example.com');
+  await expect(page.getByRole('button', { name: 'amy@example.com', exact: true })).toBeVisible();
+  await expect(page.getByLabel("Friend's email")).toHaveValue('');
+  await expect(page.getByRole('button', { name: 'Save friend' })).toHaveCount(0);
   await page.reload();
   await openFriends(page);
   await page.getByRole('button', { name: 'amy@example.com', exact: true }).click();
   await expect(page.locator('#friend-grid .card')).toHaveCount(2);
   await page.getByRole('button', { name: 'Remove amy@example.com' }).click();
   await expect(page.locator('.friend-list')).toHaveCount(0);
-  await expect(page.getByRole('button', { name: 'Save friend' })).toBeVisible();
+  await expect(page.locator('#friend-result')).toBeHidden();
+});
+
+test('AC17 search and filter a friend\'s list', async ({ page }) => {
+  await setup(page);
+  await openFriends(page);
+  await addFriend(page, 'amy@example.com');
+  await expect(page.locator('#friend-count')).toHaveText('2 of 2 items');
+  const types = page.getByRole('group', { name: "Friend's list type" });
+  await types.getByRole('button', { name: 'Bases' }).click();
+  await expect(page.locator('#friend-grid .card')).toHaveCount(1);
+  await expect(page.locator('#friend-grid .card[data-id="K9"]')).toBeVisible();
+  await types.getByRole('button', { name: 'All' }).click();
+  await page.getByLabel("Search this friend's list").fill('jolly');
+  await expect(page.locator('#friend-grid .card')).toHaveCount(1);
+  await expect(page.locator('#friend-count')).toHaveText('1 of 2 items');
+  await page.getByLabel("Search this friend's list").fill('zebra');
+  await expect(page.locator('#friend-grid')).toContainText('No items match');
 });

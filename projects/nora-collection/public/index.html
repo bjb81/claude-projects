@@ -77,7 +77,7 @@
         <label for="friend-email">Friend's email</label>
         <div class="row">
           <input id="friend-email" type="email" autocomplete="off" inputmode="email" placeholder="name@example.com">
-          <button type="submit" class="primary">View lists</button>
+          <button type="submit" class="primary">Add friend</button>
         </div>
         <p id="friend-message" class="message" role="alert"></p>
       </form>
@@ -85,9 +85,12 @@
       <div id="friend-result" hidden>
         <div class="result-head">
           <h3 id="friend-title"></h3>
-          <button type="button" id="friend-save" class="secondary small">Save friend</button>
         </div>
         <div class="segmented" role="group" aria-label="Friend's list" id="friend-switch"></div>
+        <label for="friend-search" class="visually-hidden">Search this friend's list</label>
+        <input id="friend-search" type="search" placeholder="Search name, item number, or theme" autocomplete="off">
+        <div class="chips" role="group" aria-label="Friend's list type" id="friend-category"></div>
+        <p id="friend-count" class="note" aria-live="polite"></p>
         <div id="friend-grid" class="grid"></div>
       </div>
     </section>

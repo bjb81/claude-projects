@@ -29,7 +29,7 @@ Track which Nora Fleming items you have and want, and see a friend's lists by th
 3. Filter by type (Minis, Bases, More) and by status (Have, Want, Not marked).
 4. Mark any item Have or Want with one tap; tap again to clear.
 5. My lists: counts and grids of Have and Want.
-6. Friends: enter a friend's email, see their Have and Want lists read only, and save friends for one tap access.
+6. Friends: enter a friend's email and tap Add friend, which saves them at once and shows their Have and Want lists read only, with the same search and type filters as the catalog. Saved friends open with one tap.
 7. Accounts: create account, sign in, sign out, reset password.
 8. Weekly catalog sync from norafleming.com. New items are added, items no longer on the site are marked retired, and nothing is deleted.
 9. Installable to the iPhone Home Screen.
@@ -41,7 +41,7 @@ Track which Nora Fleming items you have and want, and see a friend's lists by th
 | Sign in | Email, password, Sign in, Create account, Forgot password | Sign in |
 | Catalog | Search box, type and status filters, grid of item cards with Have and Want buttons | Mark Have or Want |
 | My lists | Have and Want toggle with counts, grid of items | Review lists |
-| Friends | Email box, View lists, saved friends, friend's Have and Want lists | View a friend's lists |
+| Friends | Email box, Add friend, your friends, friend's Have and Want lists with search and type filters | Add and view a friend |
 | Account | Signed in email, how to share, catalog update date, Sign out | Sign out |
 | Setup needed | Shown only when the database is not connected yet | None |
 
@@ -71,13 +71,14 @@ Row level security: each user reads and writes only their own rows. A friend loo
 | AC7 | My lists shows Have and Want counts and the matching items |
 | AC8 | Entering a friend's email shows their Have and Want lists with no Have or Want buttons |
 | AC9 | An unknown email shows a clear "no account" message; a badly formed email shows a format message |
-| AC10 | A friend can be saved and opened again with one tap, and removed |
+| AC10 | Add friend saves the friend at once (no separate Save step); a saved friend opens again with one tap and can be removed |
 | AC11 | Retired items show a Retired label |
 | AC12 | The sync adds new items, keeps firstSeen, marks missing items retired, merges extra items, and refuses to write when the site returns nothing |
 | AC13 | When the database is not configured, the app shows a setup message instead of breaking |
 | AC14 | Layout fits a 390 px phone with tap targets of at least 44 px |
 | AC15 | Retired items show a closed Details section (theme, season, original price, resale value, variants, notes) when the extra items CSV has them; items with no item number work like any other |
-| AC16 | A Have list kept as a file (Suzy's) matches to catalog items by item number, then by unique name, and turns into SQL that loads it into one account without changing marks already set |
+| AC16 | A Have or Want list kept as a file (Suzy's) matches to catalog items by item number, then by unique name, and turns into SQL that loads it into one account without changing marks already set |
+| AC17 | A friend's list has a search box and Minis, Bases and More filters like the catalog, with a count and a clear message when nothing matches |
 
 ## Test plan
 
@@ -87,12 +88,12 @@ Row level security: each user reads and writes only their own rows. A friend loo
 | AC2, AC3, AC4, AC11 | e2e `catalog.spec.js`, unit `logic.test.js` |
 | AC5, AC6 | e2e `marks.spec.js` |
 | AC7 | e2e `marks.spec.js` |
-| AC8, AC9, AC10 | e2e `friends.spec.js`, unit `logic.test.js` |
+| AC8, AC9, AC10, AC17 | e2e `friends.spec.js`, unit `logic.test.js` |
 | AC12 | unit `sync.test.js`, `run-sync.test.js` |
 | AC13 | e2e `auth.spec.js` |
 | AC14 | e2e `layout.spec.js` |
 | AC15 | e2e `catalog.spec.js` |
-| AC16 | unit `have-list.test.js`; database check `tests/db/check-db.sh` (local Postgres) |
+| AC16 | unit `have-list.test.js`, `want-list.test.js`; database check `tests/db/check-db.sh` (local Postgres) |
 
 Browser tests run against an in memory backend (`backend-memory.js`) with the same interface as the Supabase backend, and a fixture catalog served through Playwright routing.
 
