@@ -1,14 +1,130 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-21",
+ "baseline": "2026-12-14",
  "count": 8,
  "items": [
-  {"id": "A466", "sku": "A466", "name": "twinkle tree", "category": "mini", "image": "icon-180.png", "url": "https://norafleming.com/products/twinkle-tree", "price": "18.00", "tags": ["christmas", "kids", "winter"], "firstSeen": "2026-12-14", "onSite": true},
-  {"id": "A465", "sku": "A465", "name": "jolly old soul", "category": "mini", "image": null, "url": "https://norafleming.com/products/jolly-old-soul", "price": "18.00", "tags": ["christmas", "winter"], "firstSeen": "2026-12-14", "onSite": true},
-  {"id": "A311", "sku": "A311", "name": "University of Wisconsin helmet", "category": "mini", "image": null, "url": "https://norafleming.com/products/uw", "price": "19.00", "tags": ["badgers", "sports", "tailgate"], "firstSeen": "2026-12-14", "onSite": true},
-  {"id": "A93", "sku": "A93", "name": "chicky baby", "category": "mini", "image": null, "url": null, "price": null, "tags": ["easter"], "description": "Chick", "season": "Easter", "variants": "A93a NF Stamp; A93b Smooth", "retail": "$17.00", "firstSeen": null, "onSite": false},
-  {"id": "A02", "sku": "A02", "name": "pumpkin spice", "category": "mini", "image": null, "url": "https://norafleming.com/products/pumpkin-spice", "price": "18.00", "tags": ["fall", "halloween", "thanksgiving"], "firstSeen": "2026-12-14", "onSite": true},
-  {"id": "K9", "sku": "K9", "name": "pinstripes square platter", "category": "base", "image": null, "url": "https://norafleming.com/products/k9", "price": "51.00", "tags": ["stoneware"], "firstSeen": "2026-12-14", "onSite": true},
-  {"id": "MEL15", "sku": "MEL15", "name": "pinstripes melamine chip and dip", "category": "base", "image": null, "url": "https://norafleming.com/products/mel15", "price": "61.00", "tags": ["melamine"], "firstSeen": "2026-12-14", "onSite": true},
-  {"id": "C9B", "sku": "C9B", "name": "pinstripes medium canister", "category": "other", "image": null, "url": "https://norafleming.com/products/c9b", "price": "27.00", "tags": ["extra"], "firstSeen": "2026-12-14", "onSite": true}
+  {
+   "id": "A466",
+   "sku": "A466",
+   "name": "twinkle tree",
+   "category": "mini",
+   "image": "icon-180.png",
+   "url": "https://norafleming.com/products/twinkle-tree",
+   "price": "18.00",
+   "tags": [
+    "christmas",
+    "kids",
+    "winter"
+   ],
+   "firstSeen": "2026-12-21",
+   "onSite": true
+  },
+  {
+   "id": "A465",
+   "sku": "A465",
+   "name": "jolly old soul",
+   "category": "mini",
+   "image": null,
+   "url": "https://norafleming.com/products/jolly-old-soul",
+   "price": "18.00",
+   "tags": [
+    "christmas",
+    "winter"
+   ],
+   "firstSeen": "2026-12-14",
+   "onSite": true
+  },
+  {
+   "id": "A311",
+   "sku": "A311",
+   "name": "University of Wisconsin helmet",
+   "category": "mini",
+   "image": null,
+   "url": "https://norafleming.com/products/uw",
+   "price": "19.00",
+   "tags": [
+    "badgers",
+    "sports",
+    "tailgate"
+   ],
+   "firstSeen": "2026-12-14",
+   "onSite": true
+  },
+  {
+   "id": "A93",
+   "sku": "A93",
+   "name": "chicky baby",
+   "category": "mini",
+   "image": null,
+   "url": null,
+   "price": null,
+   "tags": [
+    "easter"
+   ],
+   "description": "Chick",
+   "season": "Easter",
+   "variants": "A93a NF Stamp; A93b Smooth",
+   "retail": "$17.00",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "A02",
+   "sku": "A02",
+   "name": "pumpkin spice",
+   "category": "mini",
+   "image": null,
+   "url": "https://norafleming.com/products/pumpkin-spice",
+   "price": "18.00",
+   "tags": [
+    "fall",
+    "halloween",
+    "thanksgiving"
+   ],
+   "firstSeen": "2026-12-14",
+   "onSite": true
+  },
+  {
+   "id": "K9",
+   "sku": "K9",
+   "name": "pinstripes square platter",
+   "category": "base",
+   "image": null,
+   "url": "https://norafleming.com/products/k9",
+   "price": "51.00",
+   "tags": [
+    "stoneware"
+   ],
+   "firstSeen": "2026-12-14",
+   "onSite": true
+  },
+  {
+   "id": "MEL15",
+   "sku": "MEL15",
+   "name": "pinstripes melamine chip and dip",
+   "category": "base",
+   "image": null,
+   "url": "https://norafleming.com/products/mel15",
+   "price": "61.00",
+   "tags": [
+    "melamine"
+   ],
+   "firstSeen": "2026-12-14",
+   "onSite": true
+  },
+  {
+   "id": "C9B",
+   "sku": "C9B",
+   "name": "pinstripes medium canister",
+   "category": "other",
+   "image": null,
+   "url": "https://norafleming.com/products/c9b",
+   "price": "27.00",
+   "tags": [
+    "extra"
+   ],
+   "firstSeen": "2026-12-14",
+   "onSite": true
+  }
  ]
 }

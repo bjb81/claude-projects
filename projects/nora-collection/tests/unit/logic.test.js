@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { countMarks, filterItems, formatDate, isValidEmail, nextStatus, normalizeEmail, thumbUrl } from '../../public/logic.js';
+import { isNew, markNew, todayIso, countMarks, filterItems, formatDate, isValidEmail, nextStatus, normalizeEmail, thumbUrl } from '../../public/logic.js';
 
 const items = [
   { id: 'A1', sku: 'A1', name: 'twinkle tree', category: 'mini', tags: ['christmas'] },
@@ -48,4 +48,17 @@ test('photo links and dates', () => {
   assert.equal(thumbUrl(null), null);
   assert.equal(formatDate('2026-12-16'), 'December 16, 2026');
   assert.equal(formatDate(null), 'not yet');
+});
+
+test('AC20 New means first seen after the baseline and within 30 days', () => {
+  const item = d => ({ id: 'X', firstSeen: d });
+  assert.equal(isNew(item('2026-12-21'), '2026-12-17', '2026-12-28'), true);
+  assert.equal(isNew(item('2026-12-21'), '2026-12-17', '2027-01-20'), true);
+  assert.equal(isNew(item('2026-12-21'), '2026-12-17', '2027-01-21'), false);
+  assert.equal(isNew(item('2026-12-17'), '2026-12-17', '2026-12-18'), false, 'starting load is never New');
+  assert.equal(isNew(item(null), '2026-12-17', '2026-12-18'), false, 'retired extras are never New');
+  assert.equal(isNew(item('2026-12-21'), undefined, '2026-12-28'), false, 'no baseline, no badges');
+  const items = markNew([item('2026-12-21'), { id: 'Y', firstSeen: '2026-12-17' }], '2026-12-17', '2026-12-22');
+  assert.deepEqual(filterItems(items, { status: 'new' }).map(i => i.id), ['X']);
+  assert.equal(todayIso(new Date(2026, 11, 5, 23, 30)), '2026-12-05');
 });

@@ -61,6 +61,7 @@ function details(item) {
  */
 export function itemCard(item, status, onMark) {
   const meta = el('p', { class: 'meta' }, el('span', { text: item.sku || 'No item number' }));
+  if (item.isNew) meta.append(el('span', { class: 'new-badge', text: 'New' }));
   if (item.onSite === false) meta.append(el('span', { class: 'retired', text: 'Retired' }));
   const card = el('article', { class: 'card', 'data-id': item.id }, platter(item), el('h3', { class: 'name', text: item.name }), meta, details(item));
   if (onMark) {

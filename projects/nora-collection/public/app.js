@@ -1,5 +1,5 @@
 // App start, sign in, tabs, catalog, and My lists.
-import { CATEGORY_LABELS, STATUS_LABELS, countMarks, filterItems, formatDate, isValidEmail, nextStatus } from './logic.js';
+import { CATEGORY_LABELS, STATUS_LABELS, countMarks, filterItems, formatDate, isValidEmail, markNew, nextStatus, todayIso } from './logic.js';
 import { renderChips, renderGrid, toast, updateCardMarks } from './views.js';
 import { createMemoryBackend } from './backend-memory.js';
 import { createSupabaseBackend } from './backend-supabase.js';
@@ -41,7 +41,7 @@ async function loadCatalog() {
   try {
     const res = await fetch('data/catalog.json', { cache: 'no-cache' });
     const data = await res.json();
-    state.items = data.items || [];
+    state.items = markNew(data.items || [], data.baseline, todayIso());
     state.updated = data.updated;
   } catch {
     toast('The catalog did not load. Check your connection and reload.');
