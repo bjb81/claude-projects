@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-17",
- "count": 517,
+ "count": 523,
  "items": [
   {
    "id": "A466",
@@ -5996,6 +5996,23 @@
    "onSite": false
   },
   {
+   "id": "x:hugs-kisses-red-and-white",
+   "sku": null,
+   "name": "Hugs & Kisses (Red and White)",
+   "category": "mini",
+   "image": null,
+   "url": null,
+   "price": null,
+   "tags": [
+    "xoxo, red and white"
+   ],
+   "description": "XOXO, red and white",
+   "notes": "Added from Shannon's want list. Hugs & Kisses (x:hugs-kisses) is matched to the red and pink XOXO on earlier lists, so this is kept as its own piece. Item number and picture not found yet; check it matches",
+   "source": "Shannon's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
    "id": "x:i-love-ewe",
    "sku": null,
    "name": "I Love Ewe!",
@@ -7890,6 +7907,20 @@
    "onSite": false
   },
   {
+   "id": "x:corner-flatware-holder",
+   "sku": null,
+   "name": "Corner Flatware Holder",
+   "category": "base",
+   "image": null,
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Added from Shannon's want list. Item number, details and picture not found yet. The straight flatware holder is U6",
+   "source": "Shannon's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
    "id": "x:cracker-tray",
    "sku": null,
    "name": "Cracker Tray",
@@ -8088,6 +8119,20 @@
    "onSite": false
   },
   {
+   "id": "x:octagonal-platter-pinstripes",
+   "sku": null,
+   "name": "Octagonal Platter (Pinstripes)",
+   "category": "base",
+   "image": null,
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Added from Shannon's want list. Item number, details and picture not found yet. The plain octagonal platter is O6",
+   "source": "Shannon's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
    "id": "x:pasta-bowl",
    "sku": null,
    "name": "Pasta Bowl",
@@ -8131,6 +8176,20 @@
    "tags": [],
    "notes": "Added from Suzy's list. Item number, details and picture not confirmed yet",
    "source": "Suzy's inventory list; picture: Mercari listing m65971162308",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "x:pedestal-server-pearl",
+   "sku": null,
+   "name": "Pedestal Server (Pearl)",
+   "category": "base",
+   "image": null,
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Added from Shannon's want list (her name: pedestal server pearl). Item number, details and picture not found yet. Other pedestal servers: Swiss Dot is C3, plain is x:pedestal-server",
+   "source": "Shannon's want list",
    "firstSeen": null,
    "onSite": false
   },
@@ -8205,6 +8264,25 @@
    "onSite": false
   },
   {
+   "id": "x:round-server-pinstripes",
+   "sku": null,
+   "name": "Round Server (Pinstripes)",
+   "category": "base",
+   "image": "https://juliswearableart.com/cdn/shop/products/nora-fleming-pinstripes-round-server-872430.jpg?v=1742756557",
+   "url": "https://juliswearableart.com/products/nora-fleming-pinstripes-round-server",
+   "price": null,
+   "tags": [
+    "13.5 inch round stoneware server with the pinstripes border",
+    "stoneware"
+   ],
+   "description": "13.5 inch round stoneware server with the pinstripes border",
+   "season": "Stoneware",
+   "notes": "Added from Shannon's want list. Item number not found yet. The plain round server is B9",
+   "source": "Shannon's want list; Juli's Wearable Art retailer listing, read 2026-12-17",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
    "id": "x:round-server-swiss-dot",
    "sku": null,
    "name": "Round Server (Swiss Dot)",
@@ -8229,6 +8307,20 @@
    "tags": [],
    "notes": "Added from Suzy's list. Item number, details and picture not confirmed yet",
    "source": "Suzy's inventory list; picture: eBay listing 327511887476",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "x:soap-and-lotion-set",
+   "sku": null,
+   "name": "Soap and Lotion Set",
+   "category": "base",
+   "image": null,
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Added from Shannon's want list. Item number, details and picture not found yet. Not the Soap Dish Set (SD01)",
+   "source": "Shannon's want list",
    "firstSeen": null,
    "onSite": false
   },

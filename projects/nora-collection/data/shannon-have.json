@@ -1,0 +1,681 @@
+{
+ "owner": "Shannon",
+ "status": "have",
+ "source": "Brad's message in the app on 2026-12-17 (her have list, name then description)",
+ "count": 84,
+ "howToRead": "itemId is the catalog item this row maps to. match is name (the name matched exactly one catalog item) or checked (matched by hand; notes says why).",
+ "items": [
+  {
+   "code": null,
+   "name": "pumpkin spice - two pumpkins",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A02",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "stars & stripes forever - american flag",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A18",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "be mine - red heart",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A23",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "irish at heart - shamrock",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A28",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "santa stops here - santa hat",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A43",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "touchdown! - football",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A46",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "hole in one - golf ball",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A57",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "hot stuff! - grill",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A63",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "top of the class - graduation hat",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A64",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "chillin' chair blue - blue adirondack chair",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A67",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "witchful thinking! - witch hat",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A68",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "spot o' irish - st patty hat",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A87",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "24 carrots - carrot",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A92",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "champagne celebration! - champagne",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A94",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "no two alike! - snowflake",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A106",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "jingle toes - elf feet",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A143",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "just like the griswolds! - woody w tree",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A147",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "sunning & funning! - flip flops",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A156",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "deck the halls - red ornament",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A171",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "it's a love thing? - conversation hearts",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A178",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "sleigh bells ring - sleigh",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A198",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "a tisket, a tasket - basket w eggs",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A214",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "catch some fun! - baseball mitt",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A217",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "candyland lane - gingerbread house",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A218",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "hoop there it is! - basketball",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A233",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "down the chimney - santa legs",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A256",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "up, up, and away! - balloons",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A277",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "keep cool! - melted popsicle",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A279",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "oh gnome you didn't - spring gnome",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A288",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "home, sweet home - house",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A289",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "put a ring on it - diamond ring",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A296",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "love notes - valentine envelope",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A297",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "you wanna piece of me? - pumpkin pie slice",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A299",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "fired up - campfire",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A400",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "it’s paw-ty time - paw",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A404",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "peppermint dreams - peppermint",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A405",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "here comes the sun - sun",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A408",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "slice, slice baby! - pizza in pan",
+   "type": "Mini",
+   "notes": "Retired (Class of 2026)",
+   "itemId": "A414",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "you knead this - bread basket",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A416",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "chews wisely - machine",
+   "type": "Mini",
+   "notes": "Retired (Class of 2026)",
+   "itemId": "A417",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "for the bun of it - hamburger",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A429",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "heat wave - chili pepper",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A430",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "baggin rights - bags/cornhole set",
+   "type": "Mini",
+   "notes": "Retired (Class of 2026)",
+   "itemId": "A431",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "Coke bottle",
+   "type": "Mini",
+   "notes": "Retired (Class of 2026)",
+   "itemId": "A432",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "ice cold - red cooler",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A434",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "ho ho whoa! - winter sled",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A444",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "salt & pepper - pinstripes",
+   "type": "Base",
+   "notes": "pinstripes salt & pepper shakers",
+   "itemId": "S9",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "have a ball - beach ball",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A14",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "happy birthday - birthday cake",
+   "type": "Mini",
+   "notes": "Birthday Cake mini; her name for it is happy birthday (same as earlier lists)",
+   "itemId": "A20",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "basketball",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:basketball",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "big guy's boots - santa boot",
+   "type": "Mini",
+   "notes": "matched by hand on earlier lists",
+   "itemId": "A89",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "surf's up! - woody wagon",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A127",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "fill me up - red cup",
+   "type": "Mini",
+   "notes": "Retired (Class of 2026)",
+   "itemId": "A144",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "from the vine - wine bottle",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A186",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "best birthday ever! - candle holder cake",
+   "type": "Mini",
+   "notes": "Retired",
+   "itemId": "A194",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "beer me! - beer can",
+   "type": "Mini",
+   "notes": "Retired",
+   "itemId": "A199",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "carved cutie - jack o' lantern",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A216",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "jumpin' puddles - green wellies",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A227",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "chicago dog - hot dog",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A231",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "smooches! - lips",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A249",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "we gather together - pilgrim hat",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A252",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "spooky spaces - haunted house",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A253",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "bon appetit - spoon fork & knife",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A259",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "hugs & kisses - xoxo - red and pink",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:hugs-kisses",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "loyalty friendship love - claddagh",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A264",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "can't touch this - cactus",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A266",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "get lit! - christmas lights",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A268",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "PEEPS® bunny - blue bunny",
+   "type": "Mini",
+   "notes": "matched by hand on earlier lists",
+   "itemId": "A273",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "winner, winner! - trophy",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A275",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "Rudolph - the Red-Nosed Reindeer",
+   "type": "Mini",
+   "notes": "Rudolph the Red-Nosed Reindeer",
+   "itemId": "A285",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "jumpin' puddles - yellow - St. Jude mini #8",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A292",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "on a roll - sushi",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A294",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "cup of ambition - coffee cup",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A295",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "color me happy - St. Jude mini #9",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A413",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "happy fry day - french fries",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A415",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "rectangle revamp",
+   "type": "Base",
+   "notes": null,
+   "itemId": "F6B",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "Fiesta round platter and mini set",
+   "type": "Base",
+   "notes": null,
+   "itemId": "x:fiesta-round-platter-and-mini-set",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "Fiesta pie plate and mini set",
+   "type": "Base",
+   "notes": null,
+   "itemId": "x:fiesta-pie-plate-and-mini-set",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "Fiesta bread tray and mini set",
+   "type": "Base",
+   "notes": "matched by hand on earlier lists",
+   "itemId": "x:fiesta-bread-tray-and-mini-set",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "napkin & candy holder",
+   "type": "Base",
+   "notes": "matched by hand on earlier lists",
+   "itemId": "M9",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "melamine square sectioned server",
+   "type": "Base",
+   "notes": "same name as MEL01 on Suzy's want list",
+   "itemId": "MEL01",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "melamine guest towel holder",
+   "type": "Base",
+   "notes": "Retired (Class of 2026)",
+   "itemId": "MEL14",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "cracker tray",
+   "type": "Base",
+   "notes": null,
+   "itemId": "x:cracker-tray",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "bread tray",
+   "type": "Base",
+   "notes": null,
+   "itemId": "Y5",
+   "match": "name"
+  }
+ ]
+}

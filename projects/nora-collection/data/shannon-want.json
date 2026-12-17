@@ -1,0 +1,905 @@
+{
+ "owner": "Shannon",
+ "status": "want",
+ "source": "Brad's message in the app on 2026-12-17 (her want list, name then description)",
+ "count": 112,
+ "howToRead": "itemId is the catalog item this row maps to. match is name (the name matched exactly one catalog item) or checked (matched by hand; notes says why).",
+ "items": [
+  {
+   "code": null,
+   "name": "cheery cherries - cherries",
+   "type": "Mini",
+   "notes": "Active ($18)",
+   "itemId": "A453",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "beach, plase! - beach ball",
+   "type": "Mini",
+   "notes": "matched by hand on earlier lists",
+   "itemId": "A458",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "they're all for you - stack of presents",
+   "type": "Mini",
+   "notes": "Retired",
+   "itemId": "A21",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "in the breeze - palm tree",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A29",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "flower power - gerber daisy",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A41",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "taste of summer - watermelon",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A44",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "gobble gobble! - turkey",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A47",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "home of the free - uncle sam hat",
+   "type": "Mini",
+   "notes": "current store piece; a retired version A53B also exists",
+   "itemId": "A53",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "lime & salt, please! - margarita",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A130",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "juicy fruit - strawberry",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A142",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "autumn's bounty - cornucopia",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A162",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "frosty pal - snowman",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A172",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "lemon squeeze - lemon",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A203",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "winter songbird - cardinal",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A204",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "tickled pink - flamingo",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A205",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "main squeeze - ketchup & mustard",
+   "type": "Mini",
+   "notes": "Retired (Class of 2026)",
+   "itemId": "A230",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "gimme s'more - s'more dessert",
+   "type": "Mini",
+   "notes": "matched by hand on earlier lists",
+   "itemId": "A258",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "roses are red - red rose",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A276",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "falling for you - maple leaf",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A290",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "louiville helmet - cardinals helmet",
+   "type": "Mini",
+   "notes": "University of Louisville helmet",
+   "itemId": "A336",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "hello, gorgeous! - lipstick",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A407",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "love blooms here - windowbox",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A409",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "hats off to 20 years! - 20th anniversary party hat",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A411",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "deck the halls - blue ornament",
+   "type": "Mini",
+   "notes": "Retired (Class of 2026)",
+   "itemId": "A424",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "sweet on you - chocolate strawberry",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A425",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "wakey wakey - egg and bacon",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A440",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "sip happens - travel tumbler",
+   "type": "Mini",
+   "notes": "Retired (Class of 2026)",
+   "itemId": "A443",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "red, white, and balloon - hot air balloon",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A452",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "porch pal - goose",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A454",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "maple cracker round",
+   "type": "Base",
+   "notes": null,
+   "itemId": "CR4",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "melamine chip & dip",
+   "type": "Base",
+   "notes": "pinstripes melamine chip and dip, as for Suzy",
+   "itemId": "MEL15",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "melamine divided dish",
+   "type": "Base",
+   "notes": "only divided dish in the catalog (pinstripes) (same as earlier lists)",
+   "itemId": "MEL16B",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "bread tray - pinstripes",
+   "type": "Base",
+   "notes": "pinstripes bread tray, not plain Y5 (same as earlier lists)",
+   "itemId": "Y9",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "party time - party hat",
+   "type": "Mini",
+   "notes": "catalog name is Party Hat; no piece named party time, so check it",
+   "itemId": "A01",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "shower me - umbrella",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A05",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "falling leaves - leaf on acorn",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A07",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "easter fun - easter egg (white polka dot)",
+   "type": "Mini",
+   "notes": "only Easter Fun in the catalog; its notes say striped egg, her list says white polka dot, so worth a check (same as earlier lists)",
+   "itemId": "A10",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "sport-o - multiple sports items",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A17",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "prickly party - cactus",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A31",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "'tini - martini",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:tini",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "seaside celebration - lobster",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A42",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "tasty topper - ketchup & mustard",
+   "type": "Mini",
+   "notes": "Ketchup & Mustard, described as Tasty Topper (same as earlier lists)",
+   "itemId": "A54",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "ice cream cone",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:ice-cream-cone",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "sea star - starfish",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A66",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "christmas stocking",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:christmas-stocking",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "¡olé! - sombrero",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A76",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "poker cards",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:poker-cards",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "books",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A082",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "laced egg",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:laced-egg",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "hamburger",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A085",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "skull",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:skull",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "gourd",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:gourd",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "black and white bow - toothpick holder",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A103",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "pretty pinecone brown/gold - pinecone (brown/gold)",
+   "type": "Mini",
+   "notes": "brown and gold pinecone, not plain A110",
+   "itemId": "A111",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "boo buddy - ghost",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A116",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "harvest happiness - squash green",
+   "type": "Mini",
+   "notes": "green squash is the first Harvest Happiness; the orange one is A160 (same as earlier lists)",
+   "itemId": "A124",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "jockey silk orange",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:jockey-silk-orange",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "popcorn",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A132",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "hugs & kisses - XOXO red and white",
+   "type": "Mini",
+   "notes": "new: red and white XOXO; red and pink is x:hugs-kisses",
+   "itemId": "x:hugs-kisses-red-and-white",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "love luck & laughter - horseshoe",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:love-luck-laughter",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "be mine - pink - pink heart",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A154",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "i'll drink to that! - beer mug",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:i-ll-drink-to-that",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "harvest happiness - orange squash",
+   "type": "Mini",
+   "notes": "Harvest Happiness Orange (same as earlier lists)",
+   "itemId": "A160",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "tiptoe through 'em - yellow tulip",
+   "type": "Mini",
+   "notes": "Tip Toe Thru 'Em tulip",
+   "itemId": "A180",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "golden wishes - white gift",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A185",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "cherry on top - cherry pie",
+   "type": "Mini",
+   "notes": "Retired",
+   "itemId": "A188",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "trim the tree - green ornament",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A190",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "easter egg-citement - periwinkle egg",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A193",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "castles in the sand - blue pail",
+   "type": "Mini",
+   "notes": "Castle in the Sand pail",
+   "itemId": "A202",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "oh, deer! - white reindeer",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A208",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "warm me up - coffee cup",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:warm-me-up",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "haunted hand - scary hand",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:haunted-hand",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "okey dokey artichokey - artichoke",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:okey-dokey-artichokey",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "sparkly star - red, white, and blue star",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A219",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "party animal - piñata",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A222",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "wrap it up! - red bow",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:wrap-it-up-red",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "peace out! - peace sign",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A241",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "happy place - smile face",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:happy-place",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "PEEPS® bunny - purple bunny",
+   "type": "Mini",
+   "notes": "purple PEEPS bunny; the blue one is A273 (same as earlier lists)",
+   "itemId": "x:peeps-bunny-purple",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "over the rainbow - rainbow",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A270",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "enchanted! - gold crown",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A272",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "deck the halls - green ornament",
+   "type": "Mini",
+   "notes": "matched by hand on earlier lists",
+   "itemId": "x:green-ornament",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "christmas pickle - pickle ornament",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A283",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "wrap it up! - green bow",
+   "type": "Mini",
+   "notes": "matched by hand on earlier lists",
+   "itemId": "A418",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "pearlized pumpkin",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:pearlized-pumpkin",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "round server",
+   "type": "Base",
+   "notes": "plain round server; a Swiss Dot round server also exists (same as earlier lists)",
+   "itemId": "B9",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "round server - pinstripes",
+   "type": "Base",
+   "notes": "new to the catalog; plain round server is B9",
+   "itemId": "x:round-server-pinstripes",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "pedestal server pearl",
+   "type": "Base",
+   "notes": "new to the catalog; not Swiss Dot C3 or plain pedestal",
+   "itemId": "x:pedestal-server-pearl",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "pedestal server",
+   "type": "Base",
+   "notes": "matched by hand on earlier lists",
+   "itemId": "x:pedestal-server",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "appetizer board triangle insert",
+   "type": "Base",
+   "notes": "matched by hand on earlier lists",
+   "itemId": "x:appetizer-board-triangle-insert",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "updated garnish dish",
+   "type": "Base",
+   "notes": "plain garnish dish; pinstripes G9 and Swiss Dot versions also exist (same as earlier lists)",
+   "itemId": "I5",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "square platter",
+   "type": "Base",
+   "notes": null,
+   "itemId": "K5",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "walnut lazy susan",
+   "type": "Base",
+   "notes": null,
+   "itemId": "L4",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "maple lazy suzan",
+   "type": "Base",
+   "notes": "matched by hand on earlier lists",
+   "itemId": "L4M",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "vertical napkin holder",
+   "type": "Base",
+   "notes": null,
+   "itemId": "x:vertical-napkin-holder",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "melamine oval server",
+   "type": "Base",
+   "notes": "matched by hand on earlier lists",
+   "itemId": "x:melamine-oval-server",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "melamine chip & dip",
+   "type": "Base",
+   "notes": "pinstripes melamine chip and dip, as for Suzy",
+   "itemId": "MEL15",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "mel dainty dishes pastels",
+   "type": "Base",
+   "notes": "same piece as on Suzy's list (same as earlier lists)",
+   "itemId": "x:melamine-dainty-dishes-pastels",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "mel dainty dishes brights - pinstripes",
+   "type": "Base",
+   "notes": "added to the catalog from Kris's list; same match as hers",
+   "itemId": "MEL09",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "melamine tray - pinstripes",
+   "type": "Base",
+   "notes": "matched by hand on earlier lists",
+   "itemId": "MEL12",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "maple tidbit dish",
+   "type": "Base",
+   "notes": null,
+   "itemId": "N4M",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "chip and dip",
+   "type": "Base",
+   "notes": null,
+   "itemId": "x:chip-and-dip",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "octagonal platter",
+   "type": "Base",
+   "notes": null,
+   "itemId": "O6",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "octagonal platter - pinstripes",
+   "type": "Base",
+   "notes": "new to the catalog; plain is O6",
+   "itemId": "x:octagonal-platter-pinstripes",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "updated salt & pepper",
+   "type": "Base",
+   "notes": null,
+   "itemId": "S6B",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "soap and lotion set",
+   "type": "Base",
+   "notes": "new to the catalog; not Soap Dish Set SD01",
+   "itemId": "x:soap-and-lotion-set",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "cheers sign",
+   "type": "Other",
+   "notes": null,
+   "itemId": "SG01",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "oval server swiss dot",
+   "type": "Base",
+   "notes": null,
+   "itemId": "T3",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "oval server",
+   "type": "Base",
+   "notes": null,
+   "itemId": "T5",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "triple dish",
+   "type": "Base",
+   "notes": null,
+   "itemId": "T6",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "flatware holder straight",
+   "type": "Base",
+   "notes": null,
+   "itemId": "U6",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "corner flatware holder",
+   "type": "Base",
+   "notes": "new to the catalog; straight holder is U6",
+   "itemId": "x:corner-flatware-holder",
+   "match": "checked"
+  }
+ ]
+}
