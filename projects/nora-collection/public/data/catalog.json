@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-17",
- "count": 491,
+ "count": 511,
  "items": [
   {
    "id": "A466",
@@ -1826,6 +1826,24 @@
    "onSite": false
   },
   {
+   "id": "A291",
+   "sku": "A291",
+   "name": "Butterfly Flutter-by 2023",
+   "category": "mini",
+   "image": "img/pieces/A291.jpg",
+   "url": null,
+   "price": null,
+   "tags": [
+    "limited edition",
+    "spring"
+   ],
+   "season": "Spring / Limited Edition",
+   "notes": "Retired. Item number A291 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
    "id": "A290",
    "sku": "A290",
    "name": "falling for you",
@@ -2348,6 +2366,26 @@
    "onSite": true
   },
   {
+   "id": "A255",
+   "sku": "A255",
+   "name": "All Aboard St. Jude",
+   "category": "mini",
+   "image": "img/pieces/A255.jpg",
+   "url": null,
+   "price": null,
+   "tags": [
+    "charity",
+    "st. jude",
+    "train"
+   ],
+   "description": "Train",
+   "season": "Charity / St. Jude",
+   "notes": "Retired. Item number A255 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
    "id": "A254",
    "sku": "A254",
    "name": "polar brrr!",
@@ -2440,6 +2478,42 @@
    "retail": "$17.00",
    "notes": "Item number A249 from the official Nora Fleming archive",
    "source": "Brad's retired pieces tracker; picture and page: Official Nora Fleming archive (archive.norafleming.com)",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "A247",
+   "sku": "A247",
+   "name": "Butterfly Flutter-by 2020/21/22",
+   "category": "mini",
+   "image": "img/pieces/A247.jpg",
+   "url": null,
+   "price": null,
+   "tags": [
+    "limited edition",
+    "spring"
+   ],
+   "season": "Spring / Limited Edition",
+   "notes": "Retired. Item number A247 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "A245",
+   "sku": "A245",
+   "name": "Inch By Inch St. Jude",
+   "category": "mini",
+   "image": "img/pieces/A245.jpg",
+   "url": null,
+   "price": null,
+   "tags": [
+    "charity",
+    "st. jude"
+   ],
+   "season": "Charity / St. Jude",
+   "notes": "Retired. Item number A245 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
    "firstSeen": null,
    "onSite": false
   },
@@ -2655,6 +2729,24 @@
    "onSite": true
   },
   {
+   "id": "A229",
+   "sku": "A229",
+   "name": "Lots Of Love St. Jude",
+   "category": "mini",
+   "image": "img/pieces/A229.jpg",
+   "url": null,
+   "price": null,
+   "tags": [
+    "charity",
+    "st. jude"
+   ],
+   "season": "Charity / St. Jude",
+   "notes": "Retired. Item number A229 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
    "id": "A227",
    "sku": "A227",
    "name": "Jumpin' Puddles",
@@ -2781,6 +2873,38 @@
    "onSite": true
   },
   {
+   "id": "A220",
+   "sku": "A220",
+   "name": "Bear Hug St. Jude",
+   "category": "mini",
+   "image": "img/pieces/A220.jpg",
+   "url": null,
+   "price": null,
+   "tags": [
+    "charity",
+    "st. jude"
+   ],
+   "season": "Charity / St. Jude",
+   "notes": "Retired. Item number A220 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "A219",
+   "sku": "A219",
+   "name": "Sparkly Star",
+   "category": "mini",
+   "image": "img/pieces/A219.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Item number A219 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
    "id": "A218",
    "sku": "A218",
    "name": "candyland lane",
@@ -2861,6 +2985,24 @@
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
+  },
+  {
+   "id": "A211",
+   "sku": "A211",
+   "name": "Butterfly Flutter-by 2018",
+   "category": "mini",
+   "image": "img/pieces/A211.jpg",
+   "url": null,
+   "price": null,
+   "tags": [
+    "limited edition",
+    "spring"
+   ],
+   "season": "Spring / Limited Edition",
+   "notes": "Retired. Item number A211 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
   },
   {
    "id": "A208",
@@ -3048,6 +3190,24 @@
    "onSite": true
   },
   {
+   "id": "A197",
+   "sku": "A197",
+   "name": "Butterfly Flutter-by 2017",
+   "category": "mini",
+   "image": "img/pieces/A197.jpg",
+   "url": null,
+   "price": null,
+   "tags": [
+    "limited edition",
+    "spring"
+   ],
+   "season": "Spring / Limited Edition",
+   "notes": "Retired. Item number A197 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
    "id": "A194",
    "sku": "A194",
    "name": "Best Birthday Ever",
@@ -3068,6 +3228,34 @@
    "onSite": false
   },
   {
+   "id": "A193",
+   "sku": "A193",
+   "name": "Easter Egg-citement",
+   "category": "mini",
+   "image": "img/pieces/A193.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Item number A193 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "A192",
+   "sku": "A192",
+   "name": "Independence Bow",
+   "category": "mini",
+   "image": "img/pieces/A192.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Item number A192 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
    "id": "A191",
    "sku": "A191",
    "name": "ohhh, baby!",
@@ -3077,6 +3265,20 @@
    "price": null,
    "tags": [],
    "source": "Official Nora Fleming archive (archive.norafleming.com)",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "A190",
+   "sku": "A190",
+   "name": "Trim The Tree",
+   "category": "mini",
+   "image": "img/pieces/A190.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Item number A190 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
    "firstSeen": null,
    "onSite": false
   },
@@ -3120,6 +3322,24 @@
    "price": null,
    "tags": [],
    "source": "Official Nora Fleming archive (archive.norafleming.com)",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "A181",
+   "sku": "A181",
+   "name": "Butterfly Flutter-by 2016",
+   "category": "mini",
+   "image": "img/pieces/A181.jpg",
+   "url": null,
+   "price": null,
+   "tags": [
+    "limited edition",
+    "spring"
+   ],
+   "season": "Spring / Limited Edition",
+   "notes": "Retired. Item number A181 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
    "firstSeen": null,
    "onSite": false
   },
@@ -3182,6 +3402,20 @@
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
+  },
+  {
+   "id": "A175",
+   "sku": "A175",
+   "name": "Magic Of Christmas",
+   "category": "mini",
+   "image": "img/pieces/A175.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Item number A175 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
   },
   {
    "id": "A174",
@@ -3258,6 +3492,20 @@
    "onSite": true
   },
   {
+   "id": "A164",
+   "sku": "A164",
+   "name": "Music To My Ear",
+   "category": "mini",
+   "image": "img/pieces/A164.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Item number A164 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
    "id": "A162",
    "sku": "A162",
    "name": "autumn's bounty",
@@ -3277,6 +3525,55 @@
    "onSite": true
   },
   {
+   "id": "A161",
+   "sku": "A161",
+   "name": "Butterfly Flutter-by 2015",
+   "category": "mini",
+   "image": "img/pieces/A161.jpg",
+   "url": null,
+   "price": null,
+   "tags": [
+    "limited edition",
+    "spring"
+   ],
+   "season": "Spring / Limited Edition",
+   "notes": "Retired. Item number A161 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "A160",
+   "sku": "A160",
+   "name": "Harvest Happiness Orange",
+   "category": "mini",
+   "image": "img/pieces/A160.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Item number A160 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "A158",
+   "sku": "A158",
+   "name": "Garden Of Joy (Red)",
+   "category": "mini",
+   "image": "img/pieces/A158.jpg",
+   "url": null,
+   "price": null,
+   "tags": [
+    "red topiary"
+   ],
+   "description": "Red topiary",
+   "notes": "Retired. Item number A158 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
    "id": "A156",
    "sku": "A156",
    "name": "sunning & funning",
@@ -3293,6 +3590,65 @@
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
+  },
+  {
+   "id": "A154",
+   "sku": "A154",
+   "name": "Be Mine Pink",
+   "category": "mini",
+   "image": "img/pieces/A154.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Item number A154 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "A153",
+   "sku": "A153",
+   "name": "Buzzy Bee",
+   "category": "mini",
+   "image": "img/pieces/A153.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Item number A153 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "A151",
+   "sku": "A151",
+   "name": "Gone Haunting",
+   "category": "mini",
+   "image": "img/pieces/A151.jpg",
+   "url": null,
+   "price": null,
+   "tags": [
+    "tombstone"
+   ],
+   "description": "Tombstone",
+   "notes": "Retired. Item number A151 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "A148",
+   "sku": "A148",
+   "name": "Grapes",
+   "category": "mini",
+   "image": "img/pieces/A148.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Item number A148 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
   },
   {
    "id": "A147",
@@ -3373,6 +3729,20 @@
    "onSite": true
   },
   {
+   "id": "A141",
+   "sku": "A141",
+   "name": "Trick Or Treat",
+   "category": "mini",
+   "image": "img/pieces/A141.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Item number A141 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
    "id": "A136",
    "sku": "A136",
    "name": "sail me away",
@@ -3382,6 +3752,34 @@
    "price": null,
    "tags": [],
    "source": "Official Nora Fleming archive (archive.norafleming.com)",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "A135",
+   "sku": "A135",
+   "name": "Preppy Whale",
+   "category": "mini",
+   "image": "img/pieces/A135.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Item number A135 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "A132",
+   "sku": "A132",
+   "name": "Popcorn",
+   "category": "mini",
+   "image": "img/pieces/A132.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Item number A132 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
    "firstSeen": null,
    "onSite": false
   },
@@ -3425,6 +3823,34 @@
    "onSite": false
   },
   {
+   "id": "A125",
+   "sku": "A125",
+   "name": "Witchy Feet",
+   "category": "mini",
+   "image": "img/pieces/A125.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Item number A125 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "A124",
+   "sku": "A124",
+   "name": "Harvest Happiness",
+   "category": "mini",
+   "image": "img/pieces/A124.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Item number A124 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
    "id": "A122",
    "sku": "A122",
    "name": "star of david",
@@ -3442,6 +3868,51 @@
    "onSite": true
   },
   {
+   "id": "A119",
+   "sku": "A119",
+   "name": "Party Perfect Blue",
+   "category": "mini",
+   "image": "img/pieces/A119.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Item number A119 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "A118",
+   "sku": "A118",
+   "name": "Party Perfect Pink",
+   "category": "mini",
+   "image": "img/pieces/A118.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Item number A118 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "A116",
+   "sku": "A116",
+   "name": "Boo Buddy",
+   "category": "mini",
+   "image": "img/pieces/A116.jpg",
+   "url": null,
+   "price": null,
+   "tags": [
+    "ghost"
+   ],
+   "description": "Ghost",
+   "notes": "Retired. Item number A116 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
    "id": "A115",
    "sku": "A115",
    "name": "lil’ ladybug",
@@ -3451,6 +3922,51 @@
    "price": null,
    "tags": [],
    "source": "Official Nora Fleming archive (archive.norafleming.com)",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "A114",
+   "sku": "A114",
+   "name": "Slow Down & Enjoy",
+   "category": "mini",
+   "image": "img/pieces/A114.jpg",
+   "url": null,
+   "price": null,
+   "tags": [
+    "turtle"
+   ],
+   "description": "Turtle",
+   "notes": "Retired. Item number A114 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "A113",
+   "sku": "A113",
+   "name": "Wreath",
+   "category": "mini",
+   "image": "img/pieces/A113.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Item number A113 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "A111",
+   "sku": "A111",
+   "name": "Pretty Pinecone Brown and Gold",
+   "category": "mini",
+   "image": "img/pieces/A111.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Item number A111 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
    "firstSeen": null,
    "onSite": false
   },
@@ -3473,6 +3989,34 @@
    "retail": "$17.00",
    "notes": "Item number A110 from the official Nora Fleming archive",
    "source": "Brad's retired pieces tracker; picture and page: Official Nora Fleming archive (archive.norafleming.com)",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "A109",
+   "sku": "A109",
+   "name": "High Heel",
+   "category": "mini",
+   "image": "img/pieces/A109.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Item number A109 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "A107",
+   "sku": "A107",
+   "name": "Wedding Cake",
+   "category": "mini",
+   "image": "img/pieces/A107.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Item number A107 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
    "firstSeen": null,
    "onSite": false
   },
@@ -3538,6 +4082,20 @@
    "resale": "194.99",
    "notes": "Picture not found yet.",
    "source": "Brad's retired pieces tracker",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "A103",
+   "sku": "A103",
+   "name": "Black and White Bow",
+   "category": "mini",
+   "image": "img/pieces/A103.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Item number A103 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
    "firstSeen": null,
    "onSite": false
   },
@@ -3630,6 +4188,20 @@
    "onSite": true
   },
   {
+   "id": "A090",
+   "sku": "A090",
+   "name": "Holiday Gift Red",
+   "category": "mini",
+   "image": "img/pieces/A090.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Item number A090 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
    "id": "A89",
    "sku": "A89",
    "name": "Big Guy's Boot",
@@ -3667,6 +4239,48 @@
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
+  },
+  {
+   "id": "A085",
+   "sku": "A085",
+   "name": "Hamburger",
+   "category": "mini",
+   "image": "img/pieces/A085.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Item number A085 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "A082",
+   "sku": "A082",
+   "name": "Books",
+   "category": "mini",
+   "image": "img/pieces/A082.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Item number A082 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "A079",
+   "sku": "A079",
+   "name": "Cosmo",
+   "category": "mini",
+   "image": "img/pieces/A079.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Item number A079 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
   },
   {
    "id": "A76",
@@ -3769,6 +4383,23 @@
    "price": null,
    "tags": [],
    "source": "Official Nora Fleming archive (archive.norafleming.com)",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "A065",
+   "sku": "A065",
+   "name": "She Says Yes",
+   "category": "mini",
+   "image": "img/pieces/A065.jpg",
+   "url": null,
+   "price": null,
+   "tags": [
+    "ring"
+   ],
+   "description": "Ring",
+   "notes": "Retired. Item number A065 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
    "firstSeen": null,
    "onSite": false
   },
@@ -3965,6 +4596,37 @@
    "price": null,
    "tags": [],
    "source": "Official Nora Fleming archive (archive.norafleming.com)",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "A052",
+   "sku": "A052",
+   "name": "Funky Fungi (red)",
+   "category": "mini",
+   "image": "img/pieces/A052.jpg",
+   "url": null,
+   "price": null,
+   "tags": [
+    "red and white spotted mushroom. the official archive lists a later orange funky fungi as a262, kept as its own piece."
+   ],
+   "description": "Red and white spotted mushroom. The official archive lists a later orange Funky Fungi as A262, kept as its own piece.",
+   "notes": "Retired. Only on Suzy's want list so far",
+   "source": "Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "A051",
+   "sku": "A051",
+   "name": "NYE Tiara",
+   "category": "mini",
+   "image": "img/pieces/A051.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Item number A051 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
    "firstSeen": null,
    "onSite": false
   },
@@ -4218,7 +4880,7 @@
    "sku": "A33",
    "name": "Picture Me",
    "category": "mini",
-   "image": null,
+   "image": "img/pieces/A033.jpg",
    "url": null,
    "price": null,
    "tags": [
@@ -4229,8 +4891,8 @@
    "season": "Everyday",
    "variants": "Retired",
    "retail": "$17.00",
-   "notes": "Picture not found yet.",
-   "source": "Brad's retired pieces tracker",
+   "notes": "Suzy's want list writes the item number as A033",
+   "source": "Brad's retired pieces tracker; picture: Suzy's want list",
    "firstSeen": null,
    "onSite": false
   },
@@ -4433,6 +5095,23 @@
    "onSite": false
   },
   {
+   "id": "A016",
+   "sku": "A016",
+   "name": "Pink Bow",
+   "category": "mini",
+   "image": "img/pieces/A016.jpg",
+   "url": null,
+   "price": null,
+   "tags": [
+    "topiary"
+   ],
+   "description": "Topiary",
+   "notes": "Retired. Item number A016 from Suzy's want list",
+   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
    "id": "A14",
    "sku": "A14",
    "name": "Have a Ball",
@@ -4457,7 +5136,7 @@
    "sku": "A11",
    "name": "Summer Butterfly",
    "category": "mini",
-   "image": null,
+   "image": "img/pieces/A011.jpg",
    "url": null,
    "price": null,
    "tags": [
@@ -4469,8 +5148,8 @@
    "season": "Spring / Limited Edition",
    "variants": "A11a NF Stamp + Embossed (gold dots); A11b Embossed; A11c Smooth (2014 signing event)",
    "retail": "$17.00",
-   "notes": "Picture not found yet.",
-   "source": "Brad's retired pieces tracker",
+   "notes": "Suzy's want list writes the item number as A011",
+   "source": "Brad's retired pieces tracker; picture: Suzy's want list",
    "firstSeen": null,
    "onSite": false
   },
@@ -4501,7 +5180,7 @@
    "sku": "A09",
    "name": "O Tannenbaum",
    "category": "mini",
-   "image": null,
+   "image": "img/pieces/A009.jpg",
    "url": null,
    "price": null,
    "tags": [
@@ -4513,7 +5192,8 @@
    "variants": "A09a NF Stamp (purple stand, yellow garland); A09b NF Stamp + Embossed; A09c Embossed; A09d Smooth",
    "retail": "$17.00",
    "resale": "$53.63–$78.86",
-   "notes": "The official Nora Fleming archive lists a later o tannenbaum as A173, kept as its own piece here. Picture not found yet.",
+   "notes": "The official Nora Fleming archive lists a later o tannenbaum as A173, kept as its own piece here. Suzy's want list writes the item number as A009",
+   "source": "picture: Suzy's want list",
    "firstSeen": null,
    "onSite": false
   },
@@ -4664,26 +5344,6 @@
    "onSite": false
   },
   {
-   "id": "x:all-aboard-st-jude",
-   "sku": null,
-   "name": "All Aboard St. Jude",
-   "category": "mini",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [
-    "charity",
-    "st. jude",
-    "train"
-   ],
-   "description": "Train",
-   "season": "Charity / St. Jude",
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
    "id": "x:anchor",
    "sku": null,
    "name": "Anchor",
@@ -4740,52 +5400,6 @@
    "onSite": false
   },
   {
-   "id": "x:be-mine-pink",
-   "sku": null,
-   "name": "Be Mine Pink",
-   "category": "mini",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [],
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
-   "id": "x:bear-hug-st-jude",
-   "sku": null,
-   "name": "Bear Hug St. Jude",
-   "category": "mini",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [
-    "charity",
-    "st. jude"
-   ],
-   "season": "Charity / St. Jude",
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
-   "id": "x:black-and-white-bow",
-   "sku": null,
-   "name": "Black and White Bow",
-   "category": "mini",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [],
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
    "id": "x:blue",
    "sku": null,
    "name": "Blue",
@@ -4831,37 +5445,6 @@
    "onSite": false
   },
   {
-   "id": "x:boo-buddy",
-   "sku": null,
-   "name": "Boo Buddy",
-   "category": "mini",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [
-    "ghost"
-   ],
-   "description": "Ghost",
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
-   "id": "x:books",
-   "sku": null,
-   "name": "Books",
-   "category": "mini",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [],
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
    "id": "x:breast-cancer-awareness",
    "sku": null,
    "name": "Breast Cancer Awareness",
@@ -4890,117 +5473,9 @@
    "onSite": false
   },
   {
-   "id": "x:butterfly-flutter-by-2015",
-   "sku": null,
-   "name": "Butterfly Flutter-by 2015",
-   "category": "mini",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [
-    "limited edition",
-    "spring"
-   ],
-   "season": "Spring / Limited Edition",
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
-   "id": "x:butterfly-flutter-by-2016",
-   "sku": null,
-   "name": "Butterfly Flutter-by 2016",
-   "category": "mini",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [
-    "limited edition",
-    "spring"
-   ],
-   "season": "Spring / Limited Edition",
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
-   "id": "x:butterfly-flutter-by-2017",
-   "sku": null,
-   "name": "Butterfly Flutter-by 2017",
-   "category": "mini",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [
-    "limited edition",
-    "spring"
-   ],
-   "season": "Spring / Limited Edition",
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
-   "id": "x:butterfly-flutter-by-2018",
-   "sku": null,
-   "name": "Butterfly Flutter-by 2018",
-   "category": "mini",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [
-    "limited edition",
-    "spring"
-   ],
-   "season": "Spring / Limited Edition",
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
    "id": "x:butterfly-flutter-by-2019",
    "sku": null,
    "name": "Butterfly Flutter-by 2019",
-   "category": "mini",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [
-    "limited edition",
-    "spring"
-   ],
-   "season": "Spring / Limited Edition",
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
-   "id": "x:butterfly-flutter-by-2020-21-22",
-   "sku": null,
-   "name": "Butterfly Flutter-by 2020/21/22",
-   "category": "mini",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [
-    "limited edition",
-    "spring"
-   ],
-   "season": "Spring / Limited Edition",
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
-   "id": "x:butterfly-flutter-by-2023",
-   "sku": null,
-   "name": "Butterfly Flutter-by 2023",
    "category": "mini",
    "image": null,
    "url": null,
@@ -5046,20 +5521,6 @@
     "spring"
    ],
    "season": "Spring / Limited Edition",
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
-   "id": "x:buzzy-bee",
-   "sku": null,
-   "name": "Buzzy Bee",
-   "category": "mini",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [],
    "notes": "Retired. Item number and picture not found yet",
    "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
    "firstSeen": null,
@@ -5170,20 +5631,6 @@
    "onSite": false
   },
   {
-   "id": "x:cosmo",
-   "sku": null,
-   "name": "Cosmo",
-   "category": "mini",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [],
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
    "id": "x:cross",
    "sku": null,
    "name": "Cross",
@@ -5209,20 +5656,6 @@
     "blue crab"
    ],
    "description": "Blue Crab",
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
-   "id": "x:easter-egg-citement",
-   "sku": null,
-   "name": "Easter Egg-citement",
-   "category": "mini",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [],
    "notes": "Retired. Item number and picture not found yet",
    "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
    "firstSeen": null,
@@ -5387,33 +5820,19 @@
    "onSite": false
   },
   {
-   "id": "x:garden-of-joy",
+   "id": "x:garden-of-joy-blue",
    "sku": null,
-   "name": "Garden Of Joy",
-   "category": "mini",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [],
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
-   "id": "x:gone-haunting",
-   "sku": null,
-   "name": "Gone Haunting",
+   "name": "Garden Of Joy (Blue)",
    "category": "mini",
    "image": null,
    "url": null,
    "price": null,
    "tags": [
-    "tombstone"
+    "blue topiary"
    ],
-   "description": "Tombstone",
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
+   "description": "Blue topiary",
+   "notes": "Retired. Item number and picture not found yet. The red one is A158",
+   "source": "Suzy's inventory list",
    "firstSeen": null,
    "onSite": false
   },
@@ -5435,20 +5854,6 @@
    "id": "x:gourd",
    "sku": null,
    "name": "Gourd",
-   "category": "mini",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [],
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
-   "id": "x:grapes",
-   "sku": null,
-   "name": "Grapes",
    "category": "mini",
    "image": null,
    "url": null,
@@ -5515,20 +5920,6 @@
    "onSite": false
   },
   {
-   "id": "x:hamburger",
-   "sku": null,
-   "name": "Hamburger",
-   "category": "mini",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [],
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
    "id": "x:happy-place",
    "sku": null,
    "name": "Happy Place",
@@ -5546,51 +5937,9 @@
    "onSite": false
   },
   {
-   "id": "x:harvest-happiness",
-   "sku": null,
-   "name": "Harvest Happiness",
-   "category": "mini",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [],
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
-   "id": "x:harvest-happiness-orange",
-   "sku": null,
-   "name": "Harvest Happiness Orange",
-   "category": "mini",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [],
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
    "id": "x:haunted-hand",
    "sku": null,
    "name": "Haunted Hand",
-   "category": "mini",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [],
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
-   "id": "x:high-heel",
-   "sku": null,
-   "name": "High Heel",
    "category": "mini",
    "image": null,
    "url": null,
@@ -5619,20 +5968,6 @@
    "id": "x:hockey-skates",
    "sku": null,
    "name": "Hockey Skates",
-   "category": "mini",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [],
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
-   "id": "x:holiday-gift-red",
-   "sku": null,
-   "name": "Holiday Gift Red",
    "category": "mini",
    "image": null,
    "url": null,
@@ -5723,38 +6058,6 @@
    "onSite": false
   },
   {
-   "id": "x:inch-by-inch-st-jude",
-   "sku": null,
-   "name": "Inch By Inch St. Jude",
-   "category": "mini",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [
-    "charity",
-    "st. jude"
-   ],
-   "season": "Charity / St. Jude",
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
-   "id": "x:independence-bow",
-   "sku": null,
-   "name": "Independence Bow",
-   "category": "mini",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [],
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
    "id": "x:jockey-silk-orange",
    "sku": null,
    "name": "Jockey Silk Orange",
@@ -5800,24 +6103,6 @@
    "onSite": false
   },
   {
-   "id": "x:lots-of-love-st-jude",
-   "sku": null,
-   "name": "Lots Of Love St. Jude",
-   "category": "mini",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [
-    "charity",
-    "st. jude"
-   ],
-   "season": "Charity / St. Jude",
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
    "id": "x:love-luck-laughter",
    "sku": null,
    "name": "Love Luck & Laughter",
@@ -5829,20 +6114,6 @@
     "horseshoe"
    ],
    "description": "Horseshoe",
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
-   "id": "x:magic-of-christmas",
-   "sku": null,
-   "name": "Magic Of Christmas",
-   "category": "mini",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [],
    "notes": "Retired. Item number and picture not found yet",
    "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
    "firstSeen": null,
@@ -5862,20 +6133,6 @@
    "description": "St. Jude mini #5",
    "notes": "Added from Suzy's list. Item number, details and picture not confirmed yet",
    "source": "Suzy's inventory list",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
-   "id": "x:music-to-my-ear",
-   "sku": null,
-   "name": "Music To My Ear",
-   "category": "mini",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [],
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
    "firstSeen": null,
    "onSite": false
   },
@@ -5900,20 +6157,6 @@
    "id": "x:notre-dame-university",
    "sku": null,
    "name": "Notre Dame University",
-   "category": "mini",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [],
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
-   "id": "x:nye-tiara",
-   "sku": null,
-   "name": "NYE Tiara",
    "category": "mini",
    "image": null,
    "url": null,
@@ -5962,34 +6205,6 @@
    "id": "x:orange-you-happy",
    "sku": null,
    "name": "Orange You Happy",
-   "category": "mini",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [],
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
-   "id": "x:party-perfect-blue",
-   "sku": null,
-   "name": "Party Perfect Blue",
-   "category": "mini",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [],
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
-   "id": "x:party-perfect-pink",
-   "sku": null,
-   "name": "Party Perfect Pink",
    "category": "mini",
    "image": null,
    "url": null,
@@ -6105,68 +6320,9 @@
    "onSite": false
   },
   {
-   "id": "x:pink-bow",
-   "sku": null,
-   "name": "Pink Bow",
-   "category": "mini",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [
-    "topiary"
-   ],
-   "description": "Topiary",
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
    "id": "x:poker-cards",
    "sku": null,
    "name": "Poker Cards",
-   "category": "mini",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [],
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
-   "id": "x:popcorn",
-   "sku": null,
-   "name": "Popcorn",
-   "category": "mini",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [],
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
-   "id": "x:preppy-whale",
-   "sku": null,
-   "name": "Preppy Whale",
-   "category": "mini",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [],
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
-   "id": "x:pretty-pinecone-brown-and-gold",
-   "sku": null,
-   "name": "Pretty Pinecone Brown and Gold",
    "category": "mini",
    "image": null,
    "url": null,
@@ -6251,23 +6407,6 @@
    "onSite": false
   },
   {
-   "id": "x:she-says-yes",
-   "sku": null,
-   "name": "She Says Yes",
-   "category": "mini",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [
-    "ring"
-   ],
-   "description": "Ring",
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
    "id": "x:she-sells-seashells",
    "sku": null,
    "name": "She Sells Seashells",
@@ -6299,23 +6438,6 @@
    "onSite": false
   },
   {
-   "id": "x:slow-down-enjoy",
-   "sku": null,
-   "name": "Slow Down & Enjoy",
-   "category": "mini",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [
-    "turtle"
-   ],
-   "description": "Turtle",
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
    "id": "x:socialite",
    "sku": null,
    "name": "Socialite",
@@ -6327,20 +6449,6 @@
     "blue shoes"
    ],
    "description": "Blue Shoes",
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
-   "id": "x:sparkly-star",
-   "sku": null,
-   "name": "Sparkly Star",
-   "category": "mini",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [],
    "notes": "Retired. Item number and picture not found yet",
    "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
    "firstSeen": null,
@@ -6437,34 +6545,6 @@
    "onSite": false
   },
   {
-   "id": "x:trick-or-treat",
-   "sku": null,
-   "name": "Trick Or Treat",
-   "category": "mini",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [],
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
-   "id": "x:trim-the-tree",
-   "sku": null,
-   "name": "Trim The Tree",
-   "category": "mini",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [],
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
    "id": "x:university-of-nebraska",
    "sku": null,
    "name": "University of Nebraska",
@@ -6524,20 +6604,6 @@
    "onSite": false
   },
   {
-   "id": "x:wedding-cake",
-   "sku": null,
-   "name": "Wedding Cake",
-   "category": "mini",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [],
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
    "id": "x:whale-hello-there-st-jude",
    "sku": null,
    "name": "Whale, Hello There St. Jude",
@@ -6552,20 +6618,6 @@
    ],
    "description": "Whale",
    "season": "Charity / St. Jude",
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
-   "id": "x:witchy-feet",
-   "sku": null,
-   "name": "Witchy Feet",
-   "category": "mini",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [],
    "notes": "Retired. Item number and picture not found yet",
    "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
    "firstSeen": null,
@@ -6605,20 +6657,6 @@
    "variants": "Retired",
    "retail": "$17.00",
    "source": "Brad's retired pieces tracker; picture: My Secret Garden (mysecretgarden.com) retailer listing",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
-   "id": "x:wreath",
-   "sku": null,
-   "name": "Wreath",
-   "category": "mini",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [],
-   "notes": "Retired. Item number and picture not found yet",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com)",
    "firstSeen": null,
    "onSite": false
   },
@@ -7136,6 +7174,20 @@
    "onSite": false
   },
   {
+   "id": "X6",
+   "sku": "X6",
+   "name": "Egg Platter",
+   "category": "base",
+   "image": "img/pieces/X6.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Only on Suzy's want list so far",
+   "source": "Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
    "id": "U6",
    "sku": "U6",
    "name": "Flatware Holder (Straight)",
@@ -7146,6 +7198,20 @@
    "tags": [],
    "notes": "Added from Suzy's list. Name, details and picture not confirmed yet",
    "source": "Suzy's inventory list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "J6",
+   "sku": "J6",
+   "name": "Fruit Bowl",
+   "category": "base",
+   "image": "img/pieces/J6.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Only on Suzy's want list so far",
+   "source": "Suzy's want list; picture: Suzy's want list",
    "firstSeen": null,
    "onSite": false
   },
@@ -7163,6 +7229,20 @@
    "onSite": false
   },
   {
+   "id": "W6",
+   "sku": "W6",
+   "name": "Message Board",
+   "category": "base",
+   "image": "img/pieces/W6.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Only on Suzy's want list so far",
+   "source": "Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
    "id": "O6",
    "sku": "O6",
    "name": "octagonal platter",
@@ -7172,6 +7252,20 @@
    "price": null,
    "tags": [],
    "source": "Official Nora Fleming archive (archive.norafleming.com)",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "F6",
+   "sku": "F6",
+   "name": "Rectangle Platter",
+   "category": "base",
+   "image": "img/pieces/F6.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Only on Suzy's want list so far",
+   "source": "Suzy's want list; picture: Suzy's want list",
    "firstSeen": null,
    "onSite": false
   },
@@ -7242,6 +7336,48 @@
    "onSite": false
   },
   {
+   "id": "I5",
+   "sku": "I5",
+   "name": "Garnish Dish",
+   "category": "base",
+   "image": "img/pieces/I5.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Only on Suzy's want list so far",
+   "source": "Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "D5",
+   "sku": "D5",
+   "name": "Oval Bowl",
+   "category": "base",
+   "image": "img/pieces/D5.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Only on Suzy's want list so far",
+   "source": "Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "T5",
+   "sku": "T5",
+   "name": "Oval Server",
+   "category": "base",
+   "image": "img/pieces/T5.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Only on Suzy's want list so far",
+   "source": "Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
    "id": "S5",
    "sku": "S5",
    "name": "Pearl Dot Bud Vase / Toothpick Holder",
@@ -7272,6 +7408,20 @@
    "price": null,
    "tags": [],
    "source": "Official Nora Fleming archive (archive.norafleming.com)",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "Z4",
+   "sku": "Z4",
+   "name": "Long Bread Board",
+   "category": "base",
+   "image": "img/pieces/Z4.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Only on Suzy's want list so far",
+   "source": "Suzy's want list; picture: Suzy's want list",
    "firstSeen": null,
    "onSite": false
   },
@@ -7381,6 +7531,62 @@
    "onSite": false
   },
   {
+   "id": "L4",
+   "sku": "L4",
+   "name": "Walnut Lazy Susan",
+   "category": "base",
+   "image": "img/pieces/L4.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Only on Suzy's want list so far",
+   "source": "Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "Y3",
+   "sku": "Y3",
+   "name": "Bread Tray (Swiss Dot)",
+   "category": "base",
+   "image": "img/pieces/Y3.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Only on Suzy's want list so far",
+   "source": "Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "L3",
+   "sku": "L3",
+   "name": "Casserole Dish (Swiss Dot)",
+   "category": "base",
+   "image": "img/pieces/L3.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Only on Suzy's want list so far",
+   "source": "Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "I3B",
+   "sku": "I3B",
+   "name": "Garnish Dish, Smaller (Swiss Dot)",
+   "category": "base",
+   "image": "img/pieces/I3B.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Only on Suzy's want list so far",
+   "source": "Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
    "id": "MEL03",
    "sku": "MEL03",
    "name": "melamine paper towel holder",
@@ -7390,6 +7596,62 @@
    "price": null,
    "tags": [],
    "source": "Official Nora Fleming archive (archive.norafleming.com)",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "D3",
+   "sku": "D3",
+   "name": "Oval Bowl (Swiss Dot)",
+   "category": "base",
+   "image": "img/pieces/D3.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Only on Suzy's want list so far",
+   "source": "Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "T3",
+   "sku": "T3",
+   "name": "Oval Server (Swiss Dot)",
+   "category": "base",
+   "image": "img/pieces/T3.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Only on Suzy's want list so far",
+   "source": "Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "J3",
+   "sku": "J3",
+   "name": "Pasta Bowl (Swiss Dot)",
+   "category": "base",
+   "image": "img/pieces/J3.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Only on Suzy's want list so far",
+   "source": "Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "C3",
+   "sku": "C3",
+   "name": "Pedestal Server (Swiss Dot)",
+   "category": "base",
+   "image": "img/pieces/C3.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Only on Suzy's want list so far",
+   "source": "Suzy's want list; picture: Suzy's want list",
    "firstSeen": null,
    "onSite": false
   },
@@ -7406,6 +7668,27 @@
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
+  },
+  {
+   "id": "PHR02",
+   "sku": "PHR02",
+   "name": "Triple Tier - Round",
+   "category": "base",
+   "image": "img/pieces/PHR02.jpg",
+   "url": null,
+   "price": null,
+   "tags": [
+    "3-tier serving stand",
+    "serveware"
+   ],
+   "description": "3-Tier Serving Stand",
+   "season": "Serveware",
+   "variants": "Retired",
+   "retail": "$48.00",
+   "notes": "Item number PHR02 from Suzy's want list",
+   "source": "Brad's retired pieces tracker; Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
   },
   {
    "id": "CC01",
@@ -7479,6 +7762,20 @@
    "tags": [],
    "notes": "Added from Suzy's list. Name, details and picture not confirmed yet",
    "source": "Suzy's inventory list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "HOL01",
+   "sku": "HOL01",
+   "name": "The Holiday Server",
+   "category": "base",
+   "image": "img/pieces/HOL01.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Only on Suzy's want list so far",
+   "source": "Suzy's want list; picture: Suzy's want list",
    "firstSeen": null,
    "onSite": false
   },
@@ -7785,6 +8082,20 @@
    "onSite": false
   },
   {
+   "id": "PP",
+   "sku": "PP",
+   "name": "Pewter Pedestal",
+   "category": "base",
+   "image": "img/pieces/PP.jpg",
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Retired. Only on Suzy's want list so far",
+   "source": "Suzy's want list; picture: Suzy's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
    "id": "x:ramekin",
    "sku": null,
    "name": "Ramekin",
@@ -7893,27 +8204,6 @@
    "tags": [],
    "notes": "Added from Suzy's list. Item number, details and picture not confirmed yet",
    "source": "Suzy's inventory list",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
-   "id": "x:triple-tier-round",
-   "sku": null,
-   "name": "Triple Tier - Round",
-   "category": "base",
-   "image": null,
-   "url": null,
-   "price": null,
-   "tags": [
-    "3-tier serving stand",
-    "serveware"
-   ],
-   "description": "3-Tier Serving Stand",
-   "season": "Serveware",
-   "variants": "Retired",
-   "retail": "$48.00",
-   "notes": "Picture not found yet.",
-   "source": "Brad's retired pieces tracker",
    "firstSeen": null,
    "onSite": false
   },

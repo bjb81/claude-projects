@@ -1218,8 +1218,8 @@
    "name": "garden of joy - blue topiary",
    "type": "Mini",
    "notes": null,
-   "itemId": "x:garden-of-joy",
-   "match": "name"
+   "itemId": "x:garden-of-joy-blue",
+   "match": "checked"
   },
   {
    "code": null,

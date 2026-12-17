@@ -1,0 +1,499 @@
+{
+ "owner": "Suzy",
+ "status": "want",
+ "source": "Suzy's want list (file \"Suzy wants these\" that Brad sent 2026-12-17: one photo and name per piece, photo file named by item number)",
+ "count": 70,
+ "howToRead": "itemId is the catalog item this row maps to. match is code (same item number) or checked (her list writes a short number with a leading zero, like A009 for A09).",
+ "items": [
+  {
+   "code": "C9D",
+   "name": "super canister",
+   "description": null,
+   "itemId": "C9D",
+   "match": "code"
+  },
+  {
+   "code": "C9E",
+   "name": "super-duper canister",
+   "description": null,
+   "itemId": "C9E",
+   "match": "code"
+  },
+  {
+   "code": "Z9A",
+   "name": "celebration circle",
+   "description": null,
+   "itemId": "Z9A",
+   "match": "code"
+  },
+  {
+   "code": "A009",
+   "name": "o tannenbaum",
+   "description": "Christmas tree",
+   "itemId": "A09",
+   "match": "checked"
+  },
+  {
+   "code": "A011",
+   "name": "butterfly flutter-by",
+   "description": "green butterfly",
+   "itemId": "A11",
+   "match": "checked"
+  },
+  {
+   "code": "A016",
+   "name": "pink bow",
+   "description": "topiary",
+   "itemId": "A016",
+   "match": "code"
+  },
+  {
+   "code": "A033",
+   "name": "picture me",
+   "description": "frame with dots",
+   "itemId": "A33",
+   "match": "checked"
+  },
+  {
+   "code": "A051",
+   "name": "nye tiara",
+   "description": "tiara",
+   "itemId": "A051",
+   "match": "code"
+  },
+  {
+   "code": "A052",
+   "name": "funky fungi",
+   "description": "mushroom",
+   "itemId": "A052",
+   "match": "code"
+  },
+  {
+   "code": "A065",
+   "name": "she says yes",
+   "description": "engagement ring",
+   "itemId": "A065",
+   "match": "code"
+  },
+  {
+   "code": "A079",
+   "name": "cosmo",
+   "description": null,
+   "itemId": "A079",
+   "match": "code"
+  },
+  {
+   "code": "A082",
+   "name": "books",
+   "description": null,
+   "itemId": "A082",
+   "match": "code"
+  },
+  {
+   "code": "A085",
+   "name": "hamburger",
+   "description": null,
+   "itemId": "A085",
+   "match": "code"
+  },
+  {
+   "code": "A090",
+   "name": "holiday gift red",
+   "description": null,
+   "itemId": "A090",
+   "match": "code"
+  },
+  {
+   "code": "A103",
+   "name": "black and white bow",
+   "description": "toothpick holder",
+   "itemId": "A103",
+   "match": "code"
+  },
+  {
+   "code": "A107",
+   "name": "wedding cake",
+   "description": null,
+   "itemId": "A107",
+   "match": "code"
+  },
+  {
+   "code": "A109",
+   "name": "high heel",
+   "description": null,
+   "itemId": "A109",
+   "match": "code"
+  },
+  {
+   "code": "A111",
+   "name": "pretty pinecone brown/gold",
+   "description": "pinecone (brown/gold)",
+   "itemId": "A111",
+   "match": "code"
+  },
+  {
+   "code": "A113",
+   "name": "wreath",
+   "description": null,
+   "itemId": "A113",
+   "match": "code"
+  },
+  {
+   "code": "A114",
+   "name": "slow down & enjoy",
+   "description": "turtle",
+   "itemId": "A114",
+   "match": "code"
+  },
+  {
+   "code": "A116",
+   "name": "boo buddy",
+   "description": "ghost",
+   "itemId": "A116",
+   "match": "code"
+  },
+  {
+   "code": "A118",
+   "name": "party perfect pink",
+   "description": "pink present",
+   "itemId": "A118",
+   "match": "code"
+  },
+  {
+   "code": "A119",
+   "name": "party perfect blue",
+   "description": "blue present",
+   "itemId": "A119",
+   "match": "code"
+  },
+  {
+   "code": "A124",
+   "name": "harvest happiness",
+   "description": "squash green",
+   "itemId": "A124",
+   "match": "code"
+  },
+  {
+   "code": "A125",
+   "name": "witchy feet",
+   "description": "witch feet",
+   "itemId": "A125",
+   "match": "code"
+  },
+  {
+   "code": "A132",
+   "name": "popcorn",
+   "description": null,
+   "itemId": "A132",
+   "match": "code"
+  },
+  {
+   "code": "A135",
+   "name": "preppy whale",
+   "description": null,
+   "itemId": "A135",
+   "match": "code"
+  },
+  {
+   "code": "A141",
+   "name": "trick or treat!",
+   "description": "candy corn",
+   "itemId": "A141",
+   "match": "code"
+  },
+  {
+   "code": "A148",
+   "name": "grapes",
+   "description": null,
+   "itemId": "A148",
+   "match": "code"
+  },
+  {
+   "code": "A151",
+   "name": "gone haunting",
+   "description": "tombstone",
+   "itemId": "A151",
+   "match": "code"
+  },
+  {
+   "code": "A153",
+   "name": "buzzy bee",
+   "description": "bumble bee",
+   "itemId": "A153",
+   "match": "code"
+  },
+  {
+   "code": "A154",
+   "name": "be mine - pink",
+   "description": "pink heart",
+   "itemId": "A154",
+   "match": "code"
+  },
+  {
+   "code": "A158",
+   "name": "garden of joy",
+   "description": "red topiary",
+   "itemId": "A158",
+   "match": "code"
+  },
+  {
+   "code": "A160",
+   "name": "harvest happiness",
+   "description": "orange squash",
+   "itemId": "A160",
+   "match": "code"
+  },
+  {
+   "code": "A161",
+   "name": "butterfly flutter-by 2015",
+   "description": "blue butterfly",
+   "itemId": "A161",
+   "match": "code"
+  },
+  {
+   "code": "A164",
+   "name": "music to my ear",
+   "description": "music note",
+   "itemId": "A164",
+   "match": "code"
+  },
+  {
+   "code": "A175",
+   "name": "magic of Christmas",
+   "description": "nutcracker",
+   "itemId": "A175",
+   "match": "code"
+  },
+  {
+   "code": "A181",
+   "name": "butterfly flutter-by 2016",
+   "description": "pink butterfly",
+   "itemId": "A181",
+   "match": "code"
+  },
+  {
+   "code": "A190",
+   "name": "trim the tree",
+   "description": "green ornament",
+   "itemId": "A190",
+   "match": "code"
+  },
+  {
+   "code": "A192",
+   "name": "independence bow",
+   "description": "red white blue bow",
+   "itemId": "A192",
+   "match": "code"
+  },
+  {
+   "code": "A193",
+   "name": "easter egg-citement",
+   "description": "periwinkle egg",
+   "itemId": "A193",
+   "match": "code"
+  },
+  {
+   "code": "A197",
+   "name": "butterfly flutter-by 2017",
+   "description": "purple butterfly",
+   "itemId": "A197",
+   "match": "code"
+  },
+  {
+   "code": "A211",
+   "name": "butterfly flutter-by 2018",
+   "description": "orange butterfly",
+   "itemId": "A211",
+   "match": "code"
+  },
+  {
+   "code": "A219",
+   "name": "sparkly star",
+   "description": "red, white, and blue star",
+   "itemId": "A219",
+   "match": "code"
+  },
+  {
+   "code": "A220",
+   "name": "bear hug",
+   "description": "St. Jude mini #1",
+   "itemId": "A220",
+   "match": "code"
+  },
+  {
+   "code": "A229",
+   "name": "lots of love",
+   "description": "St. Jude mini #2",
+   "itemId": "A229",
+   "match": "code"
+  },
+  {
+   "code": "A245",
+   "name": "inch by inch",
+   "description": "St. Jude mini #3",
+   "itemId": "A245",
+   "match": "code"
+  },
+  {
+   "code": "A247",
+   "name": "butterfly flutter-by 2020/21/22",
+   "description": "teal butterfly",
+   "itemId": "A247",
+   "match": "code"
+  },
+  {
+   "code": "A255",
+   "name": "all aboard!",
+   "description": "St. Jude mini #4",
+   "itemId": "A255",
+   "match": "code"
+  },
+  {
+   "code": "A291",
+   "name": "butterfly flutter-by 2023",
+   "description": "red butterfly",
+   "itemId": "A291",
+   "match": "code"
+  },
+  {
+   "code": "C3",
+   "name": "pedestal server swiss dot",
+   "description": null,
+   "itemId": "C3",
+   "match": "code"
+  },
+  {
+   "code": "D3",
+   "name": "oval bowl swiss dot",
+   "description": null,
+   "itemId": "D3",
+   "match": "code"
+  },
+  {
+   "code": "D5",
+   "name": "oval bowl",
+   "description": null,
+   "itemId": "D5",
+   "match": "code"
+  },
+  {
+   "code": "F6",
+   "name": "rectangle platter",
+   "description": null,
+   "itemId": "F6",
+   "match": "code"
+  },
+  {
+   "code": "HOL01",
+   "name": "the holiday server",
+   "description": null,
+   "itemId": "HOL01",
+   "match": "code"
+  },
+  {
+   "code": "I3B",
+   "name": "garnish dish (smaller) swiss dot",
+   "description": null,
+   "itemId": "I3B",
+   "match": "code"
+  },
+  {
+   "code": "I5",
+   "name": "garnish dish",
+   "description": null,
+   "itemId": "I5",
+   "match": "code"
+  },
+  {
+   "code": "J3",
+   "name": "pasta bowl swiss dot",
+   "description": null,
+   "itemId": "J3",
+   "match": "code"
+  },
+  {
+   "code": "J6",
+   "name": "fruit bowl",
+   "description": null,
+   "itemId": "J6",
+   "match": "code"
+  },
+  {
+   "code": "L3",
+   "name": "casserole dish swiss dot",
+   "description": null,
+   "itemId": "L3",
+   "match": "code"
+  },
+  {
+   "code": "L4",
+   "name": "walnut lazy susan",
+   "description": null,
+   "itemId": "L4",
+   "match": "code"
+  },
+  {
+   "code": "MEL01",
+   "name": "melamine square sectioned server",
+   "description": null,
+   "itemId": "MEL01",
+   "match": "code"
+  },
+  {
+   "code": "PHR02",
+   "name": "triple-tier round",
+   "description": null,
+   "itemId": "PHR02",
+   "match": "code"
+  },
+  {
+   "code": "PP",
+   "name": "pewter pedestal",
+   "description": null,
+   "itemId": "PP",
+   "match": "code"
+  },
+  {
+   "code": "T3",
+   "name": "oval server swiss dot",
+   "description": null,
+   "itemId": "T3",
+   "match": "code"
+  },
+  {
+   "code": "T5",
+   "name": "oval server",
+   "description": null,
+   "itemId": "T5",
+   "match": "code"
+  },
+  {
+   "code": "W6",
+   "name": "message board",
+   "description": null,
+   "itemId": "W6",
+   "match": "code"
+  },
+  {
+   "code": "X6",
+   "name": "egg platter",
+   "description": null,
+   "itemId": "X6",
+   "match": "code"
+  },
+  {
+   "code": "Y3",
+   "name": "bread tray swiss dot",
+   "description": null,
+   "itemId": "Y3",
+   "match": "code"
+  },
+  {
+   "code": "Z4",
+   "name": "bread board long",
+   "description": null,
+   "itemId": "Z4",
+   "match": "code"
+  }
+ ]
+}

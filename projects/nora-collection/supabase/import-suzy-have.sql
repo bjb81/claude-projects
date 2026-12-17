@@ -224,7 +224,7 @@ items (item_id) as (values
   ('x:fiesta-round-platter-and-mini-set'),
   ('x:flower-power-orange-display-mini'),
   ('x:flower-power-purple'),
-  ('x:garden-of-joy'),
+  ('x:garden-of-joy-blue'),
   ('x:garnish-dish-swiss-dot'),
   ('x:gourd'),
   ('x:graphite-birdie-dish-2021'),

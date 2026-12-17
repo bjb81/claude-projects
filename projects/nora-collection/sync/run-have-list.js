@@ -1,6 +1,6 @@
 // Command line for sync/have-list.js.
 //   npm run have-list -- match [list.json]   refresh itemId and match against public/data/catalog.json
-//   npm run have-list -- sql [list.json]     write supabase/import-<list name>.sql
+//   npm run have-list -- sql [list.json]     write supabase/import-<list name>.sql (marks use the list's status: have or want)
 import { readFile, writeFile } from 'node:fs/promises';
 import { basename, dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -20,7 +20,7 @@ async function main() {
     console.log(`${doc.items.length} rows: ${count('code')} by item number, ${count('name')} by name, ${count('none')} not in the catalog.`);
   } else if (command === 'sql') {
     const out = join(root, 'supabase', `import-${basename(listFile, '.json')}.sql`);
-    await writeFile(out, haveListSql(doc.items, doc.owner || 'the owner'));
+    await writeFile(out, haveListSql(doc.items, doc.owner || 'the owner', doc.status || 'have'));
     console.log(`Wrote ${out}`);
   } else {
     throw new Error('Use: npm run have-list -- match|sql [data/list.json]');

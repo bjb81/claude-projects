@@ -35,28 +35,30 @@ export function matchHaveList(rows, catalogItems) {
 
 const quote = text => `'${String(text).replace(/'/g, "''")}'`;
 
-/** SQL for the Supabase SQL Editor that marks every matched row Have for one account. */
-export function haveListSql(rows, owner) {
+/** SQL for the Supabase SQL Editor that marks every matched row Have (or Want) for one account. */
+export function haveListSql(rows, owner, status = 'have') {
+  if (!['have', 'want'].includes(status)) throw new Error(`status must be have or want, not ${status}`);
+  const label = status === 'have' ? 'Have' : 'Want';
   const ids = [...new Set(rows.filter(r => r.itemId).map(r => r.itemId))].sort();
   if (!ids.length) throw new Error('No rows are matched to the catalog, so there is nothing to load.');
   return [
-    `-- Load ${owner}'s Have list into her account: ${ids.length} catalog items.`,
+    `-- Load ${owner}'s ${label} list into her account: ${ids.length} catalog items.`,
     '-- Written by: npm run have-list -- sql (do not edit by hand; rerun after the catalog changes).',
     '-- 1. She creates her account in the app first.',
     "-- 2. Replace PUT-HER-EMAIL-HERE below with the email she signs in with.",
     '-- 3. Paste the whole file into Supabase: SQL Editor, New query, Run.',
-    '-- Safe to run more than once. It adds Have marks and never changes a mark she already set.',
+    `-- Safe to run more than once. It adds ${label} marks and never changes a mark she already set.`,
     "with who as (select id from public.profiles where email = lower(trim('PUT-HER-EMAIL-HERE'))),",
     'items (item_id) as (values',
     ids.map(id => `  (${quote(id)})`).join(',\n'),
     ')',
     'insert into public.collection (user_id, item_id, status)',
-    "select who.id, items.item_id, 'have' from who cross join items",
+    `select who.id, items.item_id, '${status}' from who cross join items`,
     'on conflict (user_id, item_id) do nothing;',
     '',
-    "-- Check: this should show her count of Have marks. No row means the email did not match an account.",
-    "select p.email, count(c.item_id) as have_marks from public.profiles p",
-    "left join public.collection c on c.user_id = p.id and c.status = 'have'",
+    `-- Check: this should show her count of ${label} marks. No row means the email did not match an account.`,
+    `select p.email, count(c.item_id) as ${status}_marks from public.profiles p`,
+    `left join public.collection c on c.user_id = p.id and c.status = '${status}'`,
     "where p.email = lower(trim('PUT-HER-EMAIL-HERE')) group by p.email;",
     ''
   ].join('\n');

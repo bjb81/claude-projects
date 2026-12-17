@@ -21,11 +21,20 @@ export function renderChips(container, options, current, onPick) {
   })));
 }
 
+function placeholder(item) {
+  return el('span', { class: 'placeholder', 'aria-hidden': 'true', text: (item.name || '?').charAt(0) });
+}
+
 function platter(item) {
   const src = thumbUrl(item.image);
   const inner = src
-    ? el('img', { src, alt: item.name, loading: 'lazy', decoding: 'async', width: '160', height: '160' })
-    : el('span', { class: 'placeholder', 'aria-hidden': 'true', text: (item.name || '?').charAt(0) });
+    ? el('img', {
+      src, alt: item.name, loading: 'lazy', decoding: 'async', width: '160', height: '160',
+      referrerpolicy: 'no-referrer',
+      // A picture hosted elsewhere can go away; show the letter instead of a broken image.
+      onerror: e => e.currentTarget.replaceWith(placeholder(item))
+    })
+    : placeholder(item);
   return el('div', { class: 'platter' }, inner);
 }
 
