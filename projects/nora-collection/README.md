@@ -26,7 +26,7 @@ The database is already made: Supabase project `my-minis` on the free plan, with
 | 1 | Done | Supabase Authentication, URL Configuration: Site URL and Redirect URL are the live link (set 2026-12-17). |
 | 2 | Done | The database address and publishable key are in `public/config.js` (both safe to be public). GitHub repository variables `NF_SUPABASE_URL` and `NF_SUPABASE_KEY` are optional and replace them at publish time. Never put the secret or service role key anywhere in this repo. |
 | 3 | Done | Merged into `main` on 2026-12-17. The site publishes by itself after the tests pass. |
-| 4 | GitHub: Actions, "Nora catalog sync", Run workflow | Refreshes the catalog from norafleming.com. After that it runs every Monday. |
+| 4 | GitHub: Actions, "Nora catalog sync", Run workflow | Refreshes the catalog from norafleming.com. After that it runs every day. |
 
 Free plan note: Supabase limits how many sign up emails it sends per hour, so if a confirmation email is slow, wait and try again.
 
@@ -59,3 +59,13 @@ Suzy's 258 pieces are in `data/suzy-have.json`, and every row now points to a ca
 | Preview locally | `node ../../scripts/serve.mjs public 4202`, then open http://localhost:4202 |
 
 See `DESIGN.md` for the acceptance criteria and the test for each, and `STATUS.md` for where the work stands.
+
+## Keeping up with new releases
+
+| What happens | Detail |
+|---|---|
+| Daily update | Every day at about 5 AM Chicago time, GitHub reads norafleming.com and adds new pieces. Pieces that leave the site stay in the catalog, marked Retired. |
+| New badge | Pieces added by the update show New for 30 days. On Catalog, the New filter lists only those pieces. |
+| Failure alert | If an update fails, GitHub opens an issue titled "Nora catalog sync failed" and mentions @bjb81, so GitHub sends an email. Close the issue once it is fixed. |
+| Schedule kept on | GitHub turns off schedules in public repositories after 60 days with no activity. After 45 quiet days the update makes a small commit to `data/last-check.txt` to prevent that. |
+| Pieces the store never lists | Add them to `data/extra-items.csv`, or send them to Claude. |

@@ -1,17 +1,21 @@
 name: Nora catalog sync
 
-# Weekly, and on demand from the Actions tab: read norafleming.com/products.json,
+# Daily, and on demand from the Actions tab: read norafleming.com/products.json,
 # update projects/nora-collection/public/data/catalog.json, and republish the site
 # when the catalog changed. Runs from main only, because the site publishes from main.
+# A failed run opens (or comments on) a GitHub issue that mentions Brad, so he gets an email.
+# GitHub turns off schedules in public repositories after 60 days with no activity,
+# so after 45 days with no commits this workflow makes a small keep alive commit.
 
 on:
   schedule:
-    - cron: "0 11 * * 1" # Mondays 11:00 UTC (5 or 6 AM in Chicago)
+    - cron: "17 11 * * *" # Every day 11:17 UTC (about 5 AM in Chicago)
   workflow_dispatch:
 
 permissions:
   contents: write
   actions: write
+  issues: write
 
 concurrency:
   group: nora-catalog-sync
@@ -41,8 +45,35 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898599+github-actions[bot]@users.noreply.github.com"
           git add "$file"
-          git commit -m "nora-collection: weekly catalog sync"
+          git commit -m "nora-collection: daily catalog sync"
           git push
           # A push made with the workflow token does not start other workflows,
           # so start the publish workflow directly.
           gh workflow run pages.yml --ref main
+      - name: Keep the schedule on (commit after 45 quiet days)
+        run: |
+          git pull --ff-only --quiet
+          last=$(git log -1 --format=%ct)
+          days=$(( ( $(date +%s) - last ) / 86400 ))
+          echo "Days since the last commit: $days"
+          if [ "$days" -lt 45 ]; then exit 0; fi
+          date -u +%F > projects/nora-collection/data/last-check.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898599+github-actions[bot]@users.noreply.github.com"
+          git add projects/nora-collection/data/last-check.txt
+          git commit -m "nora-collection: keep the daily catalog check switched on"
+          git push
+      - name: Open an issue when the update fails
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          title="Nora catalog sync failed"
+          body="@bjb81 The daily Nora catalog update failed on $(date -u +%F). The app still shows the last good catalog. Run details: $RUN_URL"
+          open=$(gh issue list --state open --search "\"$title\" in:title" --json number --jq '.[0].number')
+          if [ -n "$open" ]; then
+            gh issue comment "$open" --body "$body"
+          else
+            gh issue create --title "$title" --body "$body"
+          fi

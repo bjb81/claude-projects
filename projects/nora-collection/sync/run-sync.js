@@ -1,5 +1,6 @@
 // Fetch the Nora Fleming store feed and update public/data/catalog.json.
-// Run: node sync/run-sync.js   (GitHub Actions runs it weekly)
+// Run: node sync/run-sync.js   (GitHub Actions runs it daily)
+// baseline is the date of the starting load; pieces first seen after it get the New badge in the app.
 // NF_FEED_URL, NF_CATALOG_FILE and NF_EXTRA_FILE override the defaults; tests use them.
 import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
@@ -34,7 +35,7 @@ async function main() {
     console.log(`No catalog changes (${items.length} items).`);
     return;
   }
-  await writeFile(catalogFile, JSON.stringify({ updated: today, count: items.length, items }, null, 1) + '\n');
+  await writeFile(catalogFile, JSON.stringify({ updated: today, baseline: existing.baseline || today, count: items.length, items }, null, 1) + '\n');
   const onSite = items.filter(i => i.onSite).length;
   console.log(`Catalog written: ${items.length} items, ${onSite} on the site, ${items.length - onSite} retired.`);
 }

@@ -46,11 +46,29 @@ test('AC12 run-sync adds store items, keeps retired items, and is a no-op on the
     const cat = JSON.parse(await readFile(catalogFile, 'utf8'));
     const byId = Object.fromEntries(cat.items.map(i => [i.id, i]));
     assert.equal(cat.count, 4);
+    assert.ok(/^\d{4}-\d{2}-\d{2}$/.test(cat.baseline), 'first run sets the baseline');
     assert.equal(byId.A453.onSite, true);
     assert.equal(byId.R7.category, 'base');
     assert.equal(byId['x:ole'].onSite, false);
     assert.equal(byId.A03.variants, 'A03a NF Stamp');
     assert.match(await runSync(env), /No catalog changes/);
+  } finally {
+    server.close();
+  }
+});
+
+test('AC20 run-sync keeps an existing baseline', async () => {
+  const server = await serveFeed();
+  const dir = await mkdtemp(join(tmpdir(), 'nora-sync-'));
+  const catalogFile = join(dir, 'catalog.json');
+  const extraFile = join(dir, 'extra.csv');
+  await writeFile(catalogFile, JSON.stringify({ updated: '2026-12-17', baseline: '2026-12-17', count: 0, items: [] }));
+  await writeFile(extraFile, 'sku,name,category,image\n');
+  const env = { NF_FEED_URL: `http://127.0.0.1:${server.address().port}/products.json`, NF_CATALOG_FILE: catalogFile, NF_EXTRA_FILE: extraFile };
+  try {
+    await runSync(env);
+    const cat = JSON.parse(await readFile(catalogFile, 'utf8'));
+    assert.equal(cat.baseline, '2026-12-17');
   } finally {
     server.close();
   }

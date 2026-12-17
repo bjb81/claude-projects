@@ -9,7 +9,9 @@ export const SEED = {
 };
 
 /** signedIn: email to start signed in as, or null for signed out. */
-export async function setup(page, { signedIn = 'brad@example.com', memory = true, routeCatalog = true } = {}) {
+/** now: optional fixed date and time (for the New badge), as an ISO string. */
+export async function setup(page, { signedIn = 'brad@example.com', memory = true, routeCatalog = true, now = null } = {}) {
+  if (now) await page.clock.setFixedTime(new Date(now));
   const errors = [];
   page.on('pageerror', e => errors.push(e.message));
   page.on('console', m => { if (m.type() === 'error') errors.push(m.text()); });

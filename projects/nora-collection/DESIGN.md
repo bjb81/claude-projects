@@ -31,7 +31,7 @@ Track which Nora Fleming items you have and want, and see a friend's lists by th
 5. My lists: counts and grids of Have and Want.
 6. Friends: enter a friend's email and tap Add friend, which saves them at once and shows their Have and Want lists read only, with the same search and type filters as the catalog. Saved friends open with one tap.
 7. Accounts: create account, sign in, sign out, reset password.
-8. Weekly catalog sync from norafleming.com. New items are added, items no longer on the site are marked retired, and nothing is deleted.
+8. Daily catalog sync from norafleming.com. New items are added, items no longer on the site are marked retired, and nothing is deleted.
 9. Installable to the iPhone Home Screen.
 
 ## Screens
@@ -80,6 +80,8 @@ Row level security: each user reads and writes only their own rows. A friend loo
 | AC16 | A Have or Want list kept as a file (Suzy's) matches to catalog items by item number, then by unique name, and turns into SQL that loads it into one account without changing marks already set |
 | AC17 | A friend's list has a search box and Minis, Bases and More filters like the catalog, with a count and a clear message when nothing matches |
 | AC18 | Forgot password? on the sign in screen emails a reset link; the link opens Set a new password and then the app; the Account page can change the password or email a reset link |
+| AC20 | A piece first seen by the catalog update after the starting load (catalog.json `baseline`) shows a New badge for 30 days, and the New status filter shows only those pieces; pieces from the starting load never show New |
+| AC21 | The catalog update runs daily; a failed run opens a GitHub issue that mentions Brad (or comments on the open one); after 45 days with no commits it makes a small keep alive commit so GitHub does not switch the schedule off |
 | AC19 | When signed in, the header shows the account email with its first letter in a circle and opens Account when tapped; it is hidden when signed out and fits a 390 px phone with a long email |
 
 ## Test plan
@@ -96,6 +98,8 @@ Row level security: each user reads and writes only their own rows. A friend loo
 | AC14 | e2e `layout.spec.js` |
 | AC19 | e2e `header.spec.js` |
 | AC15 | e2e `catalog.spec.js` |
+| AC20 | e2e `new.spec.js`, unit `logic.test.js`, `run-sync.test.js` |
+| AC21 | Workflow `nora-catalog-sync.yml`, checked with a manual run after merge |
 | AC16 | unit `have-list.test.js`, `want-list.test.js`; database check `tests/db/check-db.sh` (local Postgres) |
 
 Browser tests run against an in memory backend (`backend-memory.js`) with the same interface as the Supabase backend, and a fixture catalog served through Playwright routing.
@@ -107,7 +111,7 @@ Browser tests run against an in memory backend (`backend-memory.js`) with the sa
 | Static site on GitHub Pages plus Supabase (free tier) for accounts and the shared database | Needs logins and shared data. Supabase gives tested email and password sign in, password reset, and row level security with no server code to maintain. Keeps the free, auto published Pages setup. This differs from the repo's default `vercel` type for shared data; recorded here on purpose. |
 | Supabase URL and publishable key injected at publish time from GitHub repository variables `NF_SUPABASE_URL` and `NF_SUPABASE_KEY` | Nothing key shaped is committed. The publishable key is meant for browsers; row level security protects the data. |
 | supabase-js 2.120.1 vendored in `public/vendor/` | No CDN dependency |
-| Catalog sync as a GitHub Action (`nora-catalog-sync.yml`), weekly plus on demand | GitHub's servers can reach norafleming.com; commits `catalog.json` and then starts the publish workflow |
+| Catalog sync as a GitHub Action (`nora-catalog-sync.yml`), daily plus on demand, with a failure issue and a keep alive commit | GitHub's servers can reach norafleming.com; commits `catalog.json` and then starts the publish workflow |
 | Catalog source: the store's public `products.json` feed | Structured data with item numbers and photo links; no page scraping |
 | Photos load from the store's image CDN, not copied | Keeps the repo small and credits the source |
 
