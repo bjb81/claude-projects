@@ -22,7 +22,7 @@ Next session: pull the branch first (`git pull origin claude/nora-collection`). 
 | Check | Result | How |
 |---|---|---|
 | Unit tests (21) | All pass | `npm run test:unit` in the cloud session |
-| Browser tests (34, desktop and phone) | All pass on GitHub | GitHub "Tests" workflow on each push (`python3 scripts/ci_status.py`). Not run in the cloud session: it had no Chrome, and installing Playwright needs Brad's OK. |
+| Browser tests (18 tests, each on desktop and phone: 36 runs) | All pass on GitHub (run for commit c5b6246) | GitHub "Tests" workflow on each push (`python3 scripts/ci_status.py`). Not run in the cloud session: it had no Chrome, and installing Playwright needs Brad's OK. |
 | Sync end to end | Pass | `tests/unit/run-sync.test.js` runs `sync/run-sync.js` against a local stand-in for the store feed. The real norafleming.com feed could not be reached from the cloud session (network blocked), so the first real sync has not run. |
 | Database | Pass | `bash tests/db/check-db.sh`: local Postgres 16 with a stand-in for Supabase auth. Checks setup.sql runs twice, profiles are made, the Suzy import adds her marks and leaves existing marks alone, each person sees only their own marks, the friend lookup works, signed out callers are refused, and one person cannot write another's marks. |
 | Site build | Pass | `python3 scripts/build_site.py` adds nora-collection to the hub; `write-config.js` writes config.js when both variables are set. |
