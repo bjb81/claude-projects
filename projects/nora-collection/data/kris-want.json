@@ -1,0 +1,585 @@
+{
+ "owner": "Kris",
+ "status": "want",
+ "source": "Brad's message in the app on 2026-12-17 (her want list, name then description)",
+ "count": 72,
+ "howToRead": "itemId is the catalog item this row maps to. match is name (the name matched exactly one catalog item) or checked (matched by hand; notes says why).",
+ "items": [
+  {
+   "code": null,
+   "name": "get lucky - pot of gold",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A421",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "can you dig it? - terra cotta pot",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A423",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "shuck yeah! - oyster",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A435",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "tote-ally cute! - tote bag",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A447",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "easter fun - easter egg (white polka dot)",
+   "type": "Mini",
+   "notes": "by name; the catalog describes A10 as a striped egg, her list says white polka dot, so check it",
+   "itemId": "A10",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "butterfly flutter-by - green butterfly",
+   "type": "Mini",
+   "notes": "green Summer Butterfly, as on Suzy's lists",
+   "itemId": "A11",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "funky flower - yellow flower",
+   "type": "Mini",
+   "notes": "only Funky Flower in the catalog",
+   "itemId": "x:funky-flower",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "'tini - martini",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:tini",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "merry berries - holly and leaves",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A40",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "seaside celebration - lobster",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A42",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "scarecrow",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:scarecrow",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "nye tiara - tiara",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A051",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "lucky star - star",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A55",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "cupcake",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A70",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "chillin' chair green - green chair",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:chillin-chair-green",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "chillin' chair red - red chair",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:chillin-chair-red",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "cosmo",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A079",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "skull",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:skull",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "don't be a crab! - blue crab",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:don-t-be-a-crab",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "wavy egg",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:wavy-egg",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "start your engines - checkered flag",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:start-your-engines",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "harvest corn - corn",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A105",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "anchor",
+   "type": "Mini",
+   "notes": "retired Anchor; she has anchors aweigh A232",
+   "itemId": "x:anchor",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "pretty pinecone white/gold - pinecone (white/gold)",
+   "type": "Mini",
+   "notes": "white and gold pinecone",
+   "itemId": "x:pretty-pinecone-white-and-gold",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "slow down & enjoy - turtle",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A114",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "you're the one - rubber ducky",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:you-re-the-one",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "sunning & funning - flip flops blue/white",
+   "type": "Mini",
+   "notes": "added to the catalog; she already has A156",
+   "itemId": "x:sunning-funning-blue-white",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "sprinkle me with love - watering can yellow",
+   "type": "Mini",
+   "notes": "yellow watering can; the green one is its own piece",
+   "itemId": "x:sprinkle-me-with-love",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "everthing egg-cellent - easter egg (yellow polka dot)",
+   "type": "Mini",
+   "notes": "Everything Egg-cellent",
+   "itemId": "x:everything-egg-cellent",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "trick or treat! - candy corn",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A141",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "fleur de lis",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:fleur-de-lis",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "grapes",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A148",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "sprinkle me with love - watering can green",
+   "type": "Mini",
+   "notes": "green watering can",
+   "itemId": "x:sprinkle-me-with-love-green",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "i'll drink to that! - beer mug",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:i-ll-drink-to-that",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "garden of joy - blue topiary",
+   "type": "Mini",
+   "notes": "blue topiary; the red one is A158",
+   "itemId": "x:garden-of-joy-blue",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "butterfly flutter-by 2015 - blue butterfly",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A161",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "guiding light - lighthouse",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:guiding-light",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "under the sea - fish",
+   "type": "Mini",
+   "notes": "added to the catalog; A244 is the octopus",
+   "itemId": "x:under-the-sea-fish",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "christmas bloom - poinsettia",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:christmas-bloom",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "eggstra special - striped egg",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:eggstra-special",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "butterfly flutter-by 2016 - pink butterfly",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A181",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "horsin' around - seahorse",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:horsin-around",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "jump in! - swim trunks",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:jump-in",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "no bones about it! - sugar skull",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:no-bones-about-it",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "independence bow - red white blue bow",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A192",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "butterfly flutter-by 2017 - purple butterfly",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A197",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "chillin' chair yellow - yellow adirondack chair",
+   "type": "Mini",
+   "notes": "yellow chillin chair",
+   "itemId": "A200",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "castles in the sand - blue pail",
+   "type": "Mini",
+   "notes": "Castle in the Sand pail",
+   "itemId": "A202",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "dreamy dragonfly - blue dragonfly",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A206",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "she sells seashells - seashell",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:she-sells-seashells",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "butterfly flutter-by 2018 - orange butterfly",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A211",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "okey dokey artichokey - artichoke",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:okey-dokey-artichokey",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "sparkly star - red, white, and blue star",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A219",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "butterfly flutter-by 2019 - yellow butterfly",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:butterfly-flutter-by-2019",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "under the sea - octopus",
+   "type": "Mini",
+   "notes": "octopus, as on Suzy's list",
+   "itemId": "A244",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "PEEPS® chick - yellow chick",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:peeps-chick",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "butterfly flutter-by 2020/21/22 - teal butterfly",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A247",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "all american - uncle sam",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A251",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "magical castle - St. Jude mini #5",
+   "type": "Mini",
+   "notes": "St. Jude mini #5",
+   "itemId": "x:magical-castle-st-jude",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "PEEPS® bunny - purple bunny",
+   "type": "Mini",
+   "notes": "purple PEEPS bunny; the blue one is A273",
+   "itemId": "x:peeps-bunny-purple",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "whale, hello there! - St. Jude mini #6",
+   "type": "Mini",
+   "notes": "St. Jude mini #6",
+   "itemId": "x:whale-hello-there-st-jude",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "best ferns forever - ferns",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A278",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "christmas pickle - pickle ornament",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A283",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "pasta bowl",
+   "type": "Base / Serving Piece",
+   "notes": null,
+   "itemId": "x:pasta-bowl",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "fruit bowl",
+   "type": "Base / Serving Piece",
+   "notes": null,
+   "itemId": "J6",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "casserole dish swiss dot",
+   "type": "Base / Serving Piece",
+   "notes": null,
+   "itemId": "L3",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "vertical napkin holder",
+   "type": "Base / Serving Piece",
+   "notes": null,
+   "itemId": "x:vertical-napkin-holder",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "keepsake box",
+   "type": "Base / Serving Piece",
+   "notes": "9 piece black keepsake box, as on Suzy's list; floral keepsake boxes M4B and M4C also exist, so check",
+   "itemId": "M4",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "melamine bowl",
+   "type": "Base / Serving Piece",
+   "notes": null,
+   "itemId": "MEL04",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "chip and dip",
+   "type": "Base / Serving Piece",
+   "notes": null,
+   "itemId": "x:chip-and-dip",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "cheese/charcuterie insert",
+   "type": "Base / Serving Piece",
+   "notes": "added to the catalog from her list",
+   "itemId": "x:cheese-charcuterie-insert",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "vase",
+   "type": "Base / Serving Piece",
+   "notes": null,
+   "itemId": "x:vase",
+   "match": "name"
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-17",
- "count": 512,
+ "count": 517,
  "items": [
   {
    "id": "A466",
@@ -6483,6 +6483,23 @@
    "onSite": false
   },
   {
+   "id": "x:sunning-funning-blue-white",
+   "sku": null,
+   "name": "Sunning & Funning (Blue and White)",
+   "category": "mini",
+   "image": null,
+   "url": null,
+   "price": null,
+   "tags": [
+    "flip flops, blue and white"
+   ],
+   "description": "Flip flops, blue and white",
+   "notes": "Added from Kris's want list. She has sunning & funning (A156) and wants a blue and white version, so it is kept as its own piece. Cindy's blue and white row was matched to A156 earlier. Item number and picture not found yet; check it matches",
+   "source": "Kris's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
    "id": "x:sunny-daze",
    "sku": null,
    "name": "Sunny Daze",
@@ -6527,6 +6544,23 @@
    "tags": [],
    "notes": "Retired. Item number A140 per Brad's list",
    "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); picture: https://poshmark.com/listing/Nora-Flemings-ultra-rare-retired-Fire-Truck-673d150547c130be7893c3f5, from Brad's list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "x:under-the-sea-fish",
+   "sku": null,
+   "name": "Under The Sea (Fish)",
+   "category": "mini",
+   "image": null,
+   "url": null,
+   "price": null,
+   "tags": [
+    "fish"
+   ],
+   "description": "Fish",
+   "notes": "Added from Kris's want list, which lists Under The Sea twice: a fish and an octopus. A244 is matched to the octopus, as on Suzy's list. Item number and picture not found yet; check it matches",
+   "source": "Kris's want list",
    "firstSeen": null,
    "onSite": false
   },
@@ -6943,6 +6977,25 @@
    ],
    "firstSeen": "2026-12-17",
    "onSite": true
+  },
+  {
+   "id": "MEL09",
+   "sku": "MEL09",
+   "name": "Pinstripes Melamine Dainty Dishes",
+   "category": "base",
+   "image": "https://www.kitchenkapers.com/cdn/shop/products/dainty-dishes-MEL9_700x700.jpg?v=1658518357",
+   "url": "https://www.kitchenkapers.com/products/nora-fleming-s3-pinstripe-dainty-dishes",
+   "price": null,
+   "tags": [
+    "melamine",
+    "set of three melamine dishes with the pinstripes border"
+   ],
+   "description": "Set of three melamine dishes with the pinstripes border",
+   "season": "Melamine",
+   "notes": "Added from Kris's list (her name: mel dainty dishes brights - pinstripes). Item number MEL09 from the Kitchen Kapers listing; check it matches",
+   "source": "Kris's list; Kitchen Kapers (kitchenkapers.com) retailer listing, read 2026-12-17",
+   "firstSeen": null,
+   "onSite": false
   },
   {
    "id": "W9",
@@ -7795,6 +7848,20 @@
    "onSite": false
   },
   {
+   "id": "x:cheese-charcuterie-insert",
+   "sku": null,
+   "name": "Cheese/Charcuterie Insert",
+   "category": "base",
+   "image": null,
+   "url": null,
+   "price": null,
+   "tags": [],
+   "notes": "Added from Kris's want list. Item number, details and picture not found yet",
+   "source": "Kris's want list",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
    "id": "x:chip-and-dip",
    "sku": null,
    "name": "Chip and Dip",
@@ -8232,6 +8299,23 @@
    "tags": [],
    "notes": "Added from Suzy's list. Item number, details and picture not confirmed yet. Picture is from a seller listing that does not name this piece exactly; check it matches",
    "source": "Suzy's inventory list; picture: Mercari listing m37914162532",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "x:walnut-tidbit-dish",
+   "sku": null,
+   "name": "Walnut Tidbit Dish",
+   "category": "base",
+   "image": null,
+   "url": null,
+   "price": null,
+   "tags": [
+    "tidbit dish in walnut"
+   ],
+   "description": "Tidbit dish in walnut",
+   "notes": "Added from Kris's list. Item number and picture not found yet. The maple tidbit dish is N4M",
+   "source": "Kris's list",
    "firstSeen": null,
    "onSite": false
   },
