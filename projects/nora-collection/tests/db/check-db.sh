@@ -53,18 +53,22 @@ fi
 grep -q "row-level security" "$DIR/err" && echo "ok   Brad cannot add a mark for Suzy (blocked by row level security)" || { cat "$DIR/err"; exit 1; }
 # Cindy's list loaded before she has an account, then she signs up.
 sed "s/PUT-HER-EMAIL-HERE/ Cindy@Example.com/g" supabase/import-cindy-have.sql > "$DIR/cindy.sql"
+sed "s/PUT-HER-EMAIL-HERE/cindy@example.com/g" supabase/import-cindy-want.sql > "$DIR/cindy-want.sql"
 cindy=$(grep -c "^  ('" supabase/import-cindy-have.sql)
+wants=$(grep -c "^  ('" supabase/import-cindy-want.sql)
 psql -f "$DIR/cindy.sql" >/dev/null
 psql -f "$DIR/cindy.sql" >/dev/null   # second run changes nothing
-check "Cindy's marks wait under her email before she signs up" "select count(*) from public.pending_marks where email = 'cindy@example.com'" "$cindy"
+psql -f "$DIR/cindy-want.sql" >/dev/null
+check "Cindy's marks wait under her email before she signs up" "select count(*) from public.pending_marks where email = 'cindy@example.com'" "$((cindy + wants))"
 check "Brad cannot read waiting marks" "$BRAD select count(*) from public.pending_marks" "0"
 check "Signed out callers cannot read waiting marks" "set role anon; select has_table_privilege('anon', 'public.pending_marks', 'select')" "f"
 check "Friend lookup finds no account for Cindy yet" "$BRAD select lists_for_email('cindy@example.com')->>'found'" "false"
 psql -c "insert into auth.users values ('00000000-0000-0000-0000-00000000000c', 'CINDY@example.com')"
 CINDY="set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000c';"
-check "Signing up moves her marks into her account" "$CINDY select count(*) from public.collection where status = 'have'" "$cindy"
+check "Signing up moves her Haves into her account" "$CINDY select count(*) from public.collection where status = 'have'" "$cindy"
+check "Signing up moves her Wants into her account" "$CINDY select count(*) from public.collection where status = 'want'" "$wants"
 check "Nothing is left waiting after sign up" "select count(*) from public.pending_marks" "0"
 check "Suzy's marks are unchanged" "$SUZY select count(*) from public.collection" "$expected"
 psql -f "$DIR/cindy.sql" >/dev/null   # running it again after sign up adds nothing new
-check "Running the load after sign up keeps one mark per item" "$CINDY select count(*) from public.collection" "$cindy"
+check "Running the load after sign up keeps one mark per item" "$CINDY select count(*) from public.collection" "$((cindy + wants))"
 echo "Database checks passed."

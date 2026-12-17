@@ -1,0 +1,177 @@
+{
+ "owner": "Cindy",
+ "status": "want",
+ "source": "Brad's message in the app on 2026-12-17 (her Wants, name then description)",
+ "count": 21,
+ "howToRead": "itemId is the catalog item this row maps to. match is name (the name, or name and description, matched one catalog item or the same piece on Suzy's lists) or checked (matched by hand; notes says why).",
+ "items": [
+  {
+   "code": null,
+   "name": "candyland lane - gingerbread house",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A218",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "melamine shallow bowl",
+   "type": "Base / Serving Piece",
+   "notes": null,
+   "itemId": "MEL20",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "easter fun - easter egg (white polka dot)",
+   "type": "Mini",
+   "notes": "only Easter Fun in the catalog; its notes say striped egg, her list says white polka dot, so worth a check",
+   "itemId": "A10",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "'tini - martini",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:tini",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "chillin' chair green - green chair",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:chillin-chair-green",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "flora - yellow flower",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:flora",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "books",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A082",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "gourd",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:gourd",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "holiday gift red",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A090",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "pretty pinecone white/gold - pinecone (white/gold)",
+   "type": "Mini",
+   "notes": "white and gold pinecone, not brown and gold A111",
+   "itemId": "x:pretty-pinecone-white-and-gold",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "harvest happiness - squash green",
+   "type": "Mini",
+   "notes": "green squash is the first Harvest Happiness; the orange one is A160",
+   "itemId": "A124",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "orange you happy? - ranunculus flower",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:orange-you-happy",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "harvest happiness - orange squash",
+   "type": "Mini",
+   "notes": "Harvest Happiness Orange",
+   "itemId": "A160",
+   "match": "checked"
+  },
+  {
+   "code": null,
+   "name": "guiding light - lighthouse",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:guiding-light",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "sunny daze - sunflower",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "x:sunny-daze",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "chillin' chair yellow - yellow adirondack chair",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A200",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "carved cutie - jack o' lantern",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A216",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "bear hug - St. Jude mini #1",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A220",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "mermaid moments - mermaid tail",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A224",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "all aboard! - St. Jude mini #4",
+   "type": "Mini",
+   "notes": null,
+   "itemId": "A255",
+   "match": "name"
+  },
+  {
+   "code": null,
+   "name": "melamine bowl",
+   "type": "Base / Serving Piece",
+   "notes": null,
+   "itemId": "MEL04",
+   "match": "name"
+  }
+ ]
+}
