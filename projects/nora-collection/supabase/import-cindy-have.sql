@@ -1,0 +1,105 @@
+-- Load Cindy's Have list before she has an account: 83 catalog items.
+-- Written by: npm run have-list -- pending (do not edit by hand; rerun after the catalog changes).
+-- 1. Replace PUT-HER-EMAIL-HERE below everywhere it appears with the email she will sign up with.
+-- 2. Paste the whole file into Supabase: SQL Editor, New query, Run.
+-- The marks wait until she signs up with that email, then show as her own.
+-- If she already has an account, they are added now. Safe to run more than once; never changes a mark she set.
+with who as (select lower(trim('PUT-HER-EMAIL-HERE')) as email),
+items (item_id) as (values
+  ('A02'),
+  ('A106'),
+  ('A130'),
+  ('A136'),
+  ('A143'),
+  ('A147'),
+  ('A156'),
+  ('A162'),
+  ('A178'),
+  ('A18'),
+  ('A180'),
+  ('A186'),
+  ('A194'),
+  ('A198'),
+  ('A20'),
+  ('A202'),
+  ('A214'),
+  ('A217'),
+  ('A221'),
+  ('A227'),
+  ('A23'),
+  ('A234'),
+  ('A243'),
+  ('A252'),
+  ('A253'),
+  ('A254'),
+  ('A268'),
+  ('A276'),
+  ('A278'),
+  ('A279'),
+  ('A28'),
+  ('A283'),
+  ('A284'),
+  ('A285'),
+  ('A288'),
+  ('A290'),
+  ('A292'),
+  ('A39'),
+  ('A405'),
+  ('A406'),
+  ('A409'),
+  ('A413'),
+  ('A416'),
+  ('A423'),
+  ('A43'),
+  ('A433'),
+  ('A437'),
+  ('A447'),
+  ('A452'),
+  ('A459'),
+  ('A47'),
+  ('A53'),
+  ('A60'),
+  ('A67'),
+  ('A68'),
+  ('A72'),
+  ('A87'),
+  ('A92'),
+  ('A94'),
+  ('B9'),
+  ('CC02'),
+  ('D6'),
+  ('I5'),
+  ('MEL01'),
+  ('MEL03'),
+  ('MEL15'),
+  ('MEL16B'),
+  ('MEL21'),
+  ('T6'),
+  ('T9'),
+  ('V6'),
+  ('Y9'),
+  ('Z9A'),
+  ('x:bubble-bowl-black'),
+  ('x:butterfly-flutter-by-2024'),
+  ('x:flower-power-orange-display-mini'),
+  ('x:i-love-ewe'),
+  ('x:magical-castle-st-jude'),
+  ('x:melamine-guest-towel-holder-pinstripes'),
+  ('x:peeps-chick'),
+  ('x:sprinkle-me-with-love'),
+  ('x:vertical-napkin-holder'),
+  ('x:wrap-it-up-red')
+),
+waiting as (
+  insert into public.pending_marks (email, item_id, status)
+  select who.email, items.item_id, 'have' from who cross join items
+  where not exists (select 1 from public.profiles p where p.email = who.email)
+  on conflict (email, item_id) do nothing returning 1
+)
+insert into public.collection (user_id, item_id, status)
+select p.id, items.item_id, 'have' from who join public.profiles p on p.email = who.email cross join items
+on conflict (user_id, item_id) do nothing;
+
+-- Check: marks waiting for the email, and marks already in an account with that email.
+select (select count(*) from public.pending_marks where email = lower(trim('PUT-HER-EMAIL-HERE'))) as waiting,
+  (select count(*) from public.collection c join public.profiles p on p.id = c.user_id where p.email = lower(trim('PUT-HER-EMAIL-HERE')) and c.status = 'have') as in_account;

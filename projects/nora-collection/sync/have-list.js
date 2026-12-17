@@ -63,3 +63,42 @@ export function haveListSql(rows, owner, status = 'have') {
     ''
   ].join('\n');
 }
+
+/**
+ * SQL that loads a list for someone who may not have an account yet. The marks wait in
+ * pending_marks under her email and move into her collection when she signs up (see
+ * handle_new_user in setup.sql). If she already has an account they are added at once.
+ * The email is left as a placeholder so it never sits in this public repository.
+ */
+export function pendingListSql(rows, owner, status = 'have') {
+  if (!['have', 'want'].includes(status)) throw new Error(`status must be have or want, not ${status}`);
+  const label = status === 'have' ? 'Have' : 'Want';
+  const ids = [...new Set(rows.filter(r => r.itemId).map(r => r.itemId))].sort();
+  if (!ids.length) throw new Error('No rows are matched to the catalog, so there is nothing to load.');
+  return [
+    `-- Load ${owner}'s ${label} list before she has an account: ${ids.length} catalog items.`,
+    '-- Written by: npm run have-list -- pending (do not edit by hand; rerun after the catalog changes).',
+    "-- 1. Replace PUT-HER-EMAIL-HERE below everywhere it appears with the email she will sign up with.",
+    '-- 2. Paste the whole file into Supabase: SQL Editor, New query, Run.',
+    '-- The marks wait until she signs up with that email, then show as her own.',
+    `-- If she already has an account, they are added now. Safe to run more than once; never changes a mark she set.`,
+    "with who as (select lower(trim('PUT-HER-EMAIL-HERE')) as email),",
+    'items (item_id) as (values',
+    ids.map(id => `  (${quote(id)})`).join(',\n'),
+    '),',
+    'waiting as (',
+    '  insert into public.pending_marks (email, item_id, status)',
+    `  select who.email, items.item_id, '${status}' from who cross join items`,
+    '  where not exists (select 1 from public.profiles p where p.email = who.email)',
+    '  on conflict (email, item_id) do nothing returning 1',
+    ')',
+    'insert into public.collection (user_id, item_id, status)',
+    `select p.id, items.item_id, '${status}' from who join public.profiles p on p.email = who.email cross join items`,
+    'on conflict (user_id, item_id) do nothing;',
+    '',
+    `-- Check: marks waiting for the email, and marks already in an account with that email.`,
+    "select (select count(*) from public.pending_marks where email = lower(trim('PUT-HER-EMAIL-HERE'))) as waiting,",
+    `  (select count(*) from public.collection c join public.profiles p on p.id = c.user_id where p.email = lower(trim('PUT-HER-EMAIL-HERE')) and c.status = '${status}') as in_account;`,
+    ''
+  ].join('\n');
+}

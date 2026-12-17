@@ -42,12 +42,29 @@ drop policy if exists "own friends" on public.friends;
 create policy "own friends" on public.friends
   for all to authenticated using (user_id = (select auth.uid())) with check (user_id = (select auth.uid()));
 
--- Create the profile row when someone signs up.
+-- Marks loaded for someone before they have an account, keyed by the email they will sign up with.
+-- Row level security is on with no policies, so nobody can read or change this table through the API.
+create table if not exists public.pending_marks (
+  email text not null,
+  item_id text not null,
+  status text not null check (status in ('have', 'want')),
+  created_at timestamptz not null default now(),
+  primary key (email, item_id)
+);
+alter table public.pending_marks enable row level security;
+revoke all on public.pending_marks from anon, authenticated;
+
+-- Create the profile row when someone signs up, and move any marks waiting for their email into
+-- their collection. Supabase changes auth.users.email only after the new address is confirmed.
 create or replace function public.handle_new_user()
 returns trigger language plpgsql security definer set search_path = public as $$
 begin
   insert into public.profiles (id, email) values (new.id, lower(new.email))
   on conflict (id) do update set email = excluded.email;
+  insert into public.collection (user_id, item_id, status)
+  select new.id, item_id, status from public.pending_marks where email = lower(new.email)
+  on conflict (user_id, item_id) do nothing;
+  delete from public.pending_marks where email = lower(new.email);
   return new;
 end;
 $$;

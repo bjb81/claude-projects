@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-17",
- "count": 511,
+ "count": 512,
  "items": [
   {
    "id": "A466",
@@ -7774,6 +7774,23 @@
    "tags": [],
    "notes": "Added from Suzy's list. Item number, details and picture not confirmed yet",
    "source": "Suzy's inventory list; picture: eBay listing 407312246054",
+   "firstSeen": null,
+   "onSite": false
+  },
+  {
+   "id": "x:bubble-bowl-black",
+   "sku": null,
+   "name": "Bubble Bowl (Black)",
+   "category": "base",
+   "image": null,
+   "url": null,
+   "price": null,
+   "tags": [
+    "four joined bowls, black outside"
+   ],
+   "description": "Four joined bowls, black outside",
+   "notes": "Added from Cindy's list. Item number and picture not found yet. Nora Fleming's store shows a redesigned black and white bubble bowl and Coast 2 Coast Collection lists a matte black bubble bowl; this may be either",
+   "source": "Cindy's list; Coast 2 Coast Collection listing (bubble bowl matte black, read 2026-12-17)",
    "firstSeen": null,
    "onSite": false
   },

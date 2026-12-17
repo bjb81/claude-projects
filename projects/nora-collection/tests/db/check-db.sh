@@ -51,4 +51,20 @@ if psql -c "$BRAD insert into public.collection values ('00000000-0000-0000-0000
   echo "FAIL Brad was able to add a mark for Suzy"; exit 1
 fi
 grep -q "row-level security" "$DIR/err" && echo "ok   Brad cannot add a mark for Suzy (blocked by row level security)" || { cat "$DIR/err"; exit 1; }
+# Cindy's list loaded before she has an account, then she signs up.
+sed "s/PUT-HER-EMAIL-HERE/ Cindy@Example.com/g" supabase/import-cindy-have.sql > "$DIR/cindy.sql"
+cindy=$(grep -c "^  ('" supabase/import-cindy-have.sql)
+psql -f "$DIR/cindy.sql" >/dev/null
+psql -f "$DIR/cindy.sql" >/dev/null   # second run changes nothing
+check "Cindy's marks wait under her email before she signs up" "select count(*) from public.pending_marks where email = 'cindy@example.com'" "$cindy"
+check "Brad cannot read waiting marks" "$BRAD select count(*) from public.pending_marks" "0"
+check "Signed out callers cannot read waiting marks" "set role anon; select has_table_privilege('anon', 'public.pending_marks', 'select')" "f"
+check "Friend lookup finds no account for Cindy yet" "$BRAD select lists_for_email('cindy@example.com')->>'found'" "false"
+psql -c "insert into auth.users values ('00000000-0000-0000-0000-00000000000c', 'CINDY@example.com')"
+CINDY="set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000c';"
+check "Signing up moves her marks into her account" "$CINDY select count(*) from public.collection where status = 'have'" "$cindy"
+check "Nothing is left waiting after sign up" "select count(*) from public.pending_marks" "0"
+check "Suzy's marks are unchanged" "$SUZY select count(*) from public.collection" "$expected"
+psql -f "$DIR/cindy.sql" >/dev/null   # running it again after sign up adds nothing new
+check "Running the load after sign up keeps one mark per item" "$CINDY select count(*) from public.collection" "$cindy"
 echo "Database checks passed."
