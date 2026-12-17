@@ -6,6 +6,16 @@ Live test in Brad's Chrome, signed in as Brad, 2026-12-17: catalog shows 491 of 
 
 Live test 2026-12-17 afternoon, signed in as Brad: Friends tab shows Add friend; adding Suzy's email saves her at once (removed and added again to check), typing a friend already saved says so and opens their lists; search ("st. jude" gives 4 of 70 Wants) and the Minis, Bases and More filters work on her lists; the no match message shows. Account page shows the Password panel. "Email me a reset link" came back with Supabase's email rate limit (see Needs Brad), so the email itself was not checked; Site URL and Redirect URL are both the app link, so reset links return to the app.
 
+## New look and signed in header (2026-12-17)
+
+| What | Detail |
+|---|---|
+| Header | Blush band under a thin magenta line, "my minis" in a light serif, and a pill showing "Signed in as" plus the email with its first letter in a circle. Tapping it opens Account. Hidden when signed out. On phones the pill sits on its own line so a long email fits. |
+| Look | Warm white page, white cards with a soft pink shadow, pieces on a blush plate, pill shaped buttons, chips and inputs, deep magenta accent (#B3166C), green for Have. Source Serif 4 and Nunito Sans, kept in `public/fonts/`. In the spirit of norafleming.com, with no Nora Fleming logo, artwork or wordmark. Details in DESIGN.md, Visual direction. |
+| Tests | New `tests/e2e/header.spec.js` (AC19). GitHub tests passed on desktop and phone (run 50077392663) and Pages published. |
+| Live check in Brad's Chrome | Sign in screen loads the new files and fonts with no console errors; the header pill stays hidden when signed out. Catalog, My lists, Friends and Account were checked at desktop and 390 px phone width using the app's built in test data (a test account in the browser only, removed afterwards). Not checked live: the pill with Brad's real Supabase account, because that Chrome was signed out; it uses the same email the Account page already shows. |
+| Cache | `index.html` loads `styles.css` and `app.js` with a `?v=` date so phones pick up changes at once. Bump it when those files change. |
+
 ## Done
 
 | Area | What | Where |
