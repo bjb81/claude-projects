@@ -88,7 +88,10 @@ button { font: inherit; cursor: pointer; min-height: 44px; border-radius: 12px; 
 .name { font-size: 1rem; line-height: 1.25; margin: 4px 0 2px; overflow-wrap: anywhere; }
 .meta { margin: 0 0 8px; color: var(--ink-soft); font-size: .85rem; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
 .details { margin: 0 0 8px; font-size: .85rem; }
-.details summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; color: var(--ink-soft); font-weight: 600; }
+.details summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; color: var(--ink-soft); font-weight: 600; list-style: none; }
+.details summary::-webkit-details-marker { display: none; }
+.details summary::after { content: '+'; margin-left: 6px; font-weight: 700; }
+.details[open] summary::after { content: '\2212'; }
 .details dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 2px 8px; }
 .details dt { color: var(--ink-soft); }
 .details dd { margin: 0; overflow-wrap: anywhere; }
