@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>My Minis</title>
+  <meta name="description" content="Track the Nora Fleming minis and bases you have and want, and see your friends' lists.">
+  <meta name="theme-color" content="#F5F7FA">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="My Minis">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js"></script>
+  <script src="vendor/supabase.js"></script>
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <h1>My Minis</h1>
+    <p class="sub">Your Nora Fleming collection</p>
+  </header>
+
+  <main id="main">
+    <p id="loading" class="note">Loading…</p>
+
+    <section id="screen-setup" class="panel" hidden>
+      <h2>Almost ready</h2>
+      <p>The app is not connected to its database yet. Follow the setup steps in the project README, then reload this page.</p>
+    </section>
+
+    <section id="screen-auth" class="panel" hidden>
+      <h2>Sign in</h2>
+      <form id="auth-form" novalidate>
+        <label for="auth-email">Email</label>
+        <input id="auth-email" type="email" autocomplete="email" inputmode="email" required>
+        <label for="auth-password">Password</label>
+        <input id="auth-password" type="password" autocomplete="current-password" minlength="6" required>
+        <p id="auth-message" class="message" role="alert"></p>
+        <button type="submit" class="primary">Sign in</button>
+        <button type="button" id="auth-signup" class="secondary">Create account</button>
+        <button type="button" id="auth-forgot" class="link">Forgot password</button>
+      </form>
+    </section>
+
+    <section id="screen-recover" class="panel" hidden>
+      <h2>Set a new password</h2>
+      <form id="recover-form" novalidate>
+        <label for="recover-password">New password</label>
+        <input id="recover-password" type="password" autocomplete="new-password" minlength="6" required>
+        <p id="recover-message" class="message" role="alert"></p>
+        <button type="submit" class="primary">Save password</button>
+      </form>
+    </section>
+
+    <section id="tab-catalog" class="tab" hidden>
+      <label for="search" class="visually-hidden">Search the catalog</label>
+      <input id="search" type="search" placeholder="Search name, item number, or theme" autocomplete="off">
+      <div class="chips" role="group" aria-label="Type" id="filter-category"></div>
+      <div class="chips" role="group" aria-label="Status" id="filter-status"></div>
+      <p id="catalog-count" class="note" aria-live="polite"></p>
+      <div id="catalog-grid" class="grid"></div>
+    </section>
+
+    <section id="tab-lists" class="tab" hidden>
+      <h2 class="tab-title">My lists</h2>
+      <div class="segmented" role="group" aria-label="List" id="lists-switch"></div>
+      <div id="lists-grid" class="grid"></div>
+    </section>
+
+    <section id="tab-friends" class="tab" hidden>
+      <h2 class="tab-title">Friends</h2>
+      <form id="friend-form" class="inline-form" novalidate>
+        <label for="friend-email">Friend's email</label>
+        <div class="row">
+          <input id="friend-email" type="email" autocomplete="off" inputmode="email" placeholder="name@example.com">
+          <button type="submit" class="primary">View lists</button>
+        </div>
+        <p id="friend-message" class="message" role="alert"></p>
+      </form>
+      <div id="saved-friends"></div>
+      <div id="friend-result" hidden>
+        <div class="result-head">
+          <h3 id="friend-title"></h3>
+          <button type="button" id="friend-save" class="secondary small">Save friend</button>
+        </div>
+        <div class="segmented" role="group" aria-label="Friend's list" id="friend-switch"></div>
+        <div id="friend-grid" class="grid"></div>
+      </div>
+    </section>
+
+    <section id="tab-account" class="tab" hidden>
+      <h2 class="tab-title">Account</h2>
+      <div class="panel">
+        <p>Signed in as <strong id="account-email"></strong></p>
+        <p>To share your lists, give friends this email. They enter it on their Friends tab and see your Have and Want lists. They cannot change them.</p>
+        <p id="account-catalog" class="note"></p>
+        <button type="button" id="sign-out" class="secondary">Sign out</button>
+      </div>
+    </section>
+  </main>
+
+  <nav class="tabs" id="tabs" aria-label="Sections" hidden>
+    <a href="#catalog" data-tab="catalog">Catalog</a>
+    <a href="#lists" data-tab="lists">My lists</a>
+    <a href="#friends" data-tab="friends">Friends</a>
+    <a href="#account" data-tab="account">Account</a>
+  </nav>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

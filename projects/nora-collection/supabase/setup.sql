@@ -1,0 +1,80 @@
+-- My Minis database setup. Paste this whole file into Supabase: SQL Editor, New query, Run.
+-- Safe to run more than once.
+
+-- One row per account, holding the email friends look up.
+create table if not exists public.profiles (
+  id uuid primary key references auth.users on delete cascade,
+  email text not null unique,
+  created_at timestamptz not null default now()
+);
+
+-- Have and Want marks. One status per item per person.
+create table if not exists public.collection (
+  user_id uuid not null references auth.users on delete cascade,
+  item_id text not null,
+  status text not null check (status in ('have', 'want')),
+  updated_at timestamptz not null default now(),
+  primary key (user_id, item_id)
+);
+
+-- Saved friends, by email.
+create table if not exists public.friends (
+  user_id uuid not null references auth.users on delete cascade,
+  friend_email text not null,
+  created_at timestamptz not null default now(),
+  primary key (user_id, friend_email)
+);
+
+alter table public.profiles enable row level security;
+alter table public.collection enable row level security;
+alter table public.friends enable row level security;
+
+-- Each person sees and changes only their own rows.
+drop policy if exists "own profile" on public.profiles;
+create policy "own profile" on public.profiles
+  for select to authenticated using (id = auth.uid());
+
+drop policy if exists "own collection" on public.collection;
+create policy "own collection" on public.collection
+  for all to authenticated using (user_id = auth.uid()) with check (user_id = auth.uid());
+
+drop policy if exists "own friends" on public.friends;
+create policy "own friends" on public.friends
+  for all to authenticated using (user_id = auth.uid()) with check (user_id = auth.uid());
+
+-- Create the profile row when someone signs up.
+create or replace function public.handle_new_user()
+returns trigger language plpgsql security definer set search_path = public as $$
+begin
+  insert into public.profiles (id, email) values (new.id, lower(new.email))
+  on conflict (id) do update set email = excluded.email;
+  return new;
+end;
+$$;
+
+drop trigger if exists on_auth_user_created on auth.users;
+create trigger on_auth_user_created
+  after insert or update of email on auth.users
+  for each row execute function public.handle_new_user();
+
+-- Profiles for accounts made before this script ran.
+insert into public.profiles (id, email)
+select id, lower(email) from auth.users where email is not null
+on conflict (id) do nothing;
+
+-- Read only friend lookup: item ids and statuses for one email. Signed in callers only.
+create or replace function public.lists_for_email(p_email text)
+returns jsonb language sql stable security definer set search_path = public as $$
+  select case when auth.uid() is null then jsonb_build_object('found', false, 'items', '[]'::jsonb)
+  else jsonb_build_object(
+    'found', exists (select 1 from profiles where email = lower(trim(p_email))),
+    'items', coalesce((
+      select jsonb_agg(jsonb_build_object('item_id', c.item_id, 'status', c.status))
+      from collection c join profiles p on p.id = c.user_id
+      where p.email = lower(trim(p_email))
+    ), '[]'::jsonb))
+  end;
+$$;
+
+revoke all on function public.lists_for_email(text) from public, anon;
+grant execute on function public.lists_for_email(text) to authenticated;

@@ -1,0 +1,79 @@
+// Small DOM builders shared by every tab. User and catalog text always goes in through textContent.
+import { thumbUrl } from './logic.js';
+
+export function el(tag, props = {}, ...children) {
+  const node = document.createElement(tag);
+  for (const [key, value] of Object.entries(props)) {
+    if (key === 'class') node.className = value;
+    else if (key === 'text') node.textContent = value;
+    else if (key.startsWith('on')) node.addEventListener(key.slice(2), value);
+    else if (value !== undefined && value !== null && value !== false) node.setAttribute(key, value);
+  }
+  for (const child of children) if (child) node.append(child);
+  return node;
+}
+
+/** Buttons that act like radio chips. options: [[value, label]] */
+export function renderChips(container, options, current, onPick) {
+  container.replaceChildren(...options.map(([value, label]) => el('button', {
+    type: 'button', class: 'chip', 'aria-pressed': String(value === current), 'data-value': value,
+    text: label, onclick: () => onPick(value)
+  })));
+}
+
+function platter(item) {
+  const src = thumbUrl(item.image);
+  const inner = src
+    ? el('img', { src, alt: item.name, loading: 'lazy', decoding: 'async', width: '160', height: '160' })
+    : el('span', { class: 'placeholder', 'aria-hidden': 'true', text: (item.name || '?').charAt(0) });
+  return el('div', { class: 'platter' }, inner);
+}
+
+/**
+ * One item card. With onMark, it shows Have and Want buttons.
+ * Without onMark (a friend's list), it shows the status as text.
+ */
+export function itemCard(item, status, onMark) {
+  const meta = el('p', { class: 'meta' }, el('span', { text: item.sku || 'No item number' }));
+  if (item.onSite === false) meta.append(el('span', { class: 'retired', text: 'Retired' }));
+  const card = el('article', { class: 'card', 'data-id': item.id }, platter(item), el('h3', { class: 'name', text: item.name }), meta);
+  if (onMark) {
+    const marks = el('div', { class: 'marks' });
+    for (const [value, label] of [['have', 'Have'], ['want', 'Want']]) {
+      marks.append(el('button', {
+        type: 'button', class: `mark ${value}`, 'data-mark': value, 'aria-pressed': String(status === value),
+        'aria-label': `${label}: ${item.name}`, text: label, onclick: () => onMark(item, value)
+      }));
+    }
+    card.append(marks);
+  } else if (status) {
+    card.append(el('p', { class: `status ${status}`, text: status === 'have' ? 'Has it' : 'Wants it' }));
+  }
+  return card;
+}
+
+/** Update the two buttons on one card after a mark changes, without redrawing the grid. */
+export function updateCardMarks(root, id, status) {
+  for (const card of root.querySelectorAll(`.card[data-id="${CSS.escape(id)}"]`)) {
+    for (const button of card.querySelectorAll('.mark')) {
+      button.setAttribute('aria-pressed', String(button.dataset.mark === status));
+    }
+  }
+}
+
+export function renderGrid(container, items, marks, onMark, emptyText) {
+  if (!items.length) {
+    container.replaceChildren(el('p', { class: 'empty', text: emptyText }));
+    return;
+  }
+  container.replaceChildren(...items.map(item => itemCard(item, marks[item.id], onMark)));
+}
+
+let toastTimer;
+export function toast(text) {
+  const node = document.getElementById('toast');
+  node.textContent = text;
+  node.hidden = false;
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => { node.hidden = true; }, 3500);
+}

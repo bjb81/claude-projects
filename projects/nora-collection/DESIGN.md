@@ -1,0 +1,119 @@
+# My Minis: Nora Fleming collection tracker
+
+## Request and assumptions
+
+* Brad wants a phone app for his Nora Fleming collection, to replace the current app.
+* The full Nora Fleming catalog is in the app. He marks each item Have or Want.
+* Friends type his email to see his Have and Want lists, read only.
+* The catalog updates itself from norafleming.com on a schedule.
+* Users: Brad and a few friends, on iPhone. Web app added to the Home Screen, not an App Store app.
+
+Assumptions:
+
+| Assumption | Why |
+|---|---|
+| Statuses are Have, Want, or nothing. One status per item. | Brad said "have and want only" |
+| Friends need their own account to look up someone's lists | Brad said "me and a few friends" use the app; this keeps lists away from strangers who only have the link |
+| Retired items stay in the catalog, marked retired, after they leave the site | A collection holds many retired minis |
+| Retired minis that were never on the current site come from `data/extra-items.csv` | Brad offered to load a lot of data |
+| The app name is "My Minis" and it uses no Nora Fleming logo | Avoids looking like an official Nora Fleming app |
+
+## Goal
+
+Track which Nora Fleming items you have and want, and see a friend's lists by their email.
+
+## Features
+
+1. Catalog of every item on norafleming.com plus retired items, with photo, name, and item number.
+2. Search by name, item number, or theme (for example "christmas" or "helmet").
+3. Filter by type (Minis, Bases, More) and by status (Have, Want, Not marked).
+4. Mark any item Have or Want with one tap; tap again to clear.
+5. My lists: counts and grids of Have and Want.
+6. Friends: enter a friend's email, see their Have and Want lists read only, and save friends for one tap access.
+7. Accounts: create account, sign in, sign out, reset password.
+8. Weekly catalog sync from norafleming.com. New items are added, items no longer on the site are marked retired, and nothing is deleted.
+9. Installable to the iPhone Home Screen.
+
+## Screens
+
+| Screen | Contents | Main action |
+|---|---|---|
+| Sign in | Email, password, Sign in, Create account, Forgot password | Sign in |
+| Catalog | Search box, type and status filters, grid of item cards with Have and Want buttons | Mark Have or Want |
+| My lists | Have and Want toggle with counts, grid of items | Review lists |
+| Friends | Email box, View lists, saved friends, friend's Have and Want lists | View a friend's lists |
+| Account | Signed in email, how to share, catalog update date, Sign out | Sign out |
+| Setup needed | Shown only when the database is not connected yet | None |
+
+## Data
+
+| Data | Fields | Stored in |
+|---|---|---|
+| Catalog | id (item number, or `h:` plus web handle when no item number), sku, name, category (mini, base, other), image, url, price, tags, firstSeen, onSite | `public/data/catalog.json`, written by the sync |
+| Extra items | sku, name, category, image | `data/extra-items.csv`, edited by hand |
+| Profiles | user id, email | Supabase `profiles` |
+| Collection | user id, item id, status (have or want), updated time | Supabase `collection` |
+| Saved friends | user id, friend email | Supabase `friends` |
+
+Row level security: each user reads and writes only their own rows. A friend lookup goes through the `lists_for_email` database function, which returns only item ids and statuses and requires a signed in caller.
+
+## Acceptance criteria
+
+| ID | Criterion |
+|---|---|
+| AC1 | A new user can create an account and sign in; a signed out user sees the sign in screen |
+| AC2 | The catalog shows every item with photo, name, and item number |
+| AC3 | Search matches name, item number, and theme tags |
+| AC4 | Type and status filters narrow the catalog |
+| AC5 | Tapping Have or Want marks the item; tapping the same button again clears it; one status per item |
+| AC6 | Marks survive a page reload |
+| AC7 | My lists shows Have and Want counts and the matching items |
+| AC8 | Entering a friend's email shows their Have and Want lists with no Have or Want buttons |
+| AC9 | An unknown email shows a clear "no account" message; a badly formed email shows a format message |
+| AC10 | A friend can be saved and opened again with one tap, and removed |
+| AC11 | Retired items show a Retired label |
+| AC12 | The sync adds new items, keeps firstSeen, marks missing items retired, merges extra items, and refuses to write when the site returns nothing |
+| AC13 | When the database is not configured, the app shows a setup message instead of breaking |
+| AC14 | Layout fits a 390 px phone with tap targets of at least 44 px |
+
+## Test plan
+
+| AC | Test |
+|---|---|
+| AC1 | e2e `auth.spec.js` |
+| AC2, AC3, AC4, AC11 | e2e `catalog.spec.js`, unit `logic.test.js` |
+| AC5, AC6 | e2e `marks.spec.js` |
+| AC7 | e2e `marks.spec.js` |
+| AC8, AC9, AC10 | e2e `friends.spec.js`, unit `logic.test.js` |
+| AC12 | unit `sync.test.js` |
+| AC13 | e2e `auth.spec.js` |
+| AC14 | e2e `layout.spec.js` |
+
+Browser tests run against an in memory backend (`backend-memory.js`) with the same interface as the Supabase backend, and a fixture catalog served through Playwright routing.
+
+## Tech choices
+
+| Choice | Why |
+|---|---|
+| Static site on GitHub Pages plus Supabase (free tier) for accounts and the shared database | Needs logins and shared data. Supabase gives tested email and password sign in, password reset, and row level security with no server code to maintain. Keeps the free, auto published Pages setup. This differs from the repo's default `vercel` type for shared data; recorded here on purpose. |
+| Supabase URL and publishable key injected at publish time from GitHub repository variables `NF_SUPABASE_URL` and `NF_SUPABASE_KEY` | Nothing key shaped is committed. The publishable key is meant for browsers; row level security protects the data. |
+| supabase-js 2.120.1 vendored in `public/vendor/` | No CDN dependency |
+| Catalog sync as a GitHub Action (`nora-catalog-sync.yml`), weekly plus on demand | GitHub's servers can reach norafleming.com; commits `catalog.json` and then starts the publish workflow |
+| Catalog source: the store's public `products.json` feed | Structured data with item numbers and photo links; no page scraping |
+| Photos load from the store's image CDN, not copied | Keeps the repo small and credits the source |
+
+## Visual direction
+
+Subject: hand painted ceramic minis on white stoneware platters, and the brand's pinstripes line.
+
+| Token | Value |
+|---|---|
+| Porcelain (background) | #F5F7FA |
+| Platter (cards) | #FFFFFF |
+| Ink (text) | #1E2740 |
+| Cobalt (primary, pinstripe) | #2B57A6 |
+| Leaf (Have) | #2D7A4C |
+| Berry (Want) | #B8325F |
+| Type | System rounded face (SF Pro Rounded on iPhone) for headings, system sans for body |
+
+The one memorable element: every item sits on a round white "platter" with a thin cobalt pinstripe ring. Everything else stays quiet: flat surfaces, one radius per element size, no gradients, lowercase friendly copy only where the brand voice fits.
