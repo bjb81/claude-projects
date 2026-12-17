@@ -57,6 +57,22 @@ test('AC12 merge brings in extra items without replacing store data', () => {
   assert.equal(byId.A1.image, 'https://x/a1.jpg');
 });
 
+test('AC12 extra items take an id when there is no item number, and keep detail columns', () => {
+  const csv = 'sku,id,name,category,image,description,season,variants,retail,resale,notes\n' +
+    'A09,,O Tannenbaum,mini,,Christmas Tree,Christmas / Winter,"A09a NF Stamp; A09b Smooth",$17.00,,\n' +
+    ',x:ole,Ole!,mini,,Sombrero,Cinco de Mayo,Retired,$17.00,,Class of 2026 Retirement\n' +
+    ',,no code or id,mini,,,,,,,\n';
+  const [tree, ole, ...rest] = parseExtraCsv(csv);
+  assert.equal(rest.length, 0);
+  assert.equal(tree.id, 'A09');
+  assert.equal(tree.variants, 'A09a NF Stamp; A09b Smooth');
+  assert.deepEqual(tree.tags, ['christmas', 'christmas tree', 'winter']);
+  assert.equal(tree.resale, undefined);
+  assert.equal(ole.id, 'x:ole');
+  assert.equal(ole.sku, null);
+  assert.equal(ole.notes, 'Class of 2026 Retirement');
+});
+
 test('AC12 merge refuses to run when the store returns nothing', () => {
   assert.throws(() => mergeCatalog([{ id: 'A1' }], [], [], '2026-12-01'), /no products/);
 });

@@ -50,7 +50,8 @@ Track which Nora Fleming items you have and want, and see a friend's lists by th
 | Data | Fields | Stored in |
 |---|---|---|
 | Catalog | id (item number, or `h:` plus web handle when no item number), sku, name, category (mini, base, other), image, url, price, tags, firstSeen, onSite | `public/data/catalog.json`, written by the sync |
-| Extra items | sku, name, category, image | `data/extra-items.csv`, edited by hand |
+| Extra items | sku, id (when there is no sku), name, category, image, and optional description, season, variants, retail, resale, notes | `data/extra-items.csv`, edited by hand |
+| Suzy's Have list (to import) | code, name, type, notes, itemId, match | `data/suzy-have.json` |
 | Profiles | user id, email | Supabase `profiles` |
 | Collection | user id, item id, status (have or want), updated time | Supabase `collection` |
 | Saved friends | user id, friend email | Supabase `friends` |

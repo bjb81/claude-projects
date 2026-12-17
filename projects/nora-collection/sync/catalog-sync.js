@@ -43,27 +43,47 @@ export function normalizeProduct(p) {
   };
 }
 
-/** Parse the hand kept extra items CSV: sku,name,category,image. */
+// Optional detail columns in the extra items CSV, kept on the catalog item when filled in.
+const EXTRA_DETAILS = ['description', 'season', 'variants', 'retail', 'resale', 'notes'];
+
+/**
+ * Parse the hand kept extra items CSV: sku,name,category,image, plus optional
+ * id (used when an item has no item number) and the EXTRA_DETAILS columns.
+ */
 export function parseExtraCsv(text) {
   const lines = String(text || '').split(/\r?\n/).filter(l => l.trim() && !l.trim().startsWith('#'));
   if (!lines.length) return [];
   const rows = lines.map(splitCsvLine);
   const head = rows[0].map(h => h.trim().toLowerCase());
   const col = name => head.indexOf(name);
+  const cell = (r, name) => (col(name) < 0 ? '' : (r[col(name)] || '').trim());
   const items = [];
   for (const r of rows.slice(1)) {
-    const sku = (r[col('sku')] || '').trim().toUpperCase();
-    const name = (r[col('name')] || '').trim();
-    if (!sku || !name) continue;
-    const category = (r[col('category')] || '').trim().toLowerCase();
-    items.push({
-      id: sku, sku, name,
+    const sku = cell(r, 'sku').toUpperCase();
+    const id = sku || cell(r, 'id');
+    const name = cell(r, 'name');
+    if (!id || !name) continue;
+    const category = cell(r, 'category').toLowerCase();
+    const item = {
+      id, sku: sku || null, name,
       category: ['mini', 'base', 'other'].includes(category) ? category : categorize(sku),
-      image: (r[col('image')] || '').trim() || null,
-      url: null, price: null, tags: []
-    });
+      image: cell(r, 'image') || null,
+      url: null, price: null, tags: detailTags(cell(r, 'season'), cell(r, 'description'))
+    };
+    for (const key of EXTRA_DETAILS) if (cell(r, key)) item[key] = cell(r, key);
+    items.push(item);
   }
   return items;
+}
+
+/** Search words from a season like "Christmas / Winter" and a short description. */
+function detailTags(season, description) {
+  const out = new Set();
+  for (const part of [...season.split('/'), description]) {
+    const t = part.trim().toLowerCase();
+    if (t) out.add(t);
+  }
+  return [...out].sort();
 }
 
 function splitCsvLine(line) {
