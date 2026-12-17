@@ -50,3 +50,41 @@ test('AC13 app without a database shows the setup message', async ({ page }) => 
   await expect(page.getByRole('heading', { name: 'Almost ready' })).toBeVisible();
   await expect(page.locator('#screen-auth')).toBeHidden();
 });
+
+test('AC18 change the password from the Account page', async ({ page }) => {
+  const errors = await setup(page);
+  await page.getByRole('link', { name: 'Account' }).click();
+  await page.getByRole('button', { name: 'Change password' }).click();
+  await expect(page.locator('#password-message')).toContainText('at least 6 characters');
+  await page.locator('#new-password').fill('fresh123');
+  await page.getByRole('button', { name: 'Change password' }).click();
+  await expect(page.locator('.toast')).toContainText('Password changed.');
+  await page.getByRole('button', { name: 'Email me a reset link' }).click();
+  await expect(page.locator('.toast')).toContainText('Reset link sent to brad@example.com');
+  await page.getByRole('button', { name: 'Sign out' }).click();
+  await page.getByLabel('Email', { exact: true }).fill('brad@example.com');
+  await page.getByLabel('Password', { exact: true }).fill('fresh123');
+  await page.getByRole('button', { name: 'Sign in' }).click();
+  await expect(page.locator('#catalog-grid .card')).toHaveCount(8);
+  expect(errors).toEqual([]);
+});
+
+test('AC18 Forgot password? on the sign in screen asks for the email first', async ({ page }) => {
+  await setup(page, { signedIn: null });
+  await page.getByRole('button', { name: 'Forgot password?' }).click();
+  await expect(page.locator('#auth-message')).toContainText('Enter your email above');
+  await page.getByLabel('Email', { exact: true }).fill('brad@example.com');
+  await page.getByRole('button', { name: 'Forgot password?' }).click();
+  await expect(page.locator('#auth-message')).toContainText('Check your email');
+});
+
+test('AC18 a reset link opens Set a new password, then the app', async ({ page }) => {
+  await setup(page);
+  await page.goto('/#access_token=test&type=recovery');
+  await expect(page.getByRole('heading', { name: 'Set a new password' })).toBeVisible();
+  await expect(page.locator('#tabs')).toBeHidden();
+  await page.locator('#recover-password').fill('again123');
+  await page.getByRole('button', { name: 'Save password' }).click();
+  await expect(page.locator('#catalog-grid .card')).toHaveCount(8);
+  expect(new URL(page.url()).hash).not.toContain('recovery');
+});

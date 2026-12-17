@@ -8,6 +8,8 @@ import { initFriends, resetFriends } from './friends.js';
 const $ = id => document.getElementById(id);
 const state = { items: [], updated: null, marks: {}, filters: { query: '', category: 'all', status: 'all' }, list: 'have' };
 let backend = null;
+// A password reset link lands here with type=recovery in the address; read it before the database client clears it.
+let recovering = /type=recovery/.test(location.hash + location.search);
 
 function pickBackend() {
   if (window.NF_TEST_BACKEND === 'memory') return createMemoryBackend();
@@ -131,7 +133,7 @@ function wireAuth() {
   });
   $('auth-forgot').addEventListener('click', async () => {
     const email = $('auth-email').value;
-    if (!isValidEmail(email)) { authMessage('Enter your email above, then tap Forgot password.'); return; }
+    if (!isValidEmail(email)) { authMessage('Enter your email above, then tap Forgot password?'); return; }
     try { await backend.resetPassword(email); authMessage('Check your email for a link to set a new password.'); }
     catch (err) { authMessage(err.message); }
   });
@@ -139,8 +141,29 @@ function wireAuth() {
     event.preventDefault();
     const password = $('recover-password').value;
     if (password.length < 6) { $('recover-message').textContent = 'Enter a password of at least 6 characters.'; return; }
-    try { await backend.updatePassword(password); toast('Password saved.'); await enterApp(); }
+    try {
+      await backend.updatePassword(password);
+      recovering = false;
+      history.replaceState(null, '', location.pathname);
+      toast('Password saved.');
+      await enterApp();
+    }
     catch (err) { $('recover-message').textContent = err.message; }
+  });
+  $('password-form').addEventListener('submit', async event => {
+    event.preventDefault();
+    const box = $('new-password');
+    if (box.value.length < 6) { $('password-message').textContent = 'Enter a password of at least 6 characters.'; return; }
+    try {
+      await backend.updatePassword(box.value);
+      box.value = ''; $('password-message').textContent = '';
+      toast('Password changed.');
+    } catch (err) { $('password-message').textContent = err.message; }
+  });
+  $('password-email').addEventListener('click', async () => {
+    const email = $('account-email').textContent;
+    try { await backend.resetPassword(email); toast(`Reset link sent to ${email}.`); }
+    catch (err) { toast(`Not sent. ${err.message}`); }
   });
   $('sign-out').addEventListener('click', async () => {
     await backend.signOut();
@@ -158,8 +181,9 @@ async function start() {
   wireAuth();
   $('search').addEventListener('input', event => { state.filters.query = event.target.value; renderCatalog(); });
   window.addEventListener('hashchange', () => { if (!$('tabs').hidden) showTab(); });
-  backend.onRecovery(() => show('screen-recover'));
+  backend.onRecovery(() => { recovering = true; show('screen-recover'); });
   await loadCatalog();
+  if (recovering) { show('screen-recover'); return; }
   if (await backend.getUser()) await enterApp(); else show('screen-auth');
 }
 

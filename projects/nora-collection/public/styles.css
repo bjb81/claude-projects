@@ -57,7 +57,7 @@ button { font: inherit; cursor: pointer; min-height: 44px; border-radius: 12px; 
 .secondary { background: var(--platter); color: var(--cobalt); border: 1.5px solid var(--cobalt); padding: 0 16px; font-weight: 600; }
 .link { background: none; border: 0; color: var(--cobalt); text-decoration: underline; padding: 0 6px; }
 .small { min-height: 44px; font-size: .9rem; }
-#auth-form .primary, #auth-form .secondary, #recover-form .primary { width: 100%; margin-top: 10px; }
+#auth-form .primary, #auth-form .secondary, #recover-form .primary, #password-form .primary, #password-email { width: 100%; margin-top: 10px; }
 #auth-form .link { display: block; margin: 10px auto 0; }
 .message { min-height: 1.4em; margin: 10px 0 0; color: var(--berry); font-weight: 500; }
 

@@ -42,7 +42,7 @@
         <p id="auth-message" class="message" role="alert"></p>
         <button type="submit" class="primary">Sign in</button>
         <button type="button" id="auth-signup" class="secondary">Create account</button>
-        <button type="button" id="auth-forgot" class="link">Forgot password</button>
+        <button type="button" id="auth-forgot" class="link">Forgot password?</button>
       </form>
     </section>
 
@@ -102,6 +102,17 @@
         <p>To share your lists, give friends this email. They enter it on their Friends tab and see your Have and Want lists. They cannot change them.</p>
         <p id="account-catalog" class="note"></p>
         <button type="button" id="sign-out" class="secondary">Sign out</button>
+      </div>
+      <div class="panel" id="account-password">
+        <h3 class="small-title">Password</h3>
+        <form id="password-form" novalidate>
+          <label for="new-password">New password</label>
+          <input id="new-password" type="password" autocomplete="new-password" minlength="6" required>
+          <p id="password-message" class="message" role="alert"></p>
+          <button type="submit" class="primary">Change password</button>
+        </form>
+        <p class="note">Forgot your password? We can email you a link to set a new one.</p>
+        <button type="button" id="password-email" class="secondary">Email me a reset link</button>
       </div>
     </section>
   </main>

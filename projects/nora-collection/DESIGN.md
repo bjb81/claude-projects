@@ -79,6 +79,7 @@ Row level security: each user reads and writes only their own rows. A friend loo
 | AC15 | Retired items show a closed Details section (theme, season, original price, resale value, variants, notes) when the extra items CSV has them; items with no item number work like any other |
 | AC16 | A Have or Want list kept as a file (Suzy's) matches to catalog items by item number, then by unique name, and turns into SQL that loads it into one account without changing marks already set |
 | AC17 | A friend's list has a search box and Minis, Bases and More filters like the catalog, with a count and a clear message when nothing matches |
+| AC18 | Forgot password? on the sign in screen emails a reset link; the link opens Set a new password and then the app; the Account page can change the password or email a reset link |
 
 ## Test plan
 
@@ -90,7 +91,7 @@ Row level security: each user reads and writes only their own rows. A friend loo
 | AC7 | e2e `marks.spec.js` |
 | AC8, AC9, AC10, AC17 | e2e `friends.spec.js`, unit `logic.test.js` |
 | AC12 | unit `sync.test.js`, `run-sync.test.js` |
-| AC13 | e2e `auth.spec.js` |
+| AC13, AC18 | e2e `auth.spec.js` |
 | AC14 | e2e `layout.spec.js` |
 | AC15 | e2e `catalog.spec.js` |
 | AC16 | unit `have-list.test.js`, `want-list.test.js`; database check `tests/db/check-db.sh` (local Postgres) |
