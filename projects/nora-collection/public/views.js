@@ -29,6 +29,19 @@ function platter(item) {
   return el('div', { class: 'platter' }, inner);
 }
 
+// Extra facts kept for retired items (from data/extra-items.csv), in display order.
+const DETAIL_ROWS = [['description', 'Theme'], ['season', 'Season'], ['retail', 'Original price'],
+  ['resale', 'Resale value'], ['variants', 'Variants'], ['notes', 'Notes']];
+
+/** A closed "Details" section, or null when the item has none of the DETAIL_ROWS facts. */
+function details(item) {
+  const rows = DETAIL_ROWS.filter(([key]) => item[key]);
+  if (!rows.length) return null;
+  const list = el('dl', {});
+  for (const [key, label] of rows) list.append(el('dt', { text: label }), el('dd', { text: item[key] }));
+  return el('details', { class: 'details' }, el('summary', { text: 'Details' }), list);
+}
+
 /**
  * One item card. With onMark, it shows Have and Want buttons.
  * Without onMark (a friend's list), it shows the status as text.
@@ -36,7 +49,7 @@ function platter(item) {
 export function itemCard(item, status, onMark) {
   const meta = el('p', { class: 'meta' }, el('span', { text: item.sku || 'No item number' }));
   if (item.onSite === false) meta.append(el('span', { class: 'retired', text: 'Retired' }));
-  const card = el('article', { class: 'card', 'data-id': item.id }, platter(item), el('h3', { class: 'name', text: item.name }), meta);
+  const card = el('article', { class: 'card', 'data-id': item.id }, platter(item), el('h3', { class: 'name', text: item.name }), meta, details(item));
   if (onMark) {
     const marks = el('div', { class: 'marks' });
     for (const [value, label] of [['have', 'Have'], ['want', 'Want']]) {

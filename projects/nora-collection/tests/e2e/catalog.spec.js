@@ -51,3 +51,34 @@ test('AC11 retired items show a Retired label', async ({ page }) => {
   await expect(card(page, 'A93').locator('.retired')).toHaveText('Retired');
   await expect(card(page, 'A466').locator('.retired')).toHaveCount(0);
 });
+
+test('AC15 retired items show their details, closed until tapped', async ({ page }) => {
+  await setup(page);
+  const chick = card(page, 'A93');
+  const details = chick.locator('details.details');
+  await expect(details).not.toHaveAttribute('open', '');
+  await expect(chick.getByText('A93a NF Stamp; A93b Smooth')).toBeHidden();
+  await chick.getByText('Details').click();
+  await expect(chick.getByText('A93a NF Stamp; A93b Smooth')).toBeVisible();
+  await expect(details.locator('dt')).toHaveText(['Theme', 'Season', 'Original price', 'Variants']);
+  await expect(details.locator('dd').nth(2)).toHaveText('$17.00');
+  const height = await chick.locator('summary').evaluate(e => e.getBoundingClientRect().height);
+  expect(height).toBeGreaterThanOrEqual(44);
+  await expect(card(page, 'A466').locator('details')).toHaveCount(0);
+});
+
+test('AC15 an item without an item number shows "No item number" and keeps its own id', async ({ page }) => {
+  await page.route('**/data/catalog.json', route => route.fulfill({ contentType: 'application/json', body: JSON.stringify({
+    updated: null, count: 1, items: [{ id: 'x:ole', sku: null, name: 'Ole!', category: 'mini', image: null, url: null, price: null, tags: ['sombrero'], season: 'Cinco de Mayo', firstSeen: null, onSite: false }]
+  }) }));
+  const errors = await setup(page, { routeCatalog: false });
+  const ole = card(page, 'x:ole');
+  await expect(ole.locator('.meta')).toContainText('No item number');
+  await ole.getByRole('button', { name: 'Have: Ole!' }).click();
+  await expect(ole.getByRole('button', { name: 'Have: Ole!' })).toHaveAttribute('aria-pressed', 'true');
+  await page.reload();
+  await expect(card(page, 'x:ole').getByRole('button', { name: 'Have: Ole!' })).toHaveAttribute('aria-pressed', 'true');
+  await page.getByLabel('Search the catalog').fill('sombrero');
+  await expect(page.locator('#catalog-grid .card')).toHaveCount(1);
+  expect(errors).toEqual([]);
+});

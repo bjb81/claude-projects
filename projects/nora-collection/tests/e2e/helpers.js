@@ -9,11 +9,11 @@ export const SEED = {
 };
 
 /** signedIn: email to start signed in as, or null for signed out. */
-export async function setup(page, { signedIn = 'brad@example.com', memory = true } = {}) {
+export async function setup(page, { signedIn = 'brad@example.com', memory = true, routeCatalog = true } = {}) {
   const errors = [];
   page.on('pageerror', e => errors.push(e.message));
   page.on('console', m => { if (m.type() === 'error') errors.push(m.text()); });
-  await page.route('**/data/catalog.json', route => route.fulfill({ path: fixture, contentType: 'application/json' }));
+  if (routeCatalog) await page.route('**/data/catalog.json', route => route.fulfill({ path: fixture, contentType: 'application/json' }));
   await page.addInitScript(({ seed, session, memory }) => {
     if (!memory) return;
     window.NF_TEST_BACKEND = 'memory';

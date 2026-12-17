@@ -76,6 +76,8 @@ Row level security: each user reads and writes only their own rows. A friend loo
 | AC12 | The sync adds new items, keeps firstSeen, marks missing items retired, merges extra items, and refuses to write when the site returns nothing |
 | AC13 | When the database is not configured, the app shows a setup message instead of breaking |
 | AC14 | Layout fits a 390 px phone with tap targets of at least 44 px |
+| AC15 | Retired items show a closed Details section (theme, season, original price, resale value, variants, notes) when the extra items CSV has them; items with no item number work like any other |
+| AC16 | A Have list kept as a file (Suzy's) matches to catalog items by item number, then by unique name, and turns into SQL that loads it into one account without changing marks already set |
 
 ## Test plan
 
@@ -86,9 +88,11 @@ Row level security: each user reads and writes only their own rows. A friend loo
 | AC5, AC6 | e2e `marks.spec.js` |
 | AC7 | e2e `marks.spec.js` |
 | AC8, AC9, AC10 | e2e `friends.spec.js`, unit `logic.test.js` |
-| AC12 | unit `sync.test.js` |
+| AC12 | unit `sync.test.js`, `run-sync.test.js` |
 | AC13 | e2e `auth.spec.js` |
 | AC14 | e2e `layout.spec.js` |
+| AC15 | e2e `catalog.spec.js` |
+| AC16 | unit `have-list.test.js`; database check `tests/db/check-db.sh` (local Postgres) |
 
 Browser tests run against an in memory backend (`backend-memory.js`) with the same interface as the Supabase backend, and a fixture catalog served through Playwright routing.
 
