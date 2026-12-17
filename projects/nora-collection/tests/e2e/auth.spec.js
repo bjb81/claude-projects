@@ -80,6 +80,7 @@ test('AC18 Forgot password? on the sign in screen asks for the email first', asy
 
 test('AC18 a reset link opens Set a new password, then the app', async ({ page }) => {
   await setup(page);
+  await page.goto('about:blank');
   await page.goto('/#access_token=test&type=recovery');
   await expect(page.getByRole('heading', { name: 'Set a new password' })).toBeVisible();
   await expect(page.locator('#tabs')).toBeHidden();
