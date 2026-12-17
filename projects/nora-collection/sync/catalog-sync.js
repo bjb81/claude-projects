@@ -28,6 +28,7 @@ export function searchTags(tags = []) {
 export function normalizeProduct(p) {
   if (!p || !p.title || !p.handle) return null;
   const variants = Array.isArray(p.variants) ? p.variants : [];
+  if (isNotCollectible(p, variants)) return null;
   const sku = (variants.find(v => v && v.sku)?.sku || '').trim().toUpperCase() || null;
   const tags = Array.isArray(p.tags) ? p.tags : String(p.tags || '').split(',');
   const image = Array.isArray(p.images) && p.images[0] ? p.images[0].src : null;
@@ -43,12 +44,20 @@ export function normalizeProduct(p) {
   };
 }
 
+/** Gift cards and free store paperwork are not pieces anyone collects. */
+function isNotCollectible(p, variants) {
+  if (/gift ?card/i.test(`${p.title} ${p.handle}`)) return true;
+  const price = variants[0]?.price;
+  return price !== undefined && price !== null && Number(price) === 0;
+}
+
 // Optional detail columns in the extra items CSV, kept on the catalog item when filled in.
-const EXTRA_DETAILS = ['description', 'season', 'variants', 'retail', 'resale', 'notes'];
+const EXTRA_DETAILS = ['description', 'season', 'variants', 'retail', 'resale', 'notes', 'source'];
 
 /**
  * Parse the hand kept extra items CSV: sku,name,category,image, plus optional
- * id (used when an item has no item number) and the EXTRA_DETAILS columns.
+ * id (used when an item has no item number), url (an https page about the item)
+ * and the EXTRA_DETAILS columns.
  */
 export function parseExtraCsv(text) {
   const lines = String(text || '').split(/\r?\n/).filter(l => l.trim() && !l.trim().startsWith('#'));
@@ -68,12 +77,17 @@ export function parseExtraCsv(text) {
       id, sku: sku || null, name,
       category: ['mini', 'base', 'other'].includes(category) ? category : categorize(sku),
       image: cell(r, 'image') || null,
-      url: null, price: null, tags: detailTags(cell(r, 'season'), cell(r, 'description'))
+      url: httpsOnly(cell(r, 'url')), price: null, tags: detailTags(cell(r, 'season'), cell(r, 'description'))
     };
     for (const key of EXTRA_DETAILS) if (cell(r, key)) item[key] = cell(r, key);
     items.push(item);
   }
   return items;
+}
+
+/** A web address kept only when it is a plain https link. */
+function httpsOnly(url) {
+  return /^https:\/\/[^\s"<>]+$/.test(url) ? url : null;
 }
 
 /** Search words from a season like "Christmas / Winter" and a short description. */

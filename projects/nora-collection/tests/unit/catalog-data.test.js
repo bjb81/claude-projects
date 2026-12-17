@@ -30,5 +30,5 @@ test("AC16 every matched row of Suzy's list points to a catalog item", () => {
   const inCatalog = new Set(catalog.items.map(i => i.id));
   assert.equal(suzy.count, suzy.items.length);
   assert.deepEqual(suzy.items.filter(r => r.itemId && !inCatalog.has(r.itemId)).map(r => r.itemId), []);
-  for (const row of suzy.items) assert.ok(['code', 'name', 'none'].includes(row.match));
+  for (const row of suzy.items) assert.ok(['code', 'name', 'checked', 'none'].includes(row.match));
 });

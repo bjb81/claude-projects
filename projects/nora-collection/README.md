@@ -17,35 +17,35 @@ Live link (after the setup below and a merge to main): https://bjb81.github.io/c
 
 ## One time setup (Brad)
 
-The app needs a free Supabase database for accounts and lists. Until it is connected, the app shows a "setup needed" screen.
+The app needs a Supabase database for accounts and lists. Until it is connected, the app shows a "setup needed" screen.
+
+The database is already made: Supabase project `my-minis` on the free plan, with `supabase/setup.sql` applied and checked. The database password lives only in Supabase (Project Settings, Database); it is not in this repo.
 
 | Step | Where | What to do |
 |---|---|---|
-| 1 | supabase.com | Create a free account and a new project. |
-| 2 | Supabase: SQL Editor | Paste all of `supabase/setup.sql` and click Run. |
-| 3 | Supabase: Authentication, URL Configuration | Set Site URL to the live link above, and add it to Redirect URLs. |
-| 4 | Supabase: project API settings | Copy the Project URL and the publishable (anon) key. |
-| 5 | GitHub: repo Settings, Secrets and variables, Actions, Variables tab | Add repository variables `NF_SUPABASE_URL` (the Project URL) and `NF_SUPABASE_KEY` (the publishable key). |
-| 6 | GitHub | Merge the `claude/nora-collection` branch into `main`. The site publishes by itself after the tests pass. |
-| 7 | GitHub: Actions, "Nora catalog sync", Run workflow | Loads the current catalog from norafleming.com. After that it runs every Monday. |
+| 1 | Supabase: Authentication, URL Configuration | Set Site URL to the live link above, and add it to Redirect URLs. |
+| 2 | GitHub: repo Settings, Secrets and variables, Actions, Variables tab | Add repository variable `NF_SUPABASE_URL` = `https://sjmzulwfgmwcioekhikq.supabase.co` and `NF_SUPABASE_KEY` = `sb_publishable_EWV48gCwT5aPkHHOeR_dkQ_tvR-BAO0` (the publishable key, which is safe to be public). Never put the secret or service role key here. |
+| 3 | GitHub | Merge the `claude/nora-collection` branch into `main`. The site publishes by itself after the tests pass. |
+| 4 | GitHub: Actions, "Nora catalog sync", Run workflow | Refreshes the catalog from norafleming.com. After that it runs every Monday. |
+
+Free plan note: Supabase limits how many sign up emails it sends per hour, so if a confirmation email is slow, wait and try again.
 
 ## Loading Suzy's list
 
-Suzy's 258 pieces are in `data/suzy-have.json`. Each row shows which catalog piece it matches (by item number, or by name) or that it has no match yet.
+Suzy's 258 pieces are in `data/suzy-have.json`, and every row now points to a catalog piece: 75 by item number, 122 by name, and 61 checked by hand. Pieces that were only on her list were added to the catalog (source "Suzy's inventory list"). `supabase/import-suzy-have.sql` is ready with all 258.
 
 | Step | What to do |
 |---|---|
-| 1 | After the first catalog sync, run `npm run have-list -- match` in this folder to match the rows that did not match before. Rows already matched stay as they are. |
-| 2 | Run `npm run have-list -- sql`. It rewrites `supabase/import-suzy-have.sql`. |
-| 3 | Suzy creates her account in the app. |
-| 4 | In that file, replace PUT-HER-EMAIL-HERE with her sign in email (two places), paste it into the Supabase SQL Editor and click Run. The last line shows how many Have marks she has. |
+| 1 | Suzy creates her account in the app. |
+| 2 | In `supabase/import-suzy-have.sql`, replace PUT-HER-EMAIL-HERE with her sign in email, paste it into the Supabase SQL Editor and click Run. The last line shows how many Have marks she has. |
+| 3 | If the catalog changes later, run `npm run have-list -- match` and `npm run have-list -- sql` in this folder first. Rows already matched stay as they are. |
 
 ## Data files
 
 | File | What it holds |
 |---|---|
 | `public/data/catalog.json` | The catalog the app shows. Written by the sync. |
-| `data/extra-items.csv` | Retired pieces that are not on norafleming.com (105 from Brad's tracker). Edit this file to add or fix retired pieces; the next sync picks up the changes. Pieces with no item number use an id that starts with `x:`. |
+| `data/extra-items.csv` | Retired pieces that are not on norafleming.com: Brad's tracker, the official Nora Fleming archive, a full retired mini checklist (Turnmeyer's) and pieces only on Suzy's list. Columns include `url` (a page for the piece) and `source` (where each fact and picture came from). Edit this file to add or fix retired pieces; the next sync picks up the changes. Pieces with no item number use an id that starts with `x:`. Notes that say "Picture not found yet" or "not confirmed yet" mark what still needs checking. |
 | `data/suzy-have.json` | Suzy's Have list, waiting to be loaded into her account. |
 
 ## For developers

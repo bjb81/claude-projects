@@ -1,4 +1,4 @@
-# Status: paused 2026-12-17 (evening)
+# Status: paused 2026-12-18 (overnight work)
 
 Next session: pull the branch first (`git pull origin claude/nora-collection`). All work is on branch `claude/nora-collection`; nothing is merged to `main`, so nothing is published yet.
 
@@ -6,48 +6,45 @@ Next session: pull the branch first (`git pull origin claude/nora-collection`). 
 
 | Area | What | Where |
 |---|---|---|
-| Design | 16 acceptance criteria (AC15 and AC16 added 2026-12-17) | `DESIGN.md` |
-| App | Catalog, Have and Want, My lists, Friends by email, account, Home Screen icon. Retired pieces now have a closed Details section (theme, season, original price, resale value, variants, notes). | `public/` |
-| Catalog sync | Reads norafleming.com/products.json, keeps retired items, merges `data/extra-items.csv`. Edits to a retired piece in the CSV now reach the catalog on the next sync. Feed and file paths can be overridden by NF_FEED_URL, NF_CATALOG_FILE, NF_EXTRA_FILE (used by tests). | `sync/` |
-| Weekly sync job | Mondays 11:00 UTC and on demand; runs `npm run sync`, commits catalog.json if it changed, then starts `pages.yml`. Runs from main only. | `.github/workflows/nora-catalog-sync.yml` |
-| Publish settings | `pages.yml` "Build site" step passes repository variables NF_SUPABASE_URL and NF_SUPABASE_KEY to `sync/write-config.js`. | `.github/workflows/pages.yml` |
-| Database | Tables, row level security, friend lookup function | `supabase/setup.sql` |
-| Brad's retired pieces | 105 pieces from his "Nora Fleming Retired Pieces Master Tracker" sheet (83 minis, 9 bases and serveware, 13 paper goods and accessories), with variants, season, prices and notes. 50 have no item number; their id is `x:` plus the name. | `data/extra-items.csv`, and `public/data/catalog.json` (catalog holds only these 105 until the first store sync) |
-| Suzy's Have list | 258 pieces from her "Suzy Nora - Inventory (Has)" sheet. 54 match the catalog (15 by item number, 39 by name, 8 of those set by hand). 204 have no match yet: 60 with an item number, 144 without. | `data/suzy-have.json` |
-| Suzy import | `npm run have-list -- match` rematches unmatched rows against catalog.json (matched rows are kept). `npm run have-list -- sql` writes the import SQL. | `sync/have-list.js`, `sync/run-have-list.js`, `supabase/import-suzy-have.sql` (54 items now) |
-| Guide and listing | Plain English use, Brad's setup steps, Suzy import steps | `README.md`, `project.json` |
+| Design | 16 acceptance criteria | `DESIGN.md` |
+| App | Catalog, Have and Want, My lists, Friends by email, account, Home Screen icon. Retired pieces have a closed Details section (theme, season, original price, resale value, variants, notes, source, and a link to a page for the piece). Pieces with no picture show a letter placeholder. | `public/` |
+| Database | Supabase project `my-minis` (free plan, ref sjmzulwfgmwcioekhikq, us-east-2). Migrations `my_minis_setup` and `advisor_fixes` applied. Live test 13 of 13 passed; test accounts deleted afterwards. Only advisor note left: `lists_for_email` can be called by signed in users, which is on purpose (friend lookup). Database password is only in Supabase. | `supabase/setup.sql` |
+| Catalog | 491 pieces: 187 on norafleming.com (read 2026-12-17; gift cards and free store paperwork left out) and 304 retired. | `public/data/catalog.json` |
+| Retired pieces and sources | Brad's tracker (93 rows), official Nora Fleming archive at archive.norafleming.com (76 pieces with item number, picture and page), Turnmeyer's complete retired mini checklist (123 pieces added that no other source had), pieces only on Suzy's list (41). 132 retired pieces have an item number, 142 have a description. Every row's `source` column says where its facts and picture came from. | `data/extra-items.csv` |
+| Pictures | 288 of 491 pieces have one: all 187 store pieces, plus 101 retired (76 official archive, 25 retailer listings: Findlay Rowe Designs, Juli's Wearable Art, Coast 2 Coast Collection, Kitchen Kapers, My Secret Garden, Post86 Fiesta reference guide). 203 retired pieces still have none; their notes say "Picture not found yet" (or "Item number and picture not found yet"). eBay and Poshmark seller photos were not used. | `data/extra-items.csv` |
+| Suzy's Have list | 258 of 258 rows point to a catalog piece: 75 by item number, 122 by name, 61 checked by hand. Import SQL regenerated with all 258. Not run: Suzy needs an account first. | `data/suzy-have.json`, `supabase/import-suzy-have.sql` |
+| Guide | README now has the Supabase details and Brad's remaining steps | `README.md` |
 
-## Tests and how they were run (2026-12-17)
+## Tests and how they were run (2026-12-18)
 
 | Check | Result | How |
 |---|---|---|
-| Unit tests (21) | All pass | `npm run test:unit` in the cloud session |
-| Browser tests (18 tests, each on desktop and phone: 36 runs) | All pass on GitHub (run for commit c5b6246) | GitHub "Tests" workflow on each push (`python3 scripts/ci_status.py`). Not run in the cloud session: it had no Chrome, and installing Playwright needs Brad's OK. |
-| Sync end to end | Pass | `tests/unit/run-sync.test.js` runs `sync/run-sync.js` against a local stand-in for the store feed. The real norafleming.com feed could not be reached from the cloud session (network blocked), so the first real sync has not run. |
-| Database | Pass | `bash tests/db/check-db.sh`: local Postgres 16 with a stand-in for Supabase auth. Checks setup.sql runs twice, profiles are made, the Suzy import adds her marks and leaves existing marks alone, each person sees only their own marks, the friend lookup works, signed out callers are refused, and one person cannot write another's marks. |
-| Site build | Pass | `python3 scripts/build_site.py` adds nora-collection to the hub; `write-config.js` writes config.js when both variables are set. |
-| Workflow files | YAML parses | Not run: the sync job and the publish changes only run from main. |
+| Unit tests (23) | All pass | `node --test "tests/unit/*.test.js"`. New: gift cards are left out; extra items keep only https page links and their source. |
+| Database (local) | 8 of 8 pass | `bash tests/db/check-db.sh` (local Postgres with a stand-in for Supabase auth) |
+| Database (live Supabase) | 13 of 13 passed 2026-12-17 | Signed up two test accounts through Supabase auth, checked marks, row level security, friend lookup and the Suzy import, then deleted the test accounts. |
+| Browser tests | Run on GitHub for each push | `python3 scripts/ci_status.py`. Not run in the cloud session: installing Playwright needs Brad's OK. |
+
+## Needs Brad
+
+1. GitHub repository variables `NF_SUPABASE_URL` and `NF_SUPABASE_KEY` (values in README, "One time setup"). The cloud session could not set them (GitHub blocks that from here).
+2. Supabase Authentication, URL Configuration: Site URL and Redirect URL set to https://bjb81.github.io/claude-projects/nora-collection/
+3. Say yes to merging the branch to `main`, which publishes the app.
+4. After Suzy makes her account: run `supabase/import-suzy-have.sql` with her email.
+5. Look over the name matches in `data/suzy-have.json` (match "name") and the questions below.
 
 ## Not done yet
 
 | Item | Why | Next step |
 |---|---|---|
-| Screenshots at desktop and phone width | No Chrome in the cloud session | `node ../../scripts/screenshot.mjs nora-collection` where Chrome exists, then look at Catalog (with a Details section open), My lists, Friends, Account |
-| First real catalog sync | norafleming.com blocked from the cloud session | Runs on GitHub once merged (Actions, "Nora catalog sync", Run workflow) |
-| Rematch Suzy's list against the full catalog | Needs the first sync | `npm run have-list -- match`, then `npm run have-list -- sql`, commit both files; send Brad the list of rows still unmatched (in `data/suzy-have.json`, match "none") |
-| Merge to main | Brad's call; publishes the app | Merge `claude/nora-collection` into `main`, then `python3 scripts/ci_status.py` |
-
-## Needs Brad
-
-1. Create a free Supabase project and follow "One time setup" in `README.md` (database script, Site URL, two GitHub repository variables). Claude cannot sign up for accounts.
-2. Say yes to merging the branch to `main`, which publishes the app at https://bjb81.github.io/claude-projects/nora-collection/.
-3. After Suzy makes her account: run the import SQL with her email (README, "Loading Suzy's list").
-4. Review the 39 name matches in `data/suzy-have.json` (match "name") and the unmatched rows after the rematch.
+| Pictures for 203 retired pieces | Mostly early minis (A01 to A61 era) and checklist pieces with no retailer page left; only seller photos exist | Search more retailer sites, or ask Brad whether eBay or his own photos are fine |
+| Item numbers for retired pieces with an `x:` id | No reliable source found | Same research; change the row's `sku` and the hand match in `data/suzy-have.json` together |
+| Screenshots at desktop and phone width | No Chrome in the cloud session | `node ../../scripts/screenshot.mjs nora-collection` where Chrome exists |
+| Real catalog sync from GitHub | Runs once merged | Actions, "Nora catalog sync", Run workflow |
 
 ## Decisions and open questions
 
-* Tracker columns Owned?, Condition and Price Paid were empty or FALSE for every row, so they were not copied. The tracker's image cells are only search placeholders, so retired pieces have no photos yet.
-* Some pieces appear in both lists under different item numbers (tracker A03 Frosty Pal, Suzy's A172 frosty pal). Item numbers are kept as written; nothing was merged.
-* Hand matches for Suzy (8): yellow Jumpin' Puddles, red and green Wrap It Up, green ornament, Castle in the Sand, Big Guy's Boot, Tip Toe Thru 'Em, Maple Lazy Susan.
-* Not matched on purpose (unsure): "kickin' it - soccer ball" (A61?), "cracker tray" (R6?), "message board (pinstripes)" (W9?), "pink birdie - 2020" (Pink Birdie Dish?). Ask Brad or Suzy.
-* Open question: should Brad's own Have marks come from the tracker? Its Owned? column is all FALSE today, so nothing was loaded for him.
+* Item numbers are kept as each source wrote them. Brad's tracker A03, A09 and A60 use numbers the official archive gives to later pieces (A172, A173, A217); both are kept as separate pieces with a note.
+* Suzy lists both "melamine guest towel holder" (MEL14) and "melamine guest towel - pinstripes"; the second is kept as its own piece with a note that it is probably the same as MEL14.
+* Hand decisions for Suzy: "napkin & candy holder" is M9, "melamine chip & dip" is MEL15, "wrap it up! green bow" is A418, "melamine tray - pinstripes" is MEL12, "melamine square sectional - pinstripes" is MEL10, "jumpin' puddles yellow St. Jude #8" is A292, "flower power purple St. Jude #7" is the purple Flower Power from the checklist, and "flower power orange display mini" was added as its own piece (not confirmed).
+* "keepsake box" on Suzy's list matched the 9 piece black keepsake box (M4) by name; worth a check.
+* Tracker columns Owned?, Condition and Price Paid were empty or FALSE for every row, so Brad has no Have marks loaded.

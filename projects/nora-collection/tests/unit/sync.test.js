@@ -26,9 +26,15 @@ test('AC12 normalize a store product', () => {
   assert.equal(item.category, 'mini');
   assert.equal(item.url, 'https://norafleming.com/products/twinkle-tree');
   assert.equal(item.image, 'https://cdn.shopify.com/ a466 .jpg');
-  const noSku = normalizeProduct({ title: 'gift card', handle: 'gift-card', variants: [{}] });
-  assert.equal(noSku.id, 'h:gift-card');
+  const noSku = normalizeProduct({ title: 'tidbit tray', handle: 'tidbit-tray', variants: [{}] });
+  assert.equal(noSku.id, 'h:tidbit-tray');
   assert.equal(normalizeProduct({ handle: 'x' }), null);
+});
+
+test('AC12 gift cards and free store paperwork are left out', () => {
+  assert.equal(normalizeProduct(product('GIFTCARD', 'gift card')), null);
+  assert.equal(normalizeProduct(product('0MKMT', 'marketing material', [], { variants: [{ sku: '0MKMT', price: '0.00' }] })), null);
+  assert.equal(normalizeProduct(product('NF10', 'gift box')).id, 'NF10');
 });
 
 test('AC12 merge adds new items, keeps firstSeen, marks missing items retired', () => {
@@ -71,6 +77,17 @@ test('AC12 extra items take an id when there is no item number, and keep detail 
   assert.equal(ole.id, 'x:ole');
   assert.equal(ole.sku, null);
   assert.equal(ole.notes, 'Class of 2026 Retirement');
+});
+
+test('AC12 extra items keep a safe page link and where their facts came from', () => {
+  const csv = 'sku,id,name,category,image,url,source\n' +
+    'A418,,Wrap It Up Green,mini,https://x/a418.jpg,https://shop.example/products/a418,"Brad\'s tracker; picture: a retailer listing"\n' +
+    ',x:bad,Bad link,mini,,javascript:alert(1),\n';
+  const [bow, bad] = parseExtraCsv(csv);
+  assert.equal(bow.url, 'https://shop.example/products/a418');
+  assert.equal(bow.source, "Brad's tracker; picture: a retailer listing");
+  assert.equal(bad.url, null);
+  assert.equal(bad.source, undefined);
 });
 
 test('AC12 merge refuses to run when the store returns nothing', () => {

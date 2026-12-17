@@ -31,7 +31,7 @@ function platter(item) {
 
 // Extra facts kept for retired items (from data/extra-items.csv), in display order.
 const DETAIL_ROWS = [['description', 'Theme'], ['season', 'Season'], ['retail', 'Original price'],
-  ['resale', 'Resale value'], ['variants', 'Variants'], ['notes', 'Notes']];
+  ['resale', 'Resale value'], ['variants', 'Variants'], ['notes', 'Notes'], ['source', 'Source']];
 
 /** A closed "Details" section, or null when the item has none of the DETAIL_ROWS facts. */
 function details(item) {
@@ -39,6 +39,10 @@ function details(item) {
   if (!rows.length) return null;
   const list = el('dl', {});
   for (const [key, label] of rows) list.append(el('dt', { text: label }), el('dd', { text: item[key] }));
+  if (item.onSite === false && /^https:\/\//.test(item.url || '')) {
+    const link = el('a', { href: item.url, target: '_blank', rel: 'noopener noreferrer', text: new URL(item.url).hostname });
+    list.append(el('dt', { text: 'Page' }), el('dd', {}, link));
+  }
   return el('details', { class: 'details' }, el('summary', { text: 'Details' }), list);
 }
 
