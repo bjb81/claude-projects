@@ -4,7 +4,7 @@ Live at https://bjb81.github.io/claude-projects/nora-collection/ from `main`. Th
 
 Live test in Brad's Chrome, signed in as Brad, 2026-12-17: catalog shows 491 of 491; search ("flower power") works; Details opens on a retired piece; Have and Want marks save to the database and survive a reload; My lists shows the counts; status filters and the empty message work; Friends lookup shows a "no account" message for an unknown email and shows the Wants and Has lists for a real one; Account shows the signed in email and catalog date; no console errors. Test marks were removed afterwards (0 marks left). Not tested live: Sign out, phone layout (phone layout is covered by the GitHub browser tests).
 
-Live test 2026-12-17 afternoon, signed in as Brad: Friends tab shows Add friend; adding Suzy's email saves her at once (removed and added again to check), typing a friend already saved says so and opens their lists; search ("st. jude" gives 4 of 70 Wants) and the Minis, Bases and More filters work on her lists; the no match message shows. Account page shows the Password panel. "Email me a reset link" came back with Supabase's email rate limit (see Needs Brad), so the email itself was not checked; Site URL and Redirect URL are both the app link, so reset links return to the app.
+Live test 2026-12-17 afternoon, signed in as Brad: Friends tab shows Add friend; adding Suzy's email saves her at once (removed and added again to check), typing a friend already saved says so and opens their lists; search ("st. jude" gives 4 of 70 Wants) and the Minis, Bases and More filters work on her lists; the no match message shows. Account page shows the Password panel. After Gmail SMTP was set up, "Forgot password?" sent a reset email that reached Brad's inbox; Site URL and Redirect URL are both the app link, so reset links return to the app.
 
 ## New look and signed in header (2026-12-17)
 
@@ -42,7 +42,7 @@ Live test 2026-12-17 afternoon, signed in as Brad: Friends tab shows Add friend;
 
 ## Needs Brad
 
-1. Password reset emails: Supabase's built in email only sends to members of Brad's Supabase team and only a few an hour, so Suzy and other friends cannot get a reset email until a custom email sender (SMTP) is set up in Supabase, Authentication, Emails, SMTP Settings (free options: Resend, or Gmail with an app password). Changing the password from the Account page works without email.
+1. Password reset emails: done 2026-12-17. Supabase now sends auth email through Brad's Gmail (Authentication, Emails, SMTP Settings: smtp.gmail.com, port 465, sender name My Minis, password is a Google app password kept only in Supabase). Up to 30 emails an hour. A test reset email reached Brad's inbox and its link returns to the app. Gmail is meant for personal mail, so a dedicated sender may deliver better later.
 2. Look over the name matches in `data/suzy-have.json` (match "name") and the questions below.
 
 ## Not done yet
