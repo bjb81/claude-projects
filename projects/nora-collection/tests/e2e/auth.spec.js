@@ -43,6 +43,9 @@ test('AC1 sign in, sign out, and create an account', async ({ page }) => {
 });
 
 test('AC13 app without a database shows the setup message', async ({ page }) => {
+  await page.route('**/config.js', route => route.fulfill({
+    contentType: 'text/javascript', body: "window.NF_CONFIG = { supabaseUrl: '', supabaseKey: '' };"
+  }));
   await setup(page, { memory: false });
   await expect(page.getByRole('heading', { name: 'Almost ready' })).toBeVisible();
   await expect(page.locator('#screen-auth')).toBeHidden();

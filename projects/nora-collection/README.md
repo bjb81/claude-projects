@@ -24,8 +24,8 @@ The database is already made: Supabase project `my-minis` on the free plan, with
 | Step | Where | What to do |
 |---|---|---|
 | 1 | Supabase: Authentication, URL Configuration | Set Site URL to the live link above, and add it to Redirect URLs. |
-| 2 | GitHub: repo Settings, Secrets and variables, Actions, Variables tab | Add repository variable `NF_SUPABASE_URL` = `https://sjmzulwfgmwcioekhikq.supabase.co` and `NF_SUPABASE_KEY` = `sb_publishable_EWV48gCwT5aPkHHOeR_dkQ_tvR-BAO0` (the publishable key, which is safe to be public). Never put the secret or service role key here. |
-| 3 | GitHub | Merge the `claude/nora-collection` branch into `main`. The site publishes by itself after the tests pass. |
+| 2 | Done | The database address and publishable key are in `public/config.js` (both safe to be public). GitHub repository variables `NF_SUPABASE_URL` and `NF_SUPABASE_KEY` are optional and replace them at publish time. Never put the secret or service role key anywhere in this repo. |
+| 3 | Done | Merged into `main` on 2026-12-17. The site publishes by itself after the tests pass. |
 | 4 | GitHub: Actions, "Nora catalog sync", Run workflow | Refreshes the catalog from norafleming.com. After that it runs every Monday. |
 
 Free plan note: Supabase limits how many sign up emails it sends per hour, so if a confirmation email is slow, wait and try again.
