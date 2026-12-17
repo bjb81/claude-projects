@@ -1,6 +1,8 @@
-# Status: live, waiting on Brad's two settings (2026-12-17)
+# Status: live and tested (2026-12-17)
 
-Merged to `main` on 2026-12-17 with Brad's yes, and published to https://bjb81.github.io/claude-projects/nora-collection/ (Test and publish run passed). Checked in Brad's Chrome: the live page shows "Almost ready" because the two GitHub repository variables are still empty (published `config.js` has blank `supabaseUrl` and `supabaseKey`). Once Brad sets them, rerun "Test and publish" (or push any change to `main`) and the app opens. Then test the UI end to end in Chrome.
+Live at https://bjb81.github.io/claude-projects/nora-collection/ from `main`. The Supabase URL and publishable key are in `public/config.js` (public by design), so GitHub repository variables are optional. Supabase Auth URL configuration is set: Site URL and Redirect URL are the live link. Brad created his account (bjb81.bradbell@gmail.com) on 2026-12-17.
+
+Live test in Brad's Chrome, signed in as Brad, 2026-12-17: catalog shows 491 of 491; search ("flower power") works; Details opens on a retired piece; Have and Want marks save to the database and survive a reload; My lists shows the counts; status filters and the empty message work; Friends lookup shows a "no account" message for an unknown email and shows the Wants and Has lists for a real one; Account shows the signed in email and catalog date; no console errors. Test marks were removed afterwards (0 marks left). Not tested live: Sign out, Forgot password email, Save friend, phone layout (phone layout is covered by the GitHub browser tests).
 
 ## Done
 
@@ -26,11 +28,9 @@ Merged to `main` on 2026-12-17 with Brad's yes, and published to https://bjb81.g
 
 ## Needs Brad
 
-1. GitHub repository variables `NF_SUPABASE_URL` and `NF_SUPABASE_KEY` (values in README, "One time setup"). The cloud session could not set them (GitHub blocks that from here).
-2. Supabase Authentication, URL Configuration: Site URL and Redirect URL set to https://bjb81.github.io/claude-projects/nora-collection/
-3. Say yes to merging the branch to `main`, which publishes the app.
-4. After Suzy makes her account: run `supabase/import-suzy-have.sql` with her email.
-5. Look over the name matches in `data/suzy-have.json` (match "name") and the questions below.
+1. Nothing blocks the app.
+2. After Suzy makes her account: run `supabase/import-suzy-have.sql` with her email (Claude can run it through Supabase).
+3. Look over the name matches in `data/suzy-have.json` (match "name") and the questions below.
 
 ## Not done yet
 

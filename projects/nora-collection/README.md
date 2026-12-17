@@ -23,7 +23,7 @@ The database is already made: Supabase project `my-minis` on the free plan, with
 
 | Step | Where | What to do |
 |---|---|---|
-| 1 | Supabase: Authentication, URL Configuration | Set Site URL to the live link above, and add it to Redirect URLs. |
+| 1 | Done | Supabase Authentication, URL Configuration: Site URL and Redirect URL are the live link (set 2026-12-17). |
 | 2 | Done | The database address and publishable key are in `public/config.js` (both safe to be public). GitHub repository variables `NF_SUPABASE_URL` and `NF_SUPABASE_KEY` are optional and replace them at publish time. Never put the secret or service role key anywhere in this repo. |
 | 3 | Done | Merged into `main` on 2026-12-17. The site publishes by itself after the tests pass. |
 | 4 | GitHub: Actions, "Nora catalog sync", Run workflow | Refreshes the catalog from norafleming.com. After that it runs every Monday. |
