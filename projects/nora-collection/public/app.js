@@ -22,6 +22,7 @@ function show(screen) {
   for (const id of ['screen-setup', 'screen-auth', 'screen-recover']) $(id).hidden = id !== screen;
   const signedIn = screen === 'app';
   $('tabs').hidden = !signedIn;
+  $('header-account').hidden = !signedIn;
   if (!signedIn) for (const tab of document.querySelectorAll('.tab')) tab.hidden = true;
   else showTab();
 }
@@ -100,6 +101,8 @@ async function enterApp() {
   const user = await backend.getUser();
   state.marks = await backend.loadMarks();
   $('account-email').textContent = user.email;
+  $('header-email').textContent = user.email;
+  $('header-initial').textContent = (user.email || '?').charAt(0).toUpperCase();
   $('account-catalog').textContent = `Catalog updated ${formatDate(state.updated)}, ${state.items.length} items.`;
   renderCatalog();
   await initFriends(backend, state);

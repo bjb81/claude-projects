@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>My Minis</title>
   <meta name="description" content="Track the Nora Fleming minis and bases you have and want, and see your friends' lists.">
-  <meta name="theme-color" content="#F5F7FA">
+  <meta name="theme-color" content="#FBE4E1">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="My Minis">
@@ -20,8 +20,19 @@
 </head>
 <body>
   <header class="top">
-    <h1>My Minis</h1>
-    <p class="sub">Your Nora Fleming collection</p>
+    <div class="top-inner">
+      <div class="brand">
+        <h1>my minis</h1>
+        <p class="sub">your Nora Fleming collection</p>
+      </div>
+      <a id="header-account" class="who" href="#account" hidden>
+        <span class="who-initial" id="header-initial" aria-hidden="true"></span>
+        <span class="who-text">
+          <span class="who-label">Signed in as</span>
+          <span class="who-email" id="header-email"></span>
+        </span>
+      </a>
+    </div>
   </header>
 
   <main id="main">

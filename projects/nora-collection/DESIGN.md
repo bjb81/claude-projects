@@ -80,6 +80,7 @@ Row level security: each user reads and writes only their own rows. A friend loo
 | AC16 | A Have or Want list kept as a file (Suzy's) matches to catalog items by item number, then by unique name, and turns into SQL that loads it into one account without changing marks already set |
 | AC17 | A friend's list has a search box and Minis, Bases and More filters like the catalog, with a count and a clear message when nothing matches |
 | AC18 | Forgot password? on the sign in screen emails a reset link; the link opens Set a new password and then the app; the Account page can change the password or email a reset link |
+| AC19 | When signed in, the header shows the account email with its first letter in a circle and opens Account when tapped; it is hidden when signed out and fits a 390 px phone with a long email |
 
 ## Test plan
 
@@ -93,6 +94,7 @@ Row level security: each user reads and writes only their own rows. A friend loo
 | AC12 | unit `sync.test.js`, `run-sync.test.js` |
 | AC13, AC18 | e2e `auth.spec.js` |
 | AC14 | e2e `layout.spec.js` |
+| AC19 | e2e `header.spec.js` |
 | AC15 | e2e `catalog.spec.js` |
 | AC16 | unit `have-list.test.js`, `want-list.test.js`; database check `tests/db/check-db.sh` (local Postgres) |
 
@@ -111,16 +113,17 @@ Browser tests run against an in memory backend (`backend-memory.js`) with the sa
 
 ## Visual direction
 
-Subject: hand painted ceramic minis on white stoneware platters, and the brand's pinstripes line.
+Updated 2026-12-17 at Brad's request: he found the cobalt pinstripe look too plain and asked for something in the spirit of norafleming.com. The new look takes its general feel (white and blush, a bright pink accent, a light serif, lots of air) and is drawn fresh: no Nora Fleming logo, artwork, wordmark or photos, so the app still reads as Brad's own.
 
 | Token | Value |
 |---|---|
-| Porcelain (background) | #F5F7FA |
-| Platter (cards) | #FFFFFF |
-| Ink (text) | #1E2740 |
-| Cobalt (primary, pinstripe) | #2B57A6 |
-| Leaf (Have) | #2D7A4C |
-| Berry (Want) | #B8325F |
-| Type | System rounded face (SF Pro Rounded on iPhone) for headings, system sans for body |
+| Page | #FFFAF8 (warm white) |
+| Cards | #FFFFFF with a soft pink tinted shadow |
+| Blush (header band, plates) | #FBE4E1 |
+| Ink (text) | #2B2326, soft text #6B5A60 |
+| Accent (buttons, selected chips, Want) | #B3166C deep magenta, 6.5 to 1 contrast with white |
+| Leaf (Have) | #2F7A57 |
+| Type | Source Serif 4 for headings and names, Nunito Sans for text; both kept in `public/fonts/` (Open Font License) so nothing loads from another site |
+| Shapes | Pill buttons, chips and inputs; 18 to 20 px card corners |
 
-The one memorable element: every item sits on a round white "platter" with a thin cobalt pinstripe ring. Everything else stays quiet: flat surfaces, one radius per element size, no gradients, lowercase friendly copy only where the brand voice fits.
+The one memorable element: every piece sits on a soft blush plate (a white circle on a blush square), and the header is a blush band under a thin magenta line, with the app name in lowercase serif and a pill on the right showing who is signed in.
