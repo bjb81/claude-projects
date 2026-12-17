@@ -29,18 +29,18 @@ alter table public.profiles enable row level security;
 alter table public.collection enable row level security;
 alter table public.friends enable row level security;
 
--- Each person sees and changes only their own rows.
+-- Each person sees and changes only their own rows. (select auth.uid()) runs once per query.
 drop policy if exists "own profile" on public.profiles;
 create policy "own profile" on public.profiles
-  for select to authenticated using (id = auth.uid());
+  for select to authenticated using (id = (select auth.uid()));
 
 drop policy if exists "own collection" on public.collection;
 create policy "own collection" on public.collection
-  for all to authenticated using (user_id = auth.uid()) with check (user_id = auth.uid());
+  for all to authenticated using (user_id = (select auth.uid())) with check (user_id = (select auth.uid()));
 
 drop policy if exists "own friends" on public.friends;
 create policy "own friends" on public.friends
-  for all to authenticated using (user_id = auth.uid()) with check (user_id = auth.uid());
+  for all to authenticated using (user_id = (select auth.uid())) with check (user_id = (select auth.uid()));
 
 -- Create the profile row when someone signs up.
 create or replace function public.handle_new_user()
@@ -51,6 +51,9 @@ begin
   return new;
 end;
 $$;
+
+-- Only the trigger uses this function; nobody calls it through the API.
+revoke all on function public.handle_new_user() from public, anon, authenticated;
 
 drop trigger if exists on_auth_user_created on auth.users;
 create trigger on_auth_user_created
