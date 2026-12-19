@@ -36,3 +36,16 @@ test('AC7 My lists shows counts and matching items', async ({ page }) => {
   await page.locator('#lists-grid .card[data-id="A02"] .mark.have').click();
   await expect(lists.getByRole('button', { name: 'Have (2)' })).toBeVisible();
 });
+
+test('AC5 a cleared button looks cleared while the mouse is still on it', async ({ page, isMobile }) => {
+  test.skip(isMobile, 'Phones have no mouse hover');
+  await setup(page);
+  const button = pressed(page, 'A465', 'have');
+  const untouched = await pressed(page, 'A02', 'have').evaluate(e => getComputedStyle(e).backgroundColor);
+  await button.click();
+  await expect(button).not.toHaveCSS('background-color', untouched);
+  await button.click();
+  await button.hover();
+  await expect(button).toHaveAttribute('aria-pressed', 'false');
+  await expect(button).toHaveCSS('background-color', untouched);
+});

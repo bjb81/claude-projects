@@ -143,10 +143,12 @@ button { font: inherit; cursor: pointer; min-height: 44px; border-radius: 999px;
 .mark { background: var(--white); font-weight: 700; font-size: .92rem; padding: 0 4px; }
 .mark.have { color: var(--leaf); border: 1.5px solid var(--leaf); }
 .mark.want { color: var(--berry); border: 1.5px solid var(--berry); }
-.mark.have:hover { background: #EAF5EF; }
-.mark.want:hover { background: var(--accent-soft); }
+/* Hover only thickens the border. A background tint made a cleared button still look
+   selected on a computer, because the mouse stays on it after the click. */
+@media (hover: hover) { .mark:hover { box-shadow: inset 0 0 0 1.5px currentColor; } }
 .mark.have[aria-pressed="true"] { background: var(--leaf); color: var(--white); }
 .mark.want[aria-pressed="true"] { background: var(--berry); color: var(--white); }
+.mark[aria-pressed="true"]::before { content: "\2713\00a0"; }
 .status { margin: auto 0 0; font-weight: 700; font-size: .9rem; }
 .status.have { color: var(--leaf); }
 .status.want { color: var(--berry); }
