@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-17",
  "baseline": "2026-12-17",
- "count": 522,
+ "count": 520,
  "items": [
   {
    "id": "A466",
@@ -6200,20 +6200,6 @@
    "onSite": false
   },
   {
-   "id": "x:cross",
-   "sku": null,
-   "name": "Cross",
-   "category": "mini",
-   "image": "https://u-mercari-images.mercdn.net/photos/m92842064998_1.jpg",
-   "url": null,
-   "price": null,
-   "tags": [],
-   "notes": "Retired. Item number not found yet. Picture is from a seller listing that does not name this piece exactly; check it matches",
-   "source": "Turnmeyer's complete Nora Fleming mini checklist (turnmeyers.com); picture: Mercari listing m92842064998",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
    "id": "x:don-t-be-a-crab",
    "sku": null,
    "name": "Don't Be A Crab",
@@ -8912,20 +8898,6 @@
    "tags": [],
    "notes": "Added from Suzy's list. Item number, details and picture not confirmed yet. Picture is from a seller listing that does not name this piece exactly; check it matches",
    "source": "Suzy's inventory list; picture: Mercari listing m22405386241",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
-   "id": "x:salt-pepper-shaker",
-   "sku": null,
-   "name": "Salt & Pepper Shaker",
-   "category": "base",
-   "image": "https://i.ebayimg.com/images/g/y-wAAeSw0r1rIxAv/s-l500.jpg",
-   "url": null,
-   "price": null,
-   "tags": [],
-   "notes": "Added from Suzy's list. Item number, details and picture not confirmed yet",
-   "source": "Suzy's inventory list; picture: eBay listing 327511887476",
    "firstSeen": null,
    "onSite": false
   },

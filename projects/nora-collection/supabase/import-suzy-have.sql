@@ -253,7 +253,7 @@ items (item_id) as (values
   ('x:rectangle-platter-smaller-swiss-dot'),
   ('x:rectangle-platter-swiss-dot'),
   ('x:round-server-swiss-dot'),
-  ('x:salt-pepper-shaker'),
+  ('S6B'),
   ('x:sprinkle-me-with-love'),
   ('x:square-napkin-holder-swiss-dot'),
   ('x:square-platter-swiss-dot'),
