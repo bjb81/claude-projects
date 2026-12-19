@@ -238,7 +238,7 @@ items (item_id) as (values
   ('x:jump-in'),
   ('x:magical-castle-st-jude'),
   ('x:maple-scalloped-board-20th-anniversary'),
-  ('x:melamine-dainty-dishes-pastels'),
+  ('MEL07'),
   ('x:melamine-guest-towel-holder-pinstripes'),
   ('x:melamine-oval-server'),
   ('x:mini-occasions-book-and-mini-set'),

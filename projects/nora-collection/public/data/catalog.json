@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-17",
  "baseline": "2026-12-17",
- "count": 523,
+ "count": 522,
  "items": [
   {
    "id": "A466",
@@ -7791,12 +7791,15 @@
   {
    "id": "MEL07",
    "sku": "MEL07",
-   "name": "dainty dishes",
+   "name": "dainty dishes (pastels)",
    "category": "base",
    "image": "https://archive.norafleming.com/wp-content/uploads/2020/02/MEL07-300x300.jpg",
    "url": "https://archive.norafleming.com/product/dainty-dishes/",
    "price": null,
-   "tags": [],
+   "tags": [
+    "melamine",
+    "pastels"
+   ],
    "source": "Official Nora Fleming archive (archive.norafleming.com)",
    "firstSeen": null,
    "onSite": false
@@ -8689,20 +8692,6 @@
    "retail": "195",
    "notes": "Added from Suzy's list. Item number not confirmed yet",
    "source": "Suzy's inventory list; picture: My Secret Garden (mysecretgarden.com) retailer listing",
-   "firstSeen": null,
-   "onSite": false
-  },
-  {
-   "id": "x:melamine-dainty-dishes-pastels",
-   "sku": null,
-   "name": "Melamine Dainty Dishes (Pastels)",
-   "category": "base",
-   "image": "https://u-mercari-images.mercdn.net/photos/m86795197733_1.jpg",
-   "url": null,
-   "price": null,
-   "tags": [],
-   "notes": "Added from Suzy's list. Item number, details and picture not confirmed yet. Picture is from a seller listing that does not name this piece exactly; check it matches",
-   "source": "Suzy's inventory list; picture: Mercari listing m86795197733",
    "firstSeen": null,
    "onSite": false
   },

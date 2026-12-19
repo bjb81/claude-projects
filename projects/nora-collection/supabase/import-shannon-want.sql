@@ -101,7 +101,7 @@ items (item_id) as (values
   ('x:jockey-silk-orange'),
   ('x:laced-egg'),
   ('x:love-luck-laughter'),
-  ('x:melamine-dainty-dishes-pastels'),
+  ('MEL07'),
   ('x:melamine-oval-server'),
   ('x:octagonal-platter-pinstripes'),
   ('x:okey-dokey-artichokey'),
