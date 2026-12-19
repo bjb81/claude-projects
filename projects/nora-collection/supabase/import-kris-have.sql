@@ -89,7 +89,7 @@ items (item_id) as (values
   ('x:free-falling'),
   ('x:happy-place'),
   ('x:hugs-kisses'),
-  ('x:melamine-dainty-dishes-pastels'),
+  ('MEL07'),
   ('x:mini-occasions-book-and-mini-set'),
   ('x:orange-you-happy'),
   ('x:poker-cards'),
